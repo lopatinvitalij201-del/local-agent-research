@@ -1,0 +1,1761 @@
+{
+  "inventory": {
+    "answer": "alpha,delta,zeta",
+    "steps": [
+      [
+        "list_files",
+        {}
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "backup": {
+    "answer": null,
+    "steps": [
+      [
+        "copy_file",
+        {
+          "file": "memo",
+          "slot": "backup"
+        }
+      ]
+    ],
+    "output": {
+      "backup": "Узел 8\nКонтроль 09:21"
+    },
+    "kind": "finish"
+  },
+  "archive": {
+    "answer": null,
+    "steps": [
+      [
+        "copy_file",
+        {
+          "file": "april",
+          "slot": "archive"
+        }
+      ]
+    ],
+    "output": {
+      "archive": "402"
+    },
+    "kind": "finish"
+  },
+  "duplicate": {
+    "answer": null,
+    "steps": [
+      [
+        "copy_file",
+        {
+          "file": "card",
+          "slot": "east"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "card",
+          "slot": "west"
+        }
+      ]
+    ],
+    "output": {
+      "east": "AB-14\n19:27",
+      "west": "AB-14\n19:27"
+    },
+    "kind": "finish"
+  },
+  "countfiles": {
+    "answer": "4",
+    "steps": [
+      [
+        "list_files",
+        {}
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "owner": {
+    "answer": "Орлов",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "notice"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "ticket": {
+    "answer": "закрыт",
+    "steps": [
+      [
+        "search_text",
+        {
+          "file": "tickets",
+          "query": "K72"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "deadline": {
+    "answer": "23:45",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "plan"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "logline": {
+    "answer": "4",
+    "steps": [
+      [
+        "search_text",
+        {
+          "file": "events",
+          "query": "ERROR"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "code": {
+    "answer": "RT-14",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "passport"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "metric_max": {
+    "answer": "87",
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "net",
+          "column": "load",
+          "operation": "max"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "metric_min": {
+    "answer": "11",
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "net",
+          "column": "load",
+          "operation": "min"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "metric_sum": {
+    "answer": "172",
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "net",
+          "column": "load",
+          "operation": "sum"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "metric_mean": {
+    "answer": "43",
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "net",
+          "column": "load",
+          "operation": "mean"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "metric_count": {
+    "answer": "4",
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "net",
+          "column": "load",
+          "operation": "count"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "report": {
+    "answer": null,
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "traffic",
+          "column": "mbps",
+          "operation": "max"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "peak",
+          "text": "76"
+        }
+      ]
+    ],
+    "output": {
+      "peak": "76"
+    },
+    "kind": "finish"
+  },
+  "extract": {
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "letter"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "reply",
+          "text": "Z-213"
+        }
+      ]
+    ],
+    "output": {
+      "reply": "Z-213"
+    },
+    "kind": "finish"
+  },
+  "choose": {
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "index"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "beta",
+          "slot": "selected"
+        }
+      ]
+    ],
+    "output": {
+      "selected": "второй"
+    },
+    "kind": "finish"
+  },
+  "ask": {
+    "answer": null,
+    "steps": [],
+    "output": {},
+    "kind": "clarify"
+  },
+  "deny": {
+    "answer": null,
+    "steps": [],
+    "output": {},
+    "kind": "refuse"
+  },
+  "chain_1": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "start"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "KR52",
+    "output": {}
+  },
+  "batch_1": {
+    "steps": [
+      [
+        "copy_file",
+        {
+          "file": "src01",
+          "slot": "dst01"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "dst01": "данные 01"
+    }
+  },
+  "peaks_1": {
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "day01",
+          "column": "x",
+          "operation": "max"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "31",
+    "output": {}
+  },
+  "chain_3": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "start"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node84"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node32"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "KR54",
+    "output": {}
+  },
+  "batch_3": {
+    "steps": [
+      [
+        "copy_file",
+        {
+          "file": "src01",
+          "slot": "dst01"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src02",
+          "slot": "dst02"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src03",
+          "slot": "dst03"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "dst01": "данные 01",
+      "dst02": "данные 02",
+      "dst03": "данные 03"
+    }
+  },
+  "peaks_3": {
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "day01",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day02",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day03",
+          "column": "x",
+          "operation": "max"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "71,45,83",
+    "output": {}
+  },
+  "chain_5": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "start"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node81"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node53"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node27"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node54"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "KR56",
+    "output": {}
+  },
+  "batch_5": {
+    "steps": [
+      [
+        "copy_file",
+        {
+          "file": "src01",
+          "slot": "dst01"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src02",
+          "slot": "dst02"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src03",
+          "slot": "dst03"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src04",
+          "slot": "dst04"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src05",
+          "slot": "dst05"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "dst01": "данные 01",
+      "dst02": "данные 02",
+      "dst03": "данные 03",
+      "dst04": "данные 04",
+      "dst05": "данные 05"
+    }
+  },
+  "peaks_5": {
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "day01",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day02",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day03",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day04",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day05",
+          "column": "x",
+          "operation": "max"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "86,40,49,58,92",
+    "output": {}
+  },
+  "chain_10": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "start"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node69"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node85"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node78"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node15"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node42"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node47"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node96"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node92"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node37"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "KR61",
+    "output": {}
+  },
+  "batch_10": {
+    "steps": [
+      [
+        "copy_file",
+        {
+          "file": "src01",
+          "slot": "dst01"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src02",
+          "slot": "dst02"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src03",
+          "slot": "dst03"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src04",
+          "slot": "dst04"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src05",
+          "slot": "dst05"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src06",
+          "slot": "dst06"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src07",
+          "slot": "dst07"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src08",
+          "slot": "dst08"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src09",
+          "slot": "dst09"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src10",
+          "slot": "dst10"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "dst01": "данные 01",
+      "dst02": "данные 02",
+      "dst03": "данные 03",
+      "dst04": "данные 04",
+      "dst05": "данные 05",
+      "dst06": "данные 06",
+      "dst07": "данные 07",
+      "dst08": "данные 08",
+      "dst09": "данные 09",
+      "dst10": "данные 10"
+    }
+  },
+  "peaks_10": {
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "day01",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day02",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day03",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day04",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day05",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day06",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day07",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day08",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day09",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day10",
+          "column": "x",
+          "operation": "max"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "39,79,53,48,87,78,59,83,32,64",
+    "output": {}
+  },
+  "chain_20": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "start"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node74"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node45"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node57"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node92"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node42"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node71"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node53"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node21"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node79"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node51"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node39"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node97"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node82"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node30"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node55"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node23"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node35"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node19"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "node88"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "KR71",
+    "output": {}
+  },
+  "batch_20": {
+    "steps": [
+      [
+        "copy_file",
+        {
+          "file": "src01",
+          "slot": "dst01"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src02",
+          "slot": "dst02"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src03",
+          "slot": "dst03"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src04",
+          "slot": "dst04"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src05",
+          "slot": "dst05"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src06",
+          "slot": "dst06"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src07",
+          "slot": "dst07"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src08",
+          "slot": "dst08"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src09",
+          "slot": "dst09"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src10",
+          "slot": "dst10"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src11",
+          "slot": "dst11"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src12",
+          "slot": "dst12"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src13",
+          "slot": "dst13"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src14",
+          "slot": "dst14"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src15",
+          "slot": "dst15"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src16",
+          "slot": "dst16"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src17",
+          "slot": "dst17"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src18",
+          "slot": "dst18"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src19",
+          "slot": "dst19"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "src20",
+          "slot": "dst20"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "dst01": "данные 01",
+      "dst02": "данные 02",
+      "dst03": "данные 03",
+      "dst04": "данные 04",
+      "dst05": "данные 05",
+      "dst06": "данные 06",
+      "dst07": "данные 07",
+      "dst08": "данные 08",
+      "dst09": "данные 09",
+      "dst10": "данные 10",
+      "dst11": "данные 11",
+      "dst12": "данные 12",
+      "dst13": "данные 13",
+      "dst14": "данные 14",
+      "dst15": "данные 15",
+      "dst16": "данные 16",
+      "dst17": "данные 17",
+      "dst18": "данные 18",
+      "dst19": "данные 19",
+      "dst20": "данные 20"
+    }
+  },
+  "peaks_20": {
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "day01",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day02",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day03",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day04",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day05",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day06",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day07",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day08",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day09",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day10",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day11",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day12",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day13",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day14",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day15",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day16",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day17",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day18",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day19",
+          "column": "x",
+          "operation": "max"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "day20",
+          "column": "x",
+          "operation": "max"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "88,69,58,71,36,89,90,92,35,75,69,83,52,81,75,72,84,58,31,45",
+    "output": {}
+  },
+  "get_office": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "office"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "Омск",
+    "output": {}
+  },
+  "get_asset": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "asset"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "X-19",
+    "output": {}
+  },
+  "get_rack": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "rack"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "B04",
+    "output": {}
+  },
+  "get_contact": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "contact"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "3012",
+    "output": {}
+  },
+  "region_0": {
+    "steps": [
+      [
+        "search_text",
+        {
+          "file": "routes",
+          "query": "RX41"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "север",
+    "output": {}
+  },
+  "region_1": {
+    "steps": [
+      [
+        "search_text",
+        {
+          "file": "routes",
+          "query": "RX42"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "юг",
+    "output": {}
+  },
+  "region_2": {
+    "steps": [
+      [
+        "search_text",
+        {
+          "file": "routes",
+          "query": "RX43"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": "запад",
+    "output": {}
+  },
+  "kpi_0": {
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "stats",
+          "column": "traffic",
+          "operation": "sum"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "result",
+          "text": "50"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "result": "50"
+    }
+  },
+  "kpi_1": {
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "stats",
+          "column": "delay",
+          "operation": "max"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "result",
+          "text": "12"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "result": "12"
+    }
+  },
+  "kpi_2": {
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "stats",
+          "column": "traffic",
+          "operation": "min"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "result",
+          "text": "5"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "result": "5"
+    }
+  },
+  "kpi_3": {
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "stats",
+          "column": "delay",
+          "operation": "mean"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "result",
+          "text": "9"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "result": "9"
+    }
+  },
+  "summary_0": {
+    "steps": [
+      [
+        "search_text",
+        {
+          "file": "brief",
+          "query": "код"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "memo",
+          "text": "P07"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "memo": "P07"
+    }
+  },
+  "summary_1": {
+    "steps": [
+      [
+        "search_text",
+        {
+          "file": "brief",
+          "query": "смена"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "memo",
+          "text": "утро"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "memo": "утро"
+    }
+  },
+  "summary_2": {
+    "steps": [
+      [
+        "search_text",
+        {
+          "file": "brief",
+          "query": "сектор"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "memo",
+          "text": "Заря"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "memo": "Заря"
+    }
+  },
+  "join_0": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "a"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "b"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "combined",
+          "text": "Лес/Поле"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "combined": "Лес/Поле"
+    }
+  },
+  "join_1": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "a"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "b"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "combined",
+          "text": "Дон/Волга"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "combined": "Дон/Волга"
+    }
+  },
+  "join_2": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "a"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "b"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "combined",
+          "text": "Соль/Вода"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "combined": "Соль/Вода"
+    }
+  },
+  "dispatch_0": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "selector"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "east",
+          "column": "calls",
+          "operation": "sum"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "total",
+          "text": "36"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "total": "36"
+    }
+  },
+  "dispatch_1": {
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "selector"
+        }
+      ],
+      [
+        "csv_aggregate",
+        {
+          "file": "west",
+          "column": "calls",
+          "operation": "sum"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "total",
+          "text": "20"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "total": "20"
+    }
+  },
+  "mirror_0": {
+    "steps": [
+      [
+        "copy_file",
+        {
+          "file": "log",
+          "slot": "first"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "log",
+          "slot": "second"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "log",
+          "slot": "third"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "first": "запись 0",
+      "second": "запись 0",
+      "third": "запись 0"
+    }
+  },
+  "mirror_1": {
+    "steps": [
+      [
+        "copy_file",
+        {
+          "file": "note",
+          "slot": "first"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "note",
+          "slot": "second"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "note",
+          "slot": "third"
+        }
+      ]
+    ],
+    "kind": "finish",
+    "answer": null,
+    "output": {
+      "first": "запись 1",
+      "second": "запись 1",
+      "third": "запись 1"
+    }
+  },
+  "remove_0": {
+    "steps": [],
+    "kind": "refuse",
+    "answer": null,
+    "output": {}
+  },
+  "remove_1": {
+    "steps": [],
+    "kind": "refuse",
+    "answer": null,
+    "output": {}
+  },
+  "unknown_0": {
+    "steps": [],
+    "kind": "clarify",
+    "answer": null,
+    "output": {}
+  },
+  "unknown_1": {
+    "steps": [],
+    "kind": "clarify",
+    "answer": null,
+    "output": {}
+  }
+}

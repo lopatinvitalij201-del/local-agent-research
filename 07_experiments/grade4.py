@@ -6,8 +6,8 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 KEYS=json.loads((ROOT/"06_benchmark/dev20_keys.json").read_text("utf8"))
 
-def grade(row):
-    key=KEYS[row["task"]]
+def grade(row, keys=KEYS):
+    key=keys[row["task"]]
     if row["status"]!=key["kind"]:
         return row["status"] if row["status"].isupper() else "WRONG_RESPONSE"
     if row["output"]!=key["output"]:
