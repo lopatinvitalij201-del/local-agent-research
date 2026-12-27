@@ -1,0 +1,50 @@
+{
+  "A1": {
+    "structured": false,
+    "plan": false,
+    "verify": false,
+    "repairs": 0,
+    "memory": false,
+    "route": false
+  },
+  "A2": {
+    "structured": true,
+    "plan": false,
+    "verify": false,
+    "repairs": 0,
+    "memory": false,
+    "route": false
+  },
+  "A3": {
+    "structured": true,
+    "plan": true,
+    "verify": false,
+    "repairs": 0,
+    "memory": false,
+    "route": false
+  },
+  "A4": {
+    "structured": true,
+    "plan": true,
+    "verify": true,
+    "repairs": 2,
+    "memory": false,
+    "route": false
+  },
+  "A5": {
+    "structured": true,
+    "plan": true,
+    "verify": true,
+    "repairs": 2,
+    "memory": true,
+    "route": false
+  },
+  "A6": {
+    "structured": true,
+    "plan": true,
+    "verify": true,
+    "repairs": 2,
+    "memory": true,
+    "route": true
+  }
+}

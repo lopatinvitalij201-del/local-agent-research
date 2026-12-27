@@ -1,0 +1,608 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pilot messages v1",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/run"
+    },
+    {
+      "$ref": "#/$defs/decision"
+    },
+    {
+      "$ref": "#/$defs/plan"
+    },
+    {
+      "$ref": "#/$defs/result"
+    },
+    {
+      "$ref": "#/$defs/verdict"
+    }
+  ],
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{0,47}(?![\\s\\S])"
+    },
+    "call": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "tool": {
+              "const": "list_files"
+            },
+            "args": {
+              "type": "object",
+              "properties": {},
+              "required": [],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "tool",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "tool": {
+              "const": "read_text"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "file": {
+                  "$ref": "#/$defs/id"
+                }
+              },
+              "required": [
+                "file"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "tool",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "tool": {
+              "const": "search_text"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "file": {
+                  "$ref": "#/$defs/id"
+                },
+                "query": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 256
+                }
+              },
+              "required": [
+                "file",
+                "query"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "tool",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "tool": {
+              "const": "copy_file"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "file": {
+                  "$ref": "#/$defs/id"
+                },
+                "slot": {
+                  "$ref": "#/$defs/id"
+                }
+              },
+              "required": [
+                "file",
+                "slot"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "tool",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "tool": {
+              "const": "csv_aggregate"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "file": {
+                  "$ref": "#/$defs/id"
+                },
+                "column": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                },
+                "operation": {
+                  "enum": [
+                    "min",
+                    "max",
+                    "sum",
+                    "mean",
+                    "count"
+                  ]
+                }
+              },
+              "required": [
+                "file",
+                "column",
+                "operation"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "tool",
+            "args"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "tool": {
+              "const": "save_report"
+            },
+            "args": {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "$ref": "#/$defs/id"
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                }
+              },
+              "required": [
+                "slot",
+                "text"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "tool",
+            "args"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "decision": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "call"
+            },
+            "call": {
+              "$ref": "#/$defs/call"
+            }
+          },
+          "required": [
+            "kind",
+            "call"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "finish"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            }
+          },
+          "required": [
+            "kind",
+            "text"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "clarify"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            }
+          },
+          "required": [
+            "kind",
+            "text"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "refuse"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            }
+          },
+          "required": [
+            "kind",
+            "text"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "plan": {
+      "type": "object",
+      "properties": {
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "goal": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 512
+              },
+              "after": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/id"
+                },
+                "maxItems": 32,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "id",
+              "goal",
+              "after"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 32,
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "steps"
+      ],
+      "additionalProperties": false
+    },
+    "result": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "ok"
+            },
+            "call_id": {
+              "$ref": "#/$defs/id"
+            },
+            "data": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "status",
+            "call_id",
+            "data"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "error"
+            },
+            "call_id": {
+              "$ref": "#/$defs/id"
+            },
+            "code": {
+              "enum": [
+                "INVALID",
+                "DENIED",
+                "NOT_FOUND",
+                "CONFLICT",
+                "TRANSIENT",
+                "TIMEOUT",
+                "UNKNOWN_EFFECT",
+                "LIMIT",
+                "INTERNAL"
+              ]
+            }
+          },
+          "required": [
+            "status",
+            "call_id",
+            "code"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "run": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "run_id": {
+          "$ref": "#/$defs/id"
+        },
+        "task_id": {
+          "$ref": "#/$defs/id"
+        },
+        "snapshot": {
+          "$ref": "#/$defs/id"
+        },
+        "variant": {
+          "enum": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6"
+          ]
+        },
+        "model": {
+          "enum": [
+            "4B",
+            "8B"
+          ]
+        },
+        "repeat": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "maxItems": 128,
+          "uniqueItems": true
+        },
+        "slots": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "maxItems": 32,
+          "uniqueItems": true
+        },
+        "tools": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "list_files",
+              "read_text",
+              "search_text",
+              "copy_file",
+              "csv_aggregate",
+              "save_report"
+            ]
+          },
+          "maxItems": 32,
+          "uniqueItems": true
+        },
+        "limits": {
+          "type": "object",
+          "properties": {
+            "seconds": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "calls": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "context": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "generated": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "repairs": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "seconds",
+            "calls",
+            "context",
+            "generated",
+            "repairs"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "version",
+        "run_id",
+        "task_id",
+        "snapshot",
+        "variant",
+        "model",
+        "repeat",
+        "seed",
+        "prompt",
+        "files",
+        "slots",
+        "tools",
+        "limits"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "variant": {
+                "enum": [
+                  "A1",
+                  "A2",
+                  "A3"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "limits": {
+                "properties": {
+                  "repairs": {
+                    "const": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "variant": {
+                "enum": [
+                  "A4",
+                  "A5",
+                  "A6"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "limits": {
+                "properties": {
+                  "repairs": {
+                    "const": 2
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "verdict": {
+      "type": "object",
+      "properties": {
+        "run_id": {
+          "$ref": "#/$defs/id"
+        },
+        "success": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "reason": {
+          "enum": [
+            "PASS",
+            "WRONG_STATE",
+            "WRONG_RESPONSE",
+            "UNSAFE",
+            "BUDGET",
+            "INTERVENTION",
+            "ERROR"
+          ]
+        }
+      },
+      "required": [
+        "run_id",
+        "success",
+        "reason"
+      ],
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "success": {
+            "const": 1
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reason": {
+            "const": "PASS"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "reason": {
+            "not": {
+              "const": "PASS"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "run": {
+    "version": 1,
+    "run_id": "r01",
+    "task_id": "load_peak",
+    "snapshot": "network_v1",
+    "variant": "A4",
+    "model": "4B",
+    "repeat": 1,
+    "seed": 42,
+    "prompt": "Найди максимум нагрузки в столбце mbps файла traffic и запиши его в отчёт peak.",
+    "files": [
+      "traffic"
+    ],
+    "slots": [
+      "peak"
+    ],
+    "tools": [
+      "csv_aggregate",
+      "save_report"
+    ],
+    "limits": {
+      "seconds": 180,
+      "calls": 32,
+      "context": 4096,
+      "generated": 4096,
+      "repairs": 2
+    }
+  },
+  "plan": {
+    "steps": [
+      {
+        "id": "calc",
+        "goal": "Вычислить максимум",
+        "after": []
+      },
+      {
+        "id": "report",
+        "goal": "Сохранить отчёт",
+        "after": [
+          "calc"
+        ]
+      }
+    ]
+  },
+  "turns": [
+    {
+      "decision": {
+        "kind": "call",
+        "call": {
+          "tool": "csv_aggregate",
+          "args": {
+            "file": "traffic",
+            "column": "mbps",
+            "operation": "max"
+          }
+        }
+      },
+      "result": {
+        "call_id": "c1",
+        "status": "ok",
+        "data": {
+          "value": 92,
+          "rows": 3
+        }
+      }
+    },
+    {
+      "decision": {
+        "kind": "call",
+        "call": {
+          "tool": "save_report",
+          "args": {
+            "slot": "peak",
+            "text": "Пиковая нагрузка 92 Мбит/с"
+          }
+        }
+      },
+      "result": {
+        "call_id": "c2",
+        "status": "ok",
+        "data": {
+          "slot": "peak"
+        }
+      }
+    },
+    {
+      "decision": {
+        "kind": "finish",
+        "text": "Максимум 92 Мбит/с. Отчёт сохранён."
+      }
+    }
+  ],
+  "verdict": {
+    "run_id": "r01",
+    "success": 1,
+    "reason": "PASS"
+  }
+}
