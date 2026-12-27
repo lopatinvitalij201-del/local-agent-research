@@ -1,0 +1,116 @@
+[
+  {
+    "run": "35B_20261227_220813",
+    "model": "35B",
+    "ready_s": 11.8595,
+    "generation_tps": 44.92,
+    "report_s": 4.451,
+    "report_tokens": [
+      187,
+      187,
+      187
+    ],
+    "report_finish": [
+      "stop",
+      "stop",
+      "stop"
+    ],
+    "exact_matches": {
+      "peak": 3,
+      "extract": 3,
+      "missing": 3,
+      "filter": 3
+    },
+    "all_three": 4,
+    "max_gpu_C": 67,
+    "placement": [
+      "offloaded 41/41 layers to GPU",
+      "CUDA0 model buffer size =  6442.46 MiB",
+      "CUDA_Host model buffer size =  4410.95 MiB"
+    ],
+    "swap_increase_MiB": 3.0,
+    "samples": 124,
+    "process_peak": 5331.8,
+    "available_min": 2284.5,
+    "gpu_start": 329.0,
+    "gpu_peak": 7234.1,
+    "swap_start": 759.8,
+    "swap_peak": 762.8
+  },
+  {
+    "run": "4B_20261227_220901",
+    "model": "4B",
+    "ready_s": 1.5072,
+    "generation_tps": 89.38,
+    "report_s": 2.056,
+    "report_tokens": [
+      181,
+      181,
+      181
+    ],
+    "report_finish": [
+      "stop",
+      "stop",
+      "stop"
+    ],
+    "exact_matches": {
+      "peak": 0,
+      "extract": 3,
+      "missing": 0,
+      "filter": 0
+    },
+    "all_three": 1,
+    "max_gpu_C": 73,
+    "placement": [
+      "offloaded 37/37 layers to GPU",
+      "CUDA0 model buffer size =  2375.91 MiB",
+      "CUDA_Host model buffer size =   304.28 MiB"
+    ],
+    "swap_increase_MiB": 0.0,
+    "samples": 42,
+    "process_peak": 830.0,
+    "available_min": 6718.1,
+    "gpu_start": 329.0,
+    "gpu_peak": 3398.1,
+    "swap_start": 762.8,
+    "swap_peak": 762.8
+  },
+  {
+    "run": "8B_20261227_220916",
+    "model": "8B",
+    "ready_s": 2.02,
+    "generation_tps": 59.36,
+    "report_s": 3.16,
+    "report_tokens": [
+      184,
+      184,
+      184
+    ],
+    "report_finish": [
+      "stop",
+      "stop",
+      "stop"
+    ],
+    "exact_matches": {
+      "peak": 0,
+      "extract": 3,
+      "missing": 3,
+      "filter": 0
+    },
+    "all_three": 2,
+    "max_gpu_C": 75,
+    "placement": [
+      "offloaded 37/37 layers to GPU",
+      "CUDA0 model buffer size =  4455.34 MiB",
+      "CUDA_Host model buffer size =   333.84 MiB"
+    ],
+    "swap_increase_MiB": 0.0,
+    "samples": 63,
+    "process_peak": 861.5,
+    "available_min": 6737.7,
+    "gpu_start": 329.0,
+    "gpu_peak": 5486.1,
+    "swap_start": 762.8,
+    "swap_peak": 762.8
+  }
+]
