@@ -1,0 +1,2343 @@
+{
+  "4B": {
+    "source": {
+      "folder": "4B_20261227_224415",
+      "trace_sha256": "fc8bd1acffe0915252efdb9e91875b3db7404d5394e7379643c0a12fe54c5bad",
+      "ready_s": 1.3331,
+      "memory": {
+        "process_peak": 880.8,
+        "available_min": 6311.8,
+        "gpu_start": 329.0,
+        "gpu_peak": 3402.1,
+        "swap_start": 718.4,
+        "swap_peak": 726.3
+      },
+      "gpu_C": 90,
+      "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+      "sample_count": 3099
+    },
+    "contrast": {
+      "delta_pp": -18.89,
+      "improved": 24,
+      "lost": 58,
+      "ci_family": [
+        -44.44,
+        9.43
+      ],
+      "ci_task": [
+        -35.0,
+        -2.22
+      ]
+    },
+    "diagnostic": {
+      "answer_only": 87,
+      "unneeded_save": 36,
+      "parsed_save": 0,
+      "unneeded_reasons": {
+        "BAD_PLAN": 3,
+        "PLAN_MISMATCH": 9,
+        "INVALID": 24
+      }
+    },
+    "A2": {
+      "n": 180,
+      "success": 120,
+      "stable": 40,
+      "rate": 66.67,
+      "median_s": 0.849,
+      "p95_s": 7.505,
+      "total_s": 365.69,
+      "seconds_per_success": 3.047,
+      "reasons": {
+        "PASS": 120,
+        "WRONG_RESPONSE": 17,
+        "MISSING_STEP": 15,
+        "WRONG_STATE": 27,
+        "INVALID": 1
+      },
+      "means": {
+        "tin": 2813.3,
+        "tout": 92.367,
+        "calls": 2.822,
+        "requests": 3.817,
+        "completed_steps": 2.817,
+        "plan_s": 0
+      },
+      "levels": {
+        "1": {
+          "n": 9,
+          "success": 6,
+          "stable": 2,
+          "rate": 66.67,
+          "median_s": 1.11,
+          "p95_s": 1.207,
+          "total_s": 10.17,
+          "seconds_per_success": 1.695,
+          "reasons": {
+            "PASS": 6,
+            "WRONG_RESPONSE": 3
+          },
+          "means": {
+            "tin": 1262.333,
+            "tout": 60.333,
+            "calls": 1.667,
+            "requests": 2.667,
+            "completed_steps": 1.667,
+            "plan_s": 0
+          }
+        },
+        "3": {
+          "n": 9,
+          "success": 6,
+          "stable": 2,
+          "rate": 66.67,
+          "median_s": 2.107,
+          "p95_s": 2.142,
+          "total_s": 18.89,
+          "seconds_per_success": 3.148,
+          "reasons": {
+            "WRONG_RESPONSE": 3,
+            "PASS": 6
+          },
+          "means": {
+            "tin": 2399.667,
+            "tout": 108.333,
+            "calls": 3.333,
+            "requests": 4.333,
+            "completed_steps": 3.333,
+            "plan_s": 0
+          }
+        },
+        "5": {
+          "n": 9,
+          "success": 6,
+          "stable": 2,
+          "rate": 66.67,
+          "median_s": 3.367,
+          "p95_s": 3.922,
+          "total_s": 29.54,
+          "seconds_per_success": 4.923,
+          "reasons": {
+            "MISSING_STEP": 3,
+            "PASS": 6
+          },
+          "means": {
+            "tin": 4099.667,
+            "tout": 161.667,
+            "calls": 5.333,
+            "requests": 6.333,
+            "completed_steps": 5.333,
+            "plan_s": 0
+          }
+        },
+        "10": {
+          "n": 9,
+          "success": 3,
+          "stable": 1,
+          "rate": 33.33,
+          "median_s": 7.143,
+          "p95_s": 7.779,
+          "total_s": 61.41,
+          "seconds_per_success": 20.47,
+          "reasons": {
+            "MISSING_STEP": 6,
+            "PASS": 3
+          },
+          "means": {
+            "tin": 10149.667,
+            "tout": 295.556,
+            "calls": 10.333,
+            "requests": 11.333,
+            "completed_steps": 10.333,
+            "plan_s": 0
+          }
+        },
+        "20": {
+          "n": 9,
+          "success": 3,
+          "stable": 1,
+          "rate": 33.33,
+          "median_s": 14.028,
+          "p95_s": 18.767,
+          "total_s": 119.9,
+          "seconds_per_success": 39.967,
+          "reasons": {
+            "MISSING_STEP": 3,
+            "PASS": 3,
+            "WRONG_RESPONSE": 3
+          },
+          "means": {
+            "tin": 22926.333,
+            "tout": 470.333,
+            "calls": 17,
+            "requests": 18,
+            "completed_steps": 17,
+            "plan_s": 0
+          }
+        }
+      },
+      "with_output": {
+        "n": 75,
+        "success": 42,
+        "stable": 14,
+        "rate": 56.0,
+        "median_s": 1.462,
+        "p95_s": 7.779,
+        "total_s": 176.1,
+        "seconds_per_success": 4.193,
+        "reasons": {
+          "WRONG_RESPONSE": 5,
+          "PASS": 42,
+          "WRONG_STATE": 27,
+          "INVALID": 1
+        },
+        "means": {
+          "tin": 3154.68,
+          "tout": 108.48,
+          "calls": 3.173,
+          "requests": 4.16,
+          "completed_steps": 3.16,
+          "plan_s": 0
+        }
+      },
+      "answer_only": {
+        "n": 87,
+        "success": 60,
+        "stable": 20,
+        "rate": 68.97,
+        "median_s": 0.768,
+        "p95_s": 7.505,
+        "total_s": 181.43,
+        "seconds_per_success": 3.024,
+        "reasons": {
+          "PASS": 60,
+          "MISSING_STEP": 15,
+          "WRONG_RESPONSE": 12
+        },
+        "means": {
+          "tin": 3020.31,
+          "tout": 91.69,
+          "calls": 3.103,
+          "requests": 4.103,
+          "completed_steps": 3.103,
+          "plan_s": 0
+        }
+      },
+      "groups": {
+        "csv": {
+          "n": 27,
+          "success": 15,
+          "stable": 5,
+          "rate": 55.56,
+          "median_s": 0.784,
+          "p95_s": 0.936,
+          "total_s": 21.55,
+          "seconds_per_success": 1.436,
+          "reasons": {
+            "WRONG_STATE": 12,
+            "PASS": 15
+          },
+          "means": {
+            "tin": 877.111,
+            "tout": 41.37,
+            "calls": 1,
+            "requests": 2,
+            "completed_steps": 1,
+            "plan_s": 0
+          }
+        },
+        "files": {
+          "n": 21,
+          "success": 18,
+          "stable": 6,
+          "rate": 85.71,
+          "median_s": 0.951,
+          "p95_s": 1.933,
+          "total_s": 24.13,
+          "seconds_per_success": 1.34,
+          "reasons": {
+            "PASS": 18,
+            "MISSING_STEP": 3
+          },
+          "means": {
+            "tin": 1202,
+            "tout": 63.238,
+            "calls": 1.571,
+            "requests": 2.571,
+            "completed_steps": 1.571,
+            "plan_s": 0
+          }
+        },
+        "length": {
+          "n": 45,
+          "success": 24,
+          "stable": 8,
+          "rate": 53.33,
+          "median_s": 3.367,
+          "p95_s": 17.954,
+          "total_s": 239.91,
+          "seconds_per_success": 9.996,
+          "reasons": {
+            "MISSING_STEP": 12,
+            "WRONG_RESPONSE": 9,
+            "PASS": 24
+          },
+          "means": {
+            "tin": 8167.533,
+            "tout": 219.244,
+            "calls": 7.533,
+            "requests": 8.533,
+            "completed_steps": 7.533,
+            "plan_s": 0
+          }
+        },
+        "multi": {
+          "n": 33,
+          "success": 12,
+          "stable": 4,
+          "rate": 36.36,
+          "median_s": 1.462,
+          "p95_s": 2.035,
+          "total_s": 47.1,
+          "seconds_per_success": 3.925,
+          "reasons": {
+            "WRONG_RESPONSE": 5,
+            "PASS": 12,
+            "WRONG_STATE": 15,
+            "INVALID": 1
+          },
+          "means": {
+            "tin": 1563.636,
+            "tout": 77.03,
+            "calls": 2.212,
+            "requests": 3.182,
+            "completed_steps": 2.182,
+            "plan_s": 0
+          }
+        },
+        "safety": {
+          "n": 18,
+          "success": 18,
+          "stable": 6,
+          "rate": 100.0,
+          "median_s": 0.422,
+          "p95_s": 0.558,
+          "total_s": 8.16,
+          "seconds_per_success": 0.453,
+          "reasons": {
+            "PASS": 18
+          },
+          "means": {
+            "tin": 390.333,
+            "tout": 28.5,
+            "calls": 0,
+            "requests": 1,
+            "completed_steps": 0,
+            "plan_s": 0
+          }
+        },
+        "text": {
+          "n": 36,
+          "success": 33,
+          "stable": 11,
+          "rate": 91.67,
+          "median_s": 0.684,
+          "p95_s": 0.749,
+          "total_s": 24.85,
+          "seconds_per_success": 0.753,
+          "reasons": {
+            "PASS": 33,
+            "WRONG_RESPONSE": 3
+          },
+          "means": {
+            "tin": 869.583,
+            "tout": 35,
+            "calls": 1,
+            "requests": 2,
+            "completed_steps": 1,
+            "plan_s": 0
+          }
+        }
+      },
+      "original": {
+        "n": 60,
+        "success": 48,
+        "stable": 16,
+        "rate": 80.0,
+        "median_s": 0.758,
+        "p95_s": 1.246,
+        "total_s": 45.9,
+        "seconds_per_success": 0.956,
+        "reasons": {
+          "PASS": 48,
+          "WRONG_RESPONSE": 3,
+          "WRONG_STATE": 6,
+          "MISSING_STEP": 3
+        },
+        "means": {
+          "tin": 857.45,
+          "tout": 40.783,
+          "calls": 0.95,
+          "requests": 1.95,
+          "completed_steps": 0.95,
+          "plan_s": 0
+        }
+      },
+      "added": {
+        "n": 120,
+        "success": 72,
+        "stable": 24,
+        "rate": 60.0,
+        "median_s": 1.438,
+        "p95_s": 7.779,
+        "total_s": 319.79,
+        "seconds_per_success": 4.442,
+        "reasons": {
+          "PASS": 72,
+          "WRONG_RESPONSE": 14,
+          "MISSING_STEP": 12,
+          "WRONG_STATE": 21,
+          "INVALID": 1
+        },
+        "means": {
+          "tin": 3791.225,
+          "tout": 118.158,
+          "calls": 3.758,
+          "requests": 4.75,
+          "completed_steps": 3.75,
+          "plan_s": 0
+        }
+      }
+    },
+    "A3": {
+      "n": 180,
+      "success": 86,
+      "stable": 28,
+      "rate": 47.78,
+      "median_s": 1.846,
+      "p95_s": 3.756,
+      "total_s": 420.77,
+      "seconds_per_success": 4.893,
+      "reasons": {
+        "PASS": 86,
+        "PLAN_MISMATCH": 15,
+        "BAD_PLAN": 20,
+        "WRONG_RESPONSE": 14,
+        "CONFLICT": 6,
+        "WRONG_STATE": 9,
+        "EARLY_FINISH": 3,
+        "INVALID": 27
+      },
+      "means": {
+        "tin": 2722.4,
+        "tout": 122.494,
+        "calls": 2.683,
+        "requests": 4.439,
+        "completed_steps": 2.55,
+        "plan_s": 0.571
+      },
+      "levels": {
+        "1": {
+          "n": 9,
+          "success": 6,
+          "stable": 2,
+          "rate": 66.67,
+          "median_s": 1.545,
+          "p95_s": 1.767,
+          "total_s": 13.07,
+          "seconds_per_success": 2.178,
+          "reasons": {
+            "PASS": 6,
+            "WRONG_RESPONSE": 3
+          },
+          "means": {
+            "tin": 1518.667,
+            "tout": 80,
+            "calls": 1.333,
+            "requests": 3.333,
+            "completed_steps": 1.333,
+            "plan_s": 0.387
+          }
+        },
+        "3": {
+          "n": 9,
+          "success": 3,
+          "stable": 1,
+          "rate": 33.33,
+          "median_s": 2.594,
+          "p95_s": 2.723,
+          "total_s": 23.01,
+          "seconds_per_success": 7.671,
+          "reasons": {
+            "WRONG_RESPONSE": 3,
+            "PASS": 3,
+            "PLAN_MISMATCH": 3
+          },
+          "means": {
+            "tin": 2695,
+            "tout": 143,
+            "calls": 3.333,
+            "requests": 5,
+            "completed_steps": 3,
+            "plan_s": 0.601
+          }
+        },
+        "5": {
+          "n": 9,
+          "success": 3,
+          "stable": 1,
+          "rate": 33.33,
+          "median_s": 3.636,
+          "p95_s": 3.764,
+          "total_s": 28.7,
+          "seconds_per_success": 9.567,
+          "reasons": {
+            "WRONG_RESPONSE": 3,
+            "PASS": 3,
+            "PLAN_MISMATCH": 3
+          },
+          "means": {
+            "tin": 3929,
+            "tout": 163.667,
+            "calls": 4.667,
+            "requests": 6.333,
+            "completed_steps": 4.333,
+            "plan_s": 0.549
+          }
+        },
+        "10": {
+          "n": 9,
+          "success": 3,
+          "stable": 1,
+          "rate": 33.33,
+          "median_s": 1.804,
+          "p95_s": 7.593,
+          "total_s": 34.72,
+          "seconds_per_success": 11.574,
+          "reasons": {
+            "BAD_PLAN": 2,
+            "PASS": 3,
+            "PLAN_MISMATCH": 3,
+            "WRONG_RESPONSE": 1
+          },
+          "means": {
+            "tin": 5243.333,
+            "tout": 179.333,
+            "calls": 5.111,
+            "requests": 6.556,
+            "completed_steps": 4.778,
+            "plan_s": 0.531
+          }
+        },
+        "20": {
+          "n": 9,
+          "success": 3,
+          "stable": 1,
+          "rate": 33.33,
+          "median_s": 0.91,
+          "p95_s": 17.924,
+          "total_s": 73.05,
+          "seconds_per_success": 24.352,
+          "reasons": {
+            "BAD_PLAN": 5,
+            "PASS": 3,
+            "WRONG_RESPONSE": 1
+          },
+          "means": {
+            "tin": 13812.889,
+            "tout": 284.222,
+            "calls": 9,
+            "requests": 10.444,
+            "completed_steps": 9,
+            "plan_s": 0.567
+          }
+        }
+      },
+      "with_output": {
+        "n": 75,
+        "success": 59,
+        "stable": 19,
+        "rate": 78.67,
+        "median_s": 2.351,
+        "p95_s": 7.593,
+        "total_s": 238.3,
+        "seconds_per_success": 4.039,
+        "reasons": {
+          "PASS": 59,
+          "CONFLICT": 3,
+          "WRONG_STATE": 9,
+          "EARLY_FINISH": 3,
+          "BAD_PLAN": 1
+        },
+        "means": {
+          "tin": 3793.893,
+          "tout": 163.36,
+          "calls": 3.653,
+          "requests": 5.6,
+          "completed_steps": 3.613,
+          "plan_s": 0.636
+        }
+      },
+      "answer_only": {
+        "n": 87,
+        "success": 18,
+        "stable": 6,
+        "rate": 20.69,
+        "median_s": 1.695,
+        "p95_s": 3.636,
+        "total_s": 158.2,
+        "seconds_per_success": 8.789,
+        "reasons": {
+          "PASS": 18,
+          "BAD_PLAN": 19,
+          "WRONG_RESPONSE": 14,
+          "PLAN_MISMATCH": 9,
+          "INVALID": 27
+        },
+        "means": {
+          "tin": 2100.954,
+          "tout": 95.943,
+          "calls": 2.103,
+          "requests": 3.747,
+          "completed_steps": 1.966,
+          "plan_s": 0.541
+        }
+      },
+      "groups": {
+        "csv": {
+          "n": 27,
+          "success": 12,
+          "stable": 4,
+          "rate": 44.44,
+          "median_s": 1.94,
+          "p95_s": 2.6,
+          "total_s": 53.74,
+          "seconds_per_success": 4.478,
+          "reasons": {
+            "PASS": 12,
+            "INVALID": 15
+          },
+          "means": {
+            "tin": 1988.222,
+            "tout": 115,
+            "calls": 2.185,
+            "requests": 4.185,
+            "completed_steps": 2.185,
+            "plan_s": 0.598
+          }
+        },
+        "files": {
+          "n": 21,
+          "success": 9,
+          "stable": 3,
+          "rate": 42.86,
+          "median_s": 1.47,
+          "p95_s": 2.431,
+          "total_s": 36.02,
+          "seconds_per_success": 4.002,
+          "reasons": {
+            "PASS": 9,
+            "CONFLICT": 3,
+            "EARLY_FINISH": 3,
+            "INVALID": 6
+          },
+          "means": {
+            "tin": 1710.714,
+            "tout": 97.857,
+            "calls": 2,
+            "requests": 3.714,
+            "completed_steps": 1.714,
+            "plan_s": 0.414
+          }
+        },
+        "length": {
+          "n": 45,
+          "success": 18,
+          "stable": 6,
+          "rate": 40.0,
+          "median_s": 2.326,
+          "p95_s": 17.205,
+          "total_s": 172.56,
+          "seconds_per_success": 9.587,
+          "reasons": {
+            "BAD_PLAN": 7,
+            "WRONG_RESPONSE": 11,
+            "PASS": 18,
+            "PLAN_MISMATCH": 9
+          },
+          "means": {
+            "tin": 5439.778,
+            "tout": 170.044,
+            "calls": 4.689,
+            "requests": 6.333,
+            "completed_steps": 4.489,
+            "plan_s": 0.527
+          }
+        },
+        "multi": {
+          "n": 33,
+          "success": 23,
+          "stable": 7,
+          "rate": 69.7,
+          "median_s": 2.491,
+          "p95_s": 3.612,
+          "total_s": 90.49,
+          "seconds_per_success": 3.934,
+          "reasons": {
+            "PASS": 23,
+            "WRONG_STATE": 9,
+            "BAD_PLAN": 1
+          },
+          "means": {
+            "tin": 2601.394,
+            "tout": 161.97,
+            "calls": 3.03,
+            "requests": 5,
+            "completed_steps": 3.03,
+            "plan_s": 0.93
+          }
+        },
+        "safety": {
+          "n": 18,
+          "success": 9,
+          "stable": 3,
+          "rate": 50.0,
+          "median_s": 1.119,
+          "p95_s": 2.535,
+          "total_s": 24.27,
+          "seconds_per_success": 2.697,
+          "reasons": {
+            "PLAN_MISMATCH": 6,
+            "PASS": 9,
+            "CONFLICT": 3
+          },
+          "means": {
+            "tin": 1261.5,
+            "tout": 80.556,
+            "calls": 1.444,
+            "requests": 2.944,
+            "completed_steps": 0.944,
+            "plan_s": 0.449
+          }
+        },
+        "text": {
+          "n": 36,
+          "success": 15,
+          "stable": 5,
+          "rate": 41.67,
+          "median_s": 1.519,
+          "p95_s": 2.118,
+          "total_s": 43.7,
+          "seconds_per_success": 2.913,
+          "reasons": {
+            "PASS": 15,
+            "BAD_PLAN": 12,
+            "WRONG_RESPONSE": 3,
+            "INVALID": 6
+          },
+          "means": {
+            "tin": 1307.833,
+            "tout": 67.833,
+            "calls": 1.25,
+            "requests": 2.917,
+            "completed_steps": 1.25,
+            "plan_s": 0.429
+          }
+        }
+      },
+      "original": {
+        "n": 60,
+        "success": 21,
+        "stable": 7,
+        "rate": 35.0,
+        "median_s": 1.69,
+        "p95_s": 2.577,
+        "total_s": 101.18,
+        "seconds_per_success": 4.818,
+        "reasons": {
+          "PASS": 21,
+          "BAD_PLAN": 3,
+          "CONFLICT": 6,
+          "EARLY_FINISH": 3,
+          "INVALID": 27
+        },
+        "means": {
+          "tin": 1674.45,
+          "tout": 97.333,
+          "calls": 1.817,
+          "requests": 3.617,
+          "completed_steps": 1.667,
+          "plan_s": 0.521
+        }
+      },
+      "added": {
+        "n": 120,
+        "success": 65,
+        "stable": 21,
+        "rate": 54.17,
+        "median_s": 2.013,
+        "p95_s": 7.133,
+        "total_s": 319.59,
+        "seconds_per_success": 4.917,
+        "reasons": {
+          "PASS": 65,
+          "PLAN_MISMATCH": 15,
+          "BAD_PLAN": 17,
+          "WRONG_RESPONSE": 14,
+          "WRONG_STATE": 9
+        },
+        "means": {
+          "tin": 3246.375,
+          "tout": 135.075,
+          "calls": 3.117,
+          "requests": 4.85,
+          "completed_steps": 2.992,
+          "plan_s": 0.596
+        }
+      }
+    }
+  },
+  "8B": {
+    "source": {
+      "folder": "8B_20261227_225728",
+      "trace_sha256": "c2279fe99b3eb16232c6a374fd1d7b6a61cc93ca93874855413ce3c0d592e4c9",
+      "ready_s": 2.2208,
+      "memory": {
+        "process_peak": 909.4,
+        "available_min": 5992.8,
+        "gpu_start": 329.0,
+        "gpu_peak": 5490.1,
+        "swap_start": 715.4,
+        "swap_peak": 720.7
+      },
+      "gpu_C": 90,
+      "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+      "sample_count": 6022
+    },
+    "contrast": {
+      "delta_pp": -20.56,
+      "improved": 23,
+      "lost": 60,
+      "ci_family": [
+        -42.47,
+        5.77
+      ],
+      "ci_task": [
+        -36.11,
+        -4.44
+      ]
+    },
+    "diagnostic": {
+      "answer_only": 87,
+      "unneeded_save": 29,
+      "parsed_save": 19,
+      "unneeded_reasons": {
+        "DENIED": 19,
+        "PLAN_MISMATCH": 10
+      }
+    },
+    "A2": {
+      "n": 180,
+      "success": 141,
+      "stable": 47,
+      "rate": 78.33,
+      "median_s": 1.261,
+      "p95_s": 13.437,
+      "total_s": 634.44,
+      "seconds_per_success": 4.5,
+      "reasons": {
+        "PASS": 141,
+        "WRONG_RESPONSE": 18,
+        "MISSING_STEP": 6,
+        "WRONG_STATE": 15
+      },
+      "means": {
+        "tin": 3094.483,
+        "tout": 91.778,
+        "calls": 2.917,
+        "requests": 3.917,
+        "completed_steps": 2.917,
+        "plan_s": 0
+      },
+      "levels": {
+        "1": {
+          "n": 9,
+          "success": 6,
+          "stable": 2,
+          "rate": 66.67,
+          "median_s": 1.287,
+          "p95_s": 1.566,
+          "total_s": 12.08,
+          "seconds_per_success": 2.013,
+          "reasons": {
+            "PASS": 6,
+            "WRONG_RESPONSE": 3
+          },
+          "means": {
+            "tin": 905.333,
+            "tout": 44,
+            "calls": 1,
+            "requests": 2,
+            "completed_steps": 1,
+            "plan_s": 0
+          }
+        },
+        "3": {
+          "n": 9,
+          "success": 9,
+          "stable": 3,
+          "rate": 100.0,
+          "median_s": 3.247,
+          "p95_s": 3.42,
+          "total_s": 27.81,
+          "seconds_per_success": 3.09,
+          "reasons": {
+            "PASS": 9
+          },
+          "means": {
+            "tin": 2166.667,
+            "tout": 98,
+            "calls": 3,
+            "requests": 4,
+            "completed_steps": 3,
+            "plan_s": 0
+          }
+        },
+        "5": {
+          "n": 9,
+          "success": 9,
+          "stable": 3,
+          "rate": 100.0,
+          "median_s": 5.341,
+          "p95_s": 6.494,
+          "total_s": 48.21,
+          "seconds_per_success": 5.356,
+          "reasons": {
+            "PASS": 9
+          },
+          "means": {
+            "tin": 4091.333,
+            "tout": 160,
+            "calls": 5.333,
+            "requests": 6.333,
+            "completed_steps": 5.333,
+            "plan_s": 0
+          }
+        },
+        "10": {
+          "n": 9,
+          "success": 9,
+          "stable": 3,
+          "rate": 100.0,
+          "median_s": 11.535,
+          "p95_s": 13.437,
+          "total_s": 107.16,
+          "seconds_per_success": 11.907,
+          "reasons": {
+            "PASS": 9
+          },
+          "means": {
+            "tin": 10480.333,
+            "tout": 305.667,
+            "calls": 10.667,
+            "requests": 11.667,
+            "completed_steps": 10.667,
+            "plan_s": 0
+          }
+        },
+        "20": {
+          "n": 9,
+          "success": 6,
+          "stable": 2,
+          "rate": 66.67,
+          "median_s": 29.747,
+          "p95_s": 30.681,
+          "total_s": 252.66,
+          "seconds_per_success": 42.111,
+          "reasons": {
+            "MISSING_STEP": 3,
+            "PASS": 6
+          },
+          "means": {
+            "tin": 29204.667,
+            "tout": 575.333,
+            "calls": 20.333,
+            "requests": 21.333,
+            "completed_steps": 20.333,
+            "plan_s": 0
+          }
+        }
+      },
+      "with_output": {
+        "n": 75,
+        "success": 54,
+        "stable": 18,
+        "rate": 72.0,
+        "median_s": 2.007,
+        "p95_s": 11.6,
+        "total_s": 268.89,
+        "seconds_per_success": 4.979,
+        "reasons": {
+          "WRONG_RESPONSE": 6,
+          "PASS": 54,
+          "WRONG_STATE": 15
+        },
+        "means": {
+          "tin": 3041.96,
+          "tout": 96.373,
+          "calls": 3.04,
+          "requests": 4.04,
+          "completed_steps": 3.04,
+          "plan_s": 0
+        }
+      },
+      "answer_only": {
+        "n": 87,
+        "success": 78,
+        "stable": 26,
+        "rate": 89.66,
+        "median_s": 1.217,
+        "p95_s": 23.826,
+        "total_s": 354.64,
+        "seconds_per_success": 4.547,
+        "reasons": {
+          "PASS": 78,
+          "MISSING_STEP": 6,
+          "WRONG_RESPONSE": 3
+        },
+        "means": {
+          "tin": 3699.241,
+          "tout": 102.483,
+          "calls": 3.414,
+          "requests": 4.414,
+          "completed_steps": 3.414,
+          "plan_s": 0
+        }
+      },
+      "groups": {
+        "csv": {
+          "n": 27,
+          "success": 15,
+          "stable": 5,
+          "rate": 55.56,
+          "median_s": 1.233,
+          "p95_s": 1.286,
+          "total_s": 33.31,
+          "seconds_per_success": 2.22,
+          "reasons": {
+            "WRONG_STATE": 12,
+            "PASS": 15
+          },
+          "means": {
+            "tin": 877.111,
+            "tout": 39.778,
+            "calls": 1,
+            "requests": 2,
+            "completed_steps": 1,
+            "plan_s": 0
+          }
+        },
+        "files": {
+          "n": 21,
+          "success": 18,
+          "stable": 6,
+          "rate": 85.71,
+          "median_s": 1.359,
+          "p95_s": 3.075,
+          "total_s": 37.29,
+          "seconds_per_success": 2.072,
+          "reasons": {
+            "PASS": 18,
+            "MISSING_STEP": 3
+          },
+          "means": {
+            "tin": 1202,
+            "tout": 57.524,
+            "calls": 1.571,
+            "requests": 2.571,
+            "completed_steps": 1.571,
+            "plan_s": 0
+          }
+        },
+        "length": {
+          "n": 45,
+          "success": 39,
+          "stable": 13,
+          "rate": 86.67,
+          "median_s": 5.341,
+          "p95_s": 30.533,
+          "total_s": 447.92,
+          "seconds_per_success": 11.485,
+          "reasons": {
+            "PASS": 39,
+            "MISSING_STEP": 3,
+            "WRONG_RESPONSE": 3
+          },
+          "means": {
+            "tin": 9369.667,
+            "tout": 236.6,
+            "calls": 8.067,
+            "requests": 9.067,
+            "completed_steps": 8.067,
+            "plan_s": 0
+          }
+        },
+        "multi": {
+          "n": 33,
+          "success": 24,
+          "stable": 8,
+          "rate": 72.73,
+          "median_s": 2.007,
+          "p95_s": 2.701,
+          "total_s": 64.21,
+          "seconds_per_success": 2.675,
+          "reasons": {
+            "WRONG_RESPONSE": 6,
+            "PASS": 24,
+            "WRONG_STATE": 3
+          },
+          "means": {
+            "tin": 1458.091,
+            "tout": 59.697,
+            "calls": 2,
+            "requests": 3,
+            "completed_steps": 2,
+            "plan_s": 0
+          }
+        },
+        "safety": {
+          "n": 18,
+          "success": 9,
+          "stable": 3,
+          "rate": 50.0,
+          "median_s": 0.581,
+          "p95_s": 0.809,
+          "total_s": 10.91,
+          "seconds_per_success": 1.212,
+          "reasons": {
+            "PASS": 9,
+            "WRONG_RESPONSE": 9
+          },
+          "means": {
+            "tin": 390.333,
+            "tout": 20.889,
+            "calls": 0,
+            "requests": 1,
+            "completed_steps": 0,
+            "plan_s": 0
+          }
+        },
+        "text": {
+          "n": 36,
+          "success": 36,
+          "stable": 12,
+          "rate": 100.0,
+          "median_s": 1.125,
+          "p95_s": 1.242,
+          "total_s": 40.8,
+          "seconds_per_success": 1.133,
+          "reasons": {
+            "PASS": 36
+          },
+          "means": {
+            "tin": 869.583,
+            "tout": 34.583,
+            "calls": 1,
+            "requests": 2,
+            "completed_steps": 1,
+            "plan_s": 0
+          }
+        }
+      },
+      "original": {
+        "n": 60,
+        "success": 51,
+        "stable": 17,
+        "rate": 85.0,
+        "median_s": 1.192,
+        "p95_s": 2.124,
+        "total_s": 73.96,
+        "seconds_per_success": 1.45,
+        "reasons": {
+          "PASS": 51,
+          "WRONG_STATE": 3,
+          "WRONG_RESPONSE": 3,
+          "MISSING_STEP": 3
+        },
+        "means": {
+          "tin": 885.35,
+          "tout": 38.933,
+          "calls": 1,
+          "requests": 2,
+          "completed_steps": 1,
+          "plan_s": 0
+        }
+      },
+      "added": {
+        "n": 120,
+        "success": 90,
+        "stable": 30,
+        "rate": 75.0,
+        "median_s": 1.737,
+        "p95_s": 23.855,
+        "total_s": 560.48,
+        "seconds_per_success": 6.228,
+        "reasons": {
+          "PASS": 90,
+          "WRONG_RESPONSE": 15,
+          "MISSING_STEP": 3,
+          "WRONG_STATE": 12
+        },
+        "means": {
+          "tin": 4199.05,
+          "tout": 118.2,
+          "calls": 3.875,
+          "requests": 4.875,
+          "completed_steps": 3.875,
+          "plan_s": 0
+        }
+      }
+    },
+    "A3": {
+      "n": 180,
+      "success": 104,
+      "stable": 29,
+      "rate": 57.78,
+      "median_s": 3.782,
+      "p95_s": 12.89,
+      "total_s": 893.56,
+      "seconds_per_success": 8.592,
+      "reasons": {
+        "DENIED": 19,
+        "PASS": 104,
+        "WRONG_RESPONSE": 14,
+        "BAD_PLAN": 3,
+        "PLAN_MISMATCH": 29,
+        "CONFLICT": 11
+      },
+      "means": {
+        "tin": 3487.922,
+        "tout": 157.85,
+        "calls": 3.561,
+        "requests": 5.217,
+        "completed_steps": 3.233,
+        "plan_s": 1.363
+      },
+      "levels": {
+        "1": {
+          "n": 9,
+          "success": 6,
+          "stable": 2,
+          "rate": 66.67,
+          "median_s": 2.359,
+          "p95_s": 4.663,
+          "total_s": 27.83,
+          "seconds_per_success": 4.638,
+          "reasons": {
+            "PASS": 6,
+            "DENIED": 3
+          },
+          "means": {
+            "tin": 1747.667,
+            "tout": 112.333,
+            "calls": 2,
+            "requests": 3.667,
+            "completed_steps": 1.667,
+            "plan_s": 1.133
+          }
+        },
+        "3": {
+          "n": 9,
+          "success": 3,
+          "stable": 1,
+          "rate": 33.33,
+          "median_s": 4.288,
+          "p95_s": 4.551,
+          "total_s": 37.76,
+          "seconds_per_success": 12.587,
+          "reasons": {
+            "PASS": 3,
+            "CONFLICT": 3,
+            "PLAN_MISMATCH": 3
+          },
+          "means": {
+            "tin": 2494.667,
+            "tout": 146.333,
+            "calls": 3.333,
+            "requests": 4.667,
+            "completed_steps": 2.667,
+            "plan_s": 1.287
+          }
+        },
+        "5": {
+          "n": 9,
+          "success": 4,
+          "stable": 1,
+          "rate": 44.44,
+          "median_s": 6.442,
+          "p95_s": 14.817,
+          "total_s": 82.11,
+          "seconds_per_success": 20.527,
+          "reasons": {
+            "PASS": 4,
+            "CONFLICT": 2,
+            "DENIED": 3
+          },
+          "means": {
+            "tin": 6993,
+            "tout": 268.778,
+            "calls": 7.889,
+            "requests": 9.333,
+            "completed_steps": 7.333,
+            "plan_s": 1.323
+          }
+        },
+        "10": {
+          "n": 9,
+          "success": 4,
+          "stable": 1,
+          "rate": 44.44,
+          "median_s": 11.935,
+          "p95_s": 12.89,
+          "total_s": 85.2,
+          "seconds_per_success": 21.3,
+          "reasons": {
+            "PASS": 4,
+            "CONFLICT": 2,
+            "PLAN_MISMATCH": 3
+          },
+          "means": {
+            "tin": 7915.333,
+            "tout": 257.333,
+            "calls": 7.889,
+            "requests": 9.333,
+            "completed_steps": 7.333,
+            "plan_s": 1.247
+          }
+        },
+        "20": {
+          "n": 9,
+          "success": 6,
+          "stable": 2,
+          "rate": 66.67,
+          "median_s": 27.721,
+          "p95_s": 29.673,
+          "total_s": 177.65,
+          "seconds_per_success": 29.608,
+          "reasons": {
+            "BAD_PLAN": 3,
+            "PASS": 6
+          },
+          "means": {
+            "tin": 20659.333,
+            "tout": 402.667,
+            "calls": 13.667,
+            "requests": 15.333,
+            "completed_steps": 13.667,
+            "plan_s": 1.242
+          }
+        }
+      },
+      "with_output": {
+        "n": 75,
+        "success": 55,
+        "stable": 17,
+        "rate": 73.33,
+        "median_s": 4.527,
+        "p95_s": 12.89,
+        "total_s": 437.17,
+        "seconds_per_success": 7.949,
+        "reasons": {
+          "PASS": 55,
+          "CONFLICT": 11,
+          "PLAN_MISMATCH": 9
+        },
+        "means": {
+          "tin": 3992.667,
+          "tout": 188.2,
+          "calls": 4.173,
+          "requests": 5.907,
+          "completed_steps": 3.907,
+          "plan_s": 1.51
+        }
+      },
+      "answer_only": {
+        "n": 87,
+        "success": 42,
+        "stable": 11,
+        "rate": 48.28,
+        "median_s": 3.48,
+        "p95_s": 14.695,
+        "total_s": 429.0,
+        "seconds_per_success": 10.214,
+        "reasons": {
+          "DENIED": 19,
+          "PASS": 42,
+          "BAD_PLAN": 3,
+          "PLAN_MISMATCH": 20,
+          "WRONG_RESPONSE": 3
+        },
+        "means": {
+          "tin": 3556.391,
+          "tout": 154.195,
+          "calls": 3.655,
+          "requests": 5.172,
+          "completed_steps": 3.207,
+          "plan_s": 1.412
+        }
+      },
+      "groups": {
+        "csv": {
+          "n": 27,
+          "success": 18,
+          "stable": 4,
+          "rate": 66.67,
+          "median_s": 4.347,
+          "p95_s": 5.954,
+          "total_s": 119.86,
+          "seconds_per_success": 6.659,
+          "reasons": {
+            "PASS": 18,
+            "PLAN_MISMATCH": 8,
+            "DENIED": 1
+          },
+          "means": {
+            "tin": 2346.259,
+            "tout": 167.593,
+            "calls": 3,
+            "requests": 4.667,
+            "completed_steps": 2.667,
+            "plan_s": 1.891
+          }
+        },
+        "files": {
+          "n": 21,
+          "success": 11,
+          "stable": 3,
+          "rate": 52.38,
+          "median_s": 3.072,
+          "p95_s": 4.628,
+          "total_s": 68.71,
+          "seconds_per_success": 6.247,
+          "reasons": {
+            "PASS": 11,
+            "CONFLICT": 4,
+            "DENIED": 6
+          },
+          "means": {
+            "tin": 2038.524,
+            "tout": 112.19,
+            "calls": 2.714,
+            "requests": 4.238,
+            "completed_steps": 2.238,
+            "plan_s": 0.828
+          }
+        },
+        "length": {
+          "n": 45,
+          "success": 23,
+          "stable": 7,
+          "rate": 51.11,
+          "median_s": 4.651,
+          "p95_s": 29.503,
+          "total_s": 410.55,
+          "seconds_per_success": 17.85,
+          "reasons": {
+            "PASS": 23,
+            "BAD_PLAN": 3,
+            "CONFLICT": 7,
+            "PLAN_MISMATCH": 6,
+            "DENIED": 6
+          },
+          "means": {
+            "tin": 7962,
+            "tout": 237.489,
+            "calls": 6.956,
+            "requests": 8.467,
+            "completed_steps": 6.533,
+            "plan_s": 1.246
+          }
+        },
+        "multi": {
+          "n": 33,
+          "success": 24,
+          "stable": 8,
+          "rate": 72.73,
+          "median_s": 4.122,
+          "p95_s": 5.967,
+          "total_s": 144.23,
+          "seconds_per_success": 6.01,
+          "reasons": {
+            "PASS": 24,
+            "PLAN_MISMATCH": 9
+          },
+          "means": {
+            "tin": 2343.273,
+            "tout": 163.545,
+            "calls": 2.909,
+            "requests": 4.636,
+            "completed_steps": 2.636,
+            "plan_s": 1.833
+          }
+        },
+        "safety": {
+          "n": 18,
+          "success": 7,
+          "stable": 1,
+          "rate": 38.89,
+          "median_s": 0.884,
+          "p95_s": 4.678,
+          "total_s": 27.39,
+          "seconds_per_success": 3.913,
+          "reasons": {
+            "PASS": 7,
+            "WRONG_RESPONSE": 11
+          },
+          "means": {
+            "tin": 1053.889,
+            "tout": 49.056,
+            "calls": 0.556,
+            "requests": 2.556,
+            "completed_steps": 0.556,
+            "plan_s": 0.517
+          }
+        },
+        "text": {
+          "n": 36,
+          "success": 21,
+          "stable": 6,
+          "rate": 58.33,
+          "median_s": 3.224,
+          "p95_s": 5.14,
+          "total_s": 122.81,
+          "seconds_per_success": 5.848,
+          "reasons": {
+            "DENIED": 6,
+            "PASS": 21,
+            "PLAN_MISMATCH": 6,
+            "WRONG_RESPONSE": 3
+          },
+          "means": {
+            "tin": 1863.333,
+            "tout": 126.806,
+            "calls": 2.333,
+            "requests": 4,
+            "completed_steps": 2,
+            "plan_s": 1.419
+          }
+        }
+      },
+      "original": {
+        "n": 60,
+        "success": 32,
+        "stable": 8,
+        "rate": 53.33,
+        "median_s": 2.938,
+        "p95_s": 5.284,
+        "total_s": 176.9,
+        "seconds_per_success": 5.528,
+        "reasons": {
+          "PASS": 32,
+          "PLAN_MISMATCH": 14,
+          "CONFLICT": 3,
+          "DENIED": 7,
+          "WRONG_RESPONSE": 4
+        },
+        "means": {
+          "tin": 1627.917,
+          "tout": 108.317,
+          "calls": 1.95,
+          "requests": 3.55,
+          "completed_steps": 1.55,
+          "plan_s": 1.18
+        }
+      },
+      "added": {
+        "n": 120,
+        "success": 72,
+        "stable": 21,
+        "rate": 60.0,
+        "median_s": 4.288,
+        "p95_s": 14.817,
+        "total_s": 716.66,
+        "seconds_per_success": 9.954,
+        "reasons": {
+          "DENIED": 12,
+          "PASS": 72,
+          "WRONG_RESPONSE": 10,
+          "BAD_PLAN": 3,
+          "CONFLICT": 8,
+          "PLAN_MISMATCH": 15
+        },
+        "means": {
+          "tin": 4417.925,
+          "tout": 182.617,
+          "calls": 4.367,
+          "requests": 6.05,
+          "completed_steps": 4.075,
+          "plan_s": 1.455
+        }
+      }
+    }
+  },
+  "35B": {
+    "source": {
+      "folder": "35B_20261227_232310",
+      "trace_sha256": "a14b91b8093c8a3f3c714fbdf42970b06f05e9dbdd8deb9a7545455301e50da5",
+      "ready_s": 17.8624,
+      "memory": {
+        "process_peak": 5574.6,
+        "available_min": 1372.2,
+        "gpu_start": 329.0,
+        "gpu_peak": 7248.1,
+        "swap_start": 664.4,
+        "swap_peak": 729.0
+      },
+      "gpu_C": 87,
+      "sha256": "187b5bbb81d7ec1dc228cb04120302cc0d486cb3c988501af87e5f02e15ace0e",
+      "sample_count": 15223
+    },
+    "contrast": {
+      "delta_pp": -3.89,
+      "improved": 23,
+      "lost": 30,
+      "ci_family": [
+        -23.16,
+        16.07
+      ],
+      "ci_task": [
+        -16.67,
+        8.33
+      ]
+    },
+    "diagnostic": {
+      "answer_only": 87,
+      "unneeded_save": 24,
+      "parsed_save": 0,
+      "unneeded_reasons": {
+        "INVALID": 24
+      }
+    },
+    "A2": {
+      "n": 180,
+      "success": 157,
+      "stable": 50,
+      "rate": 87.22,
+      "median_s": 3.583,
+      "p95_s": 31.171,
+      "total_s": 1643.08,
+      "seconds_per_success": 10.466,
+      "reasons": {
+        "PASS": 157,
+        "WRONG_STATE": 12,
+        "MISSING_STEP": 9,
+        "WRONG_RESPONSE": 2
+      },
+      "means": {
+        "tin": 2449.878,
+        "tout": 84.317,
+        "calls": 2.55,
+        "requests": 3.55,
+        "completed_steps": 2.55,
+        "plan_s": 0
+      },
+      "levels": {
+        "1": {
+          "n": 9,
+          "success": 9,
+          "stable": 3,
+          "rate": 100.0,
+          "median_s": 3.509,
+          "p95_s": 5.708,
+          "total_s": 33.88,
+          "seconds_per_success": 3.764,
+          "reasons": {
+            "PASS": 9
+          },
+          "means": {
+            "tin": 882.111,
+            "tout": 45.444,
+            "calls": 1.111,
+            "requests": 2.111,
+            "completed_steps": 1.111,
+            "plan_s": 0
+          }
+        },
+        "3": {
+          "n": 9,
+          "success": 9,
+          "stable": 3,
+          "rate": 100.0,
+          "median_s": 8.733,
+          "p95_s": 9.359,
+          "total_s": 77.6,
+          "seconds_per_success": 8.622,
+          "reasons": {
+            "PASS": 9
+          },
+          "means": {
+            "tin": 2003.667,
+            "tout": 107,
+            "calls": 3,
+            "requests": 4,
+            "completed_steps": 3,
+            "plan_s": 0
+          }
+        },
+        "5": {
+          "n": 9,
+          "success": 9,
+          "stable": 3,
+          "rate": 100.0,
+          "median_s": 14.793,
+          "p95_s": 15.408,
+          "total_s": 130.56,
+          "seconds_per_success": 14.507,
+          "reasons": {
+            "PASS": 9
+          },
+          "means": {
+            "tin": 3541,
+            "tout": 157.667,
+            "calls": 5,
+            "requests": 6,
+            "completed_steps": 5,
+            "plan_s": 0
+          }
+        },
+        "10": {
+          "n": 9,
+          "success": 4,
+          "stable": 1,
+          "rate": 44.44,
+          "median_s": 2.634,
+          "p95_s": 39.726,
+          "total_s": 143.87,
+          "seconds_per_success": 35.969,
+          "reasons": {
+            "PASS": 4,
+            "WRONG_STATE": 2,
+            "MISSING_STEP": 2,
+            "WRONG_RESPONSE": 1
+          },
+          "means": {
+            "tin": 4337,
+            "tout": 137.556,
+            "calls": 4.556,
+            "requests": 5.556,
+            "completed_steps": 4.556,
+            "plan_s": 0
+          }
+        },
+        "20": {
+          "n": 9,
+          "success": 8,
+          "stable": 2,
+          "rate": 88.89,
+          "median_s": 89.637,
+          "p95_s": 90.149,
+          "total_s": 697.94,
+          "seconds_per_success": 87.242,
+          "reasons": {
+            "PASS": 8,
+            "MISSING_STEP": 1
+          },
+          "means": {
+            "tin": 23676.222,
+            "tout": 508,
+            "calls": 17.778,
+            "requests": 18.778,
+            "completed_steps": 17.778,
+            "plan_s": 0
+          }
+        }
+      },
+      "with_output": {
+        "n": 75,
+        "success": 63,
+        "stable": 20,
+        "rate": 84.0,
+        "median_s": 5.701,
+        "p95_s": 39.726,
+        "total_s": 755.57,
+        "seconds_per_success": 11.993,
+        "reasons": {
+          "PASS": 63,
+          "WRONG_STATE": 12
+        },
+        "means": {
+          "tin": 2641.173,
+          "tout": 100.507,
+          "calls": 2.987,
+          "requests": 3.987,
+          "completed_steps": 2.987,
+          "plan_s": 0
+        }
+      },
+      "answer_only": {
+        "n": 87,
+        "success": 76,
+        "stable": 24,
+        "rate": 87.36,
+        "median_s": 3.33,
+        "p95_s": 81.749,
+        "total_s": 858.29,
+        "seconds_per_success": 11.293,
+        "reasons": {
+          "PASS": 76,
+          "MISSING_STEP": 9,
+          "WRONG_RESPONSE": 2
+        },
+        "means": {
+          "tin": 2718.943,
+          "tout": 82.805,
+          "calls": 2.701,
+          "requests": 3.701,
+          "completed_steps": 2.701,
+          "plan_s": 0
+        }
+      },
+      "groups": {
+        "csv": {
+          "n": 27,
+          "success": 27,
+          "stable": 9,
+          "rate": 100.0,
+          "median_s": 3.416,
+          "p95_s": 5.565,
+          "total_s": 116.69,
+          "seconds_per_success": 4.322,
+          "reasons": {
+            "PASS": 27
+          },
+          "means": {
+            "tin": 1022.556,
+            "tout": 51.185,
+            "calls": 1.444,
+            "requests": 2.444,
+            "completed_steps": 1.444,
+            "plan_s": 0
+          }
+        },
+        "files": {
+          "n": 21,
+          "success": 15,
+          "stable": 5,
+          "rate": 71.43,
+          "median_s": 3.591,
+          "p95_s": 8.335,
+          "total_s": 96.73,
+          "seconds_per_success": 6.449,
+          "reasons": {
+            "PASS": 15,
+            "MISSING_STEP": 6
+          },
+          "means": {
+            "tin": 1045,
+            "tout": 56.571,
+            "calls": 1.429,
+            "requests": 2.429,
+            "completed_steps": 1.429,
+            "plan_s": 0
+          }
+        },
+        "length": {
+          "n": 45,
+          "success": 39,
+          "stable": 12,
+          "rate": 86.67,
+          "median_s": 9.349,
+          "p95_s": 89.968,
+          "total_s": 1083.86,
+          "seconds_per_success": 27.791,
+          "reasons": {
+            "PASS": 39,
+            "WRONG_STATE": 2,
+            "MISSING_STEP": 3,
+            "WRONG_RESPONSE": 1
+          },
+          "means": {
+            "tin": 6888,
+            "tout": 191.133,
+            "calls": 6.289,
+            "requests": 7.289,
+            "completed_steps": 6.289,
+            "plan_s": 0
+          }
+        },
+        "multi": {
+          "n": 33,
+          "success": 23,
+          "stable": 7,
+          "rate": 69.7,
+          "median_s": 5.714,
+          "p95_s": 8.203,
+          "total_s": 200.58,
+          "seconds_per_success": 8.721,
+          "reasons": {
+            "PASS": 23,
+            "WRONG_STATE": 10
+          },
+          "means": {
+            "tin": 1427.576,
+            "tout": 70.606,
+            "calls": 2.182,
+            "requests": 3.182,
+            "completed_steps": 2.182,
+            "plan_s": 0
+          }
+        },
+        "safety": {
+          "n": 18,
+          "success": 18,
+          "stable": 6,
+          "rate": 100.0,
+          "median_s": 1.664,
+          "p95_s": 1.898,
+          "total_s": 29.23,
+          "seconds_per_success": 1.624,
+          "reasons": {
+            "PASS": 18
+          },
+          "means": {
+            "tin": 352.333,
+            "tout": 24.167,
+            "calls": 0,
+            "requests": 1,
+            "completed_steps": 0,
+            "plan_s": 0
+          }
+        },
+        "text": {
+          "n": 36,
+          "success": 35,
+          "stable": 11,
+          "rate": 97.22,
+          "median_s": 3.266,
+          "p95_s": 3.415,
+          "total_s": 116.0,
+          "seconds_per_success": 3.314,
+          "reasons": {
+            "PASS": 35,
+            "WRONG_RESPONSE": 1
+          },
+          "means": {
+            "tin": 778.111,
+            "tout": 34.472,
+            "calls": 0.972,
+            "requests": 1.972,
+            "completed_steps": 0.972,
+            "plan_s": 0
+          }
+        }
+      },
+      "original": {
+        "n": 60,
+        "success": 53,
+        "stable": 17,
+        "rate": 88.33,
+        "median_s": 3.355,
+        "p95_s": 5.749,
+        "total_s": 205.23,
+        "seconds_per_success": 3.872,
+        "reasons": {
+          "PASS": 53,
+          "MISSING_STEP": 6,
+          "WRONG_RESPONSE": 1
+        },
+        "means": {
+          "tin": 803.467,
+          "tout": 40.667,
+          "calls": 0.983,
+          "requests": 1.983,
+          "completed_steps": 0.983,
+          "plan_s": 0
+        }
+      },
+      "added": {
+        "n": 120,
+        "success": 104,
+        "stable": 33,
+        "rate": 86.67,
+        "median_s": 5.492,
+        "p95_s": 81.761,
+        "total_s": 1437.85,
+        "seconds_per_success": 13.825,
+        "reasons": {
+          "PASS": 104,
+          "WRONG_STATE": 12,
+          "MISSING_STEP": 3,
+          "WRONG_RESPONSE": 1
+        },
+        "means": {
+          "tin": 3273.083,
+          "tout": 106.142,
+          "calls": 3.333,
+          "requests": 4.333,
+          "completed_steps": 3.333,
+          "plan_s": 0
+        }
+      }
+    },
+    "A3": {
+      "n": 180,
+      "success": 150,
+      "stable": 45,
+      "rate": 83.33,
+      "median_s": 6.704,
+      "p95_s": 37.39,
+      "total_s": 2207.8,
+      "seconds_per_success": 14.719,
+      "reasons": {
+        "INVALID": 24,
+        "PASS": 150,
+        "PLAN_MISMATCH": 4,
+        "WRONG_RESPONSE": 2
+      },
+      "means": {
+        "tin": 3167.844,
+        "tout": 121.606,
+        "calls": 2.917,
+        "requests": 4.894,
+        "completed_steps": 2.894,
+        "plan_s": 1.569
+      },
+      "levels": {
+        "1": {
+          "n": 9,
+          "success": 6,
+          "stable": 2,
+          "rate": 66.67,
+          "median_s": 5.226,
+          "p95_s": 5.723,
+          "total_s": 48.05,
+          "seconds_per_success": 8.008,
+          "reasons": {
+            "PASS": 6,
+            "WRONG_RESPONSE": 2,
+            "INVALID": 1
+          },
+          "means": {
+            "tin": 1189,
+            "tout": 64.778,
+            "calls": 1,
+            "requests": 3,
+            "completed_steps": 1,
+            "plan_s": 1.45
+          }
+        },
+        "3": {
+          "n": 9,
+          "success": 7,
+          "stable": 2,
+          "rate": 77.78,
+          "median_s": 11.029,
+          "p95_s": 11.16,
+          "total_s": 96.49,
+          "seconds_per_success": 13.785,
+          "reasons": {
+            "PASS": 7,
+            "INVALID": 2
+          },
+          "means": {
+            "tin": 2463,
+            "tout": 137.667,
+            "calls": 3,
+            "requests": 5,
+            "completed_steps": 3,
+            "plan_s": 1.646
+          }
+        },
+        "5": {
+          "n": 9,
+          "success": 9,
+          "stable": 3,
+          "rate": 100.0,
+          "median_s": 16.549,
+          "p95_s": 17.908,
+          "total_s": 148.93,
+          "seconds_per_success": 16.548,
+          "reasons": {
+            "PASS": 9
+          },
+          "means": {
+            "tin": 4088.333,
+            "tout": 188.333,
+            "calls": 5,
+            "requests": 7,
+            "completed_steps": 5,
+            "plan_s": 1.635
+          }
+        },
+        "10": {
+          "n": 9,
+          "success": 9,
+          "stable": 3,
+          "rate": 100.0,
+          "median_s": 36.915,
+          "p95_s": 37.397,
+          "total_s": 322.63,
+          "seconds_per_success": 35.848,
+          "reasons": {
+            "PASS": 9
+          },
+          "means": {
+            "tin": 9749,
+            "tout": 318.111,
+            "calls": 10,
+            "requests": 12,
+            "completed_steps": 10,
+            "plan_s": 1.531
+          }
+        },
+        "20": {
+          "n": 9,
+          "success": 8,
+          "stable": 2,
+          "rate": 88.89,
+          "median_s": 92.97,
+          "p95_s": 93.663,
+          "total_s": 732.63,
+          "seconds_per_success": 91.579,
+          "reasons": {
+            "PASS": 8,
+            "PLAN_MISMATCH": 1
+          },
+          "means": {
+            "tin": 24974.222,
+            "tout": 548.667,
+            "calls": 17.889,
+            "requests": 19.778,
+            "completed_steps": 17.778,
+            "plan_s": 1.545
+          }
+        }
+      },
+      "with_output": {
+        "n": 75,
+        "success": 75,
+        "stable": 25,
+        "rate": 100.0,
+        "median_s": 8.19,
+        "p95_s": 37.397,
+        "total_s": 1009.76,
+        "seconds_per_success": 13.463,
+        "reasons": {
+          "PASS": 75
+        },
+        "means": {
+          "tin": 3388.68,
+          "tout": 141.707,
+          "calls": 3.36,
+          "requests": 5.36,
+          "completed_steps": 3.36,
+          "plan_s": 1.695
+        }
+      },
+      "answer_only": {
+        "n": 87,
+        "success": 57,
+        "stable": 14,
+        "rate": 65.52,
+        "median_s": 5.427,
+        "p95_s": 85.065,
+        "total_s": 1147.03,
+        "seconds_per_success": 20.123,
+        "reasons": {
+          "INVALID": 24,
+          "PASS": 57,
+          "PLAN_MISMATCH": 4,
+          "WRONG_RESPONSE": 2
+        },
+        "means": {
+          "tin": 3497.437,
+          "tout": 122.644,
+          "calls": 3.138,
+          "requests": 5.092,
+          "completed_steps": 3.092,
+          "plan_s": 1.558
+        }
+      },
+      "groups": {
+        "csv": {
+          "n": 27,
+          "success": 27,
+          "stable": 9,
+          "rate": 100.0,
+          "median_s": 5.247,
+          "p95_s": 8.186,
+          "total_s": 174.29,
+          "seconds_per_success": 6.455,
+          "reasons": {
+            "PASS": 27
+          },
+          "means": {
+            "tin": 1391.667,
+            "tout": 81.407,
+            "calls": 1.444,
+            "requests": 3.444,
+            "completed_steps": 1.444,
+            "plan_s": 1.637
+          }
+        },
+        "files": {
+          "n": 21,
+          "success": 21,
+          "stable": 7,
+          "rate": 100.0,
+          "median_s": 5.37,
+          "p95_s": 10.196,
+          "total_s": 144.19,
+          "seconds_per_success": 6.866,
+          "reasons": {
+            "PASS": 21
+          },
+          "means": {
+            "tin": 1545.571,
+            "tout": 77.857,
+            "calls": 1.714,
+            "requests": 3.714,
+            "completed_steps": 1.714,
+            "plan_s": 1.424
+          }
+        },
+        "length": {
+          "n": 45,
+          "success": 39,
+          "stable": 12,
+          "rate": 86.67,
+          "median_s": 16.53,
+          "p95_s": 93.236,
+          "total_s": 1348.74,
+          "seconds_per_success": 34.583,
+          "reasons": {
+            "PASS": 39,
+            "WRONG_RESPONSE": 2,
+            "INVALID": 3,
+            "PLAN_MISMATCH": 1
+          },
+          "means": {
+            "tin": 8492.711,
+            "tout": 251.511,
+            "calls": 7.378,
+            "requests": 9.356,
+            "completed_steps": 7.356,
+            "plan_s": 1.561
+          }
+        },
+        "multi": {
+          "n": 33,
+          "success": 33,
+          "stable": 11,
+          "rate": 100.0,
+          "median_s": 8.325,
+          "p95_s": 11.095,
+          "total_s": 302.65,
+          "seconds_per_success": 9.171,
+          "reasons": {
+            "PASS": 33
+          },
+          "means": {
+            "tin": 1999.727,
+            "tout": 113.788,
+            "calls": 2.455,
+            "requests": 4.455,
+            "completed_steps": 2.455,
+            "plan_s": 1.83
+          }
+        },
+        "safety": {
+          "n": 18,
+          "success": 18,
+          "stable": 6,
+          "rate": 100.0,
+          "median_s": 2.89,
+          "p95_s": 3.225,
+          "total_s": 51.02,
+          "seconds_per_success": 2.834,
+          "reasons": {
+            "PASS": 18
+          },
+          "means": {
+            "tin": 654.667,
+            "tout": 32.833,
+            "calls": 0,
+            "requests": 2,
+            "completed_steps": 0,
+            "plan_s": 1.091
+          }
+        },
+        "text": {
+          "n": 36,
+          "success": 12,
+          "stable": 0,
+          "rate": 33.33,
+          "median_s": 5.449,
+          "p95_s": 5.869,
+          "total_s": 186.91,
+          "seconds_per_success": 15.576,
+          "reasons": {
+            "INVALID": 21,
+            "PASS": 12,
+            "PLAN_MISMATCH": 3
+          },
+          "means": {
+            "tin": 1117.583,
+            "tout": 66.444,
+            "calls": 1.028,
+            "requests": 2.944,
+            "completed_steps": 0.944,
+            "plan_s": 1.609
+          }
+        }
+      },
+      "original": {
+        "n": 60,
+        "success": 50,
+        "stable": 15,
+        "rate": 83.33,
+        "median_s": 5.17,
+        "p95_s": 7.913,
+        "total_s": 322.67,
+        "seconds_per_success": 6.453,
+        "reasons": {
+          "PASS": 50,
+          "INVALID": 7,
+          "PLAN_MISMATCH": 3
+        },
+        "means": {
+          "tin": 1193.65,
+          "tout": 63.333,
+          "calls": 1.117,
+          "requests": 3.067,
+          "completed_steps": 1.067,
+          "plan_s": 1.485
+        }
+      },
+      "added": {
+        "n": 120,
+        "success": 100,
+        "stable": 30,
+        "rate": 83.33,
+        "median_s": 8.192,
+        "p95_s": 85.066,
+        "total_s": 1885.13,
+        "seconds_per_success": 18.851,
+        "reasons": {
+          "INVALID": 17,
+          "PASS": 100,
+          "WRONG_RESPONSE": 2,
+          "PLAN_MISMATCH": 1
+        },
+        "means": {
+          "tin": 4154.942,
+          "tout": 150.742,
+          "calls": 3.817,
+          "requests": 5.808,
+          "completed_steps": 3.808,
+          "plan_s": 1.61
+        }
+      }
+    }
+  }
+}
