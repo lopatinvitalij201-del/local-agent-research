@@ -95,6 +95,12 @@ def run(args, experiment=None):
                 available = psutil.virtual_memory().available
                 samples.append([elapsed(), p.memory_info().rss,available,
                                 nv.nvmlDeviceGetMemoryInfo(gpu).used,psutil.swap_memory().used, nv.nvmlDeviceGetTemperature(gpu, nv.NVML_TEMPERATURE_GPU)])
+                if getattr(args, "track_clocks", False):
+                    try:
+                        samples[-1].extend([nv.nvmlDeviceGetClockInfo(gpu,nv.NVML_CLOCK_GRAPHICS),
+                                            nv.nvmlDeviceGetCurrentClocksEventReasons(gpu)])
+                    except nv.NVMLError:
+                        samples[-1].extend([None,None])
                 if len(samples) >= 8 and max(x[2] for x in samples[-8:]) < 750*2**20:
                     result["stop_reason"] = "low RAM"
                     proc.terminate()
