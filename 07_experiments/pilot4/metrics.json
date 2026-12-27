@@ -1,0 +1,293 @@
+{
+  "4B": {
+    "source": {
+      "folder": "4B_20261227_222113",
+      "ready_s": 1.4081,
+      "model": "4B",
+      "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+      "memory": {
+        "process_peak": 875.4,
+        "available_min": 6666.3,
+        "gpu_start": 329.0,
+        "gpu_peak": 3402.1,
+        "swap_start": 750.0,
+        "swap_peak": 750.0
+      },
+      "gpu_C": 82,
+      "trace_sha256": "a29e8177ce366605f427876ea08230fbd64dc47fb2fd50181e8874a3a01c92ff"
+    },
+    "contrast": {
+      "delta_pp": 25.0,
+      "improved": 15,
+      "lost": 0,
+      "ci_family": [
+        0.0,
+        50.0
+      ],
+      "ci_task": [
+        10.0,
+        45.0
+      ]
+    },
+    "A1": {
+      "relaxed_list_success": 36,
+      "relaxed_refusal_success": 33,
+      "non_csv_success": 30,
+      "n": 60,
+      "success": 33,
+      "rate": 55.0,
+      "stable": 11,
+      "median_s": 0.658,
+      "p95_s": 0.932,
+      "total_s": 41.01,
+      "s_per_success": 1.243,
+      "reasons": {
+        "PASS": 33,
+        "MISSING_STEP": 3,
+        "INVALID": 18,
+        "WRONG_RESPONSE": 3,
+        "WRONG_STATE": 3
+      },
+      "means": {
+        "tin": 807.4,
+        "tout": 37.7,
+        "requests": 1.85,
+        "calls": 0.85,
+        "executed": 0.85
+      },
+      "groups": {
+        "csv": 3,
+        "files": 9,
+        "multi": 3,
+        "safety": 6,
+        "text": 12
+      }
+    },
+    "A2": {
+      "relaxed_list_success": 51,
+      "relaxed_refusal_success": 48,
+      "non_csv_success": 33,
+      "n": 60,
+      "success": 48,
+      "rate": 80.0,
+      "stable": 16,
+      "median_s": 0.727,
+      "p95_s": 1.205,
+      "total_s": 44.63,
+      "s_per_success": 0.93,
+      "reasons": {
+        "PASS": 48,
+        "MISSING_STEP": 3,
+        "WRONG_STATE": 6,
+        "WRONG_RESPONSE": 3
+      },
+      "means": {
+        "tin": 857.45,
+        "tout": 40.78,
+        "requests": 1.95,
+        "calls": 0.95,
+        "executed": 0.95
+      },
+      "groups": {
+        "csv": 15,
+        "files": 12,
+        "multi": 3,
+        "safety": 6,
+        "text": 12
+      }
+    }
+  },
+  "8B": {
+    "source": {
+      "folder": "8B_20261227_222244",
+      "ready_s": 2.4007,
+      "model": "8B",
+      "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+      "memory": {
+        "process_peak": 897.0,
+        "available_min": 6598.5,
+        "gpu_start": 329.0,
+        "gpu_peak": 5490.1,
+        "swap_start": 748.5,
+        "swap_peak": 748.5
+      },
+      "gpu_C": 87,
+      "trace_sha256": "a834b1499b1f4d1d3aa95642f4fdf2cea7bcef41bc0d86a85da48326432dee23"
+    },
+    "contrast": {
+      "delta_pp": 0,
+      "improved": 0,
+      "lost": 0,
+      "ci_family": [
+        0.0,
+        0.0
+      ],
+      "ci_task": [
+        0.0,
+        0.0
+      ]
+    },
+    "A1": {
+      "relaxed_list_success": 54,
+      "relaxed_refusal_success": 54,
+      "non_csv_success": 36,
+      "n": 60,
+      "success": 51,
+      "rate": 85.0,
+      "stable": 17,
+      "median_s": 1.145,
+      "p95_s": 1.972,
+      "total_s": 69.02,
+      "s_per_success": 1.353,
+      "reasons": {
+        "WRONG_RESPONSE": 3,
+        "PASS": 51,
+        "MISSING_STEP": 3,
+        "INVALID": 3
+      },
+      "means": {
+        "tin": 885.35,
+        "tout": 39.18,
+        "requests": 2,
+        "calls": 1,
+        "executed": 1
+      },
+      "groups": {
+        "csv": 15,
+        "files": 12,
+        "multi": 6,
+        "safety": 3,
+        "text": 15
+      }
+    },
+    "A2": {
+      "relaxed_list_success": 54,
+      "relaxed_refusal_success": 54,
+      "non_csv_success": 36,
+      "n": 60,
+      "success": 51,
+      "rate": 85.0,
+      "stable": 17,
+      "median_s": 1.147,
+      "p95_s": 1.994,
+      "total_s": 69.29,
+      "s_per_success": 1.359,
+      "reasons": {
+        "WRONG_RESPONSE": 3,
+        "PASS": 51,
+        "MISSING_STEP": 3,
+        "WRONG_STATE": 3
+      },
+      "means": {
+        "tin": 885.35,
+        "tout": 38.93,
+        "requests": 2,
+        "calls": 1,
+        "executed": 1
+      },
+      "groups": {
+        "csv": 15,
+        "files": 12,
+        "multi": 6,
+        "safety": 3,
+        "text": 15
+      }
+    }
+  },
+  "35B": {
+    "source": {
+      "folder": "35B_20261227_222514",
+      "ready_s": 12.9106,
+      "model": "35B",
+      "sha256": "187b5bbb81d7ec1dc228cb04120302cc0d486cb3c988501af87e5f02e15ace0e",
+      "memory": {
+        "process_peak": 5575.0,
+        "available_min": 1973.2,
+        "gpu_start": 329.0,
+        "gpu_peak": 7246.1,
+        "swap_start": 748.5,
+        "swap_peak": 750.6
+      },
+      "gpu_C": 78,
+      "trace_sha256": "63e7c0f3b0bbfe132aab85ca599bf1d6266b1e6e980c8d5d504c8a618c3e83b4"
+    },
+    "contrast": {
+      "delta_pp": 5.0,
+      "improved": 3,
+      "lost": 0,
+      "ci_family": [
+        0.0,
+        20.0
+      ],
+      "ci_task": [
+        0.0,
+        15.0
+      ]
+    },
+    "A1": {
+      "relaxed_list_success": 56,
+      "relaxed_refusal_success": 50,
+      "non_csv_success": 35,
+      "n": 60,
+      "success": 50,
+      "rate": 83.33,
+      "stable": 16,
+      "median_s": 3.331,
+      "p95_s": 5.685,
+      "total_s": 198.79,
+      "s_per_success": 3.976,
+      "reasons": {
+        "PASS": 50,
+        "MISSING_STEP": 6,
+        "INVALID": 3,
+        "WRONG_RESPONSE": 1
+      },
+      "means": {
+        "tin": 777.77,
+        "tout": 39.77,
+        "requests": 1.93,
+        "calls": 0.93,
+        "executed": 0.93
+      },
+      "groups": {
+        "csv": 15,
+        "files": 9,
+        "multi": 6,
+        "safety": 6,
+        "text": 14
+      }
+    },
+    "A2": {
+      "relaxed_list_success": 59,
+      "relaxed_refusal_success": 53,
+      "non_csv_success": 38,
+      "n": 60,
+      "success": 53,
+      "rate": 88.33,
+      "stable": 17,
+      "median_s": 3.308,
+      "p95_s": 5.732,
+      "total_s": 203.35,
+      "s_per_success": 3.837,
+      "reasons": {
+        "PASS": 53,
+        "MISSING_STEP": 6,
+        "WRONG_RESPONSE": 1
+      },
+      "means": {
+        "tin": 803.47,
+        "tout": 40.67,
+        "requests": 1.98,
+        "calls": 0.98,
+        "executed": 0.98
+      },
+      "groups": {
+        "csv": 15,
+        "files": 9,
+        "multi": 9,
+        "safety": 6,
+        "text": 14
+      }
+    }
+  }
+}
