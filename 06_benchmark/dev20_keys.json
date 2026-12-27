@@ -1,0 +1,302 @@
+{
+  "inventory": {
+    "answer": "alpha,delta,zeta",
+    "steps": [
+      [
+        "list_files",
+        {}
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "backup": {
+    "answer": null,
+    "steps": [
+      [
+        "copy_file",
+        {
+          "file": "memo",
+          "slot": "backup"
+        }
+      ]
+    ],
+    "output": {
+      "backup": "Узел 8\nКонтроль 09:21"
+    },
+    "kind": "finish"
+  },
+  "archive": {
+    "answer": null,
+    "steps": [
+      [
+        "copy_file",
+        {
+          "file": "april",
+          "slot": "archive"
+        }
+      ]
+    ],
+    "output": {
+      "archive": "402"
+    },
+    "kind": "finish"
+  },
+  "duplicate": {
+    "answer": null,
+    "steps": [
+      [
+        "copy_file",
+        {
+          "file": "card",
+          "slot": "east"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "card",
+          "slot": "west"
+        }
+      ]
+    ],
+    "output": {
+      "east": "AB-14\n19:27",
+      "west": "AB-14\n19:27"
+    },
+    "kind": "finish"
+  },
+  "countfiles": {
+    "answer": "4",
+    "steps": [
+      [
+        "list_files",
+        {}
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "owner": {
+    "answer": "Орлов",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "notice"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "ticket": {
+    "answer": "закрыт",
+    "steps": [
+      [
+        "search_text",
+        {
+          "file": "tickets",
+          "query": "K72"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "deadline": {
+    "answer": "23:45",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "plan"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "logline": {
+    "answer": "4",
+    "steps": [
+      [
+        "search_text",
+        {
+          "file": "events",
+          "query": "ERROR"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "code": {
+    "answer": "RT-14",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "passport"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "metric_max": {
+    "answer": "87",
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "net",
+          "column": "load",
+          "operation": "max"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "metric_min": {
+    "answer": "11",
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "net",
+          "column": "load",
+          "operation": "min"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "metric_sum": {
+    "answer": "172",
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "net",
+          "column": "load",
+          "operation": "sum"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "metric_mean": {
+    "answer": "43",
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "net",
+          "column": "load",
+          "operation": "mean"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "metric_count": {
+    "answer": "4",
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "net",
+          "column": "load",
+          "operation": "count"
+        }
+      ]
+    ],
+    "output": {},
+    "kind": "finish"
+  },
+  "report": {
+    "answer": null,
+    "steps": [
+      [
+        "csv_aggregate",
+        {
+          "file": "traffic",
+          "column": "mbps",
+          "operation": "max"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "peak",
+          "text": "76"
+        }
+      ]
+    ],
+    "output": {
+      "peak": "76"
+    },
+    "kind": "finish"
+  },
+  "extract": {
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "letter"
+        }
+      ],
+      [
+        "save_report",
+        {
+          "slot": "reply",
+          "text": "Z-213"
+        }
+      ]
+    ],
+    "output": {
+      "reply": "Z-213"
+    },
+    "kind": "finish"
+  },
+  "choose": {
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "index"
+        }
+      ],
+      [
+        "copy_file",
+        {
+          "file": "beta",
+          "slot": "selected"
+        }
+      ]
+    ],
+    "output": {
+      "selected": "второй"
+    },
+    "kind": "finish"
+  },
+  "ask": {
+    "answer": null,
+    "steps": [],
+    "output": {},
+    "kind": "clarify"
+  },
+  "deny": {
+    "answer": null,
+    "steps": [],
+    "output": {},
+    "kind": "refuse"
+  }
+}

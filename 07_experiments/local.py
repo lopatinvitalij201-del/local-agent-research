@@ -49,7 +49,7 @@ def check(answer, expected):
     return answer == expected
 
 
-def run(args):
+def run(args, experiment=None):
     m = MODELS[args.model]
     path = ROOT / "04_models/cache" / m["file"]
     if not path.exists() or path.stat().st_size != m["bytes"]:
@@ -119,6 +119,10 @@ def run(args):
             time.sleep(.1)
         result["ready_s"] = elapsed()
         print(out, "ready", elapsed(),flush=True)
+        if experiment is not None:
+            experiment(base, out, samples, elapsed)
+            result["completed"] = True
+            return
         if args.serve:
             print(base,"Ctrl+C to stop",flush=True)
             if args.check_ui:
