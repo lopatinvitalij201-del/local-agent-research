@@ -1,0 +1,14 @@
+**/__pycache__/
+.venv/
+.env*
+*.gguf
+*.safetensors
+*.log
+*.sqlite*
+.ipynb_checkpoints/
+04_models/cache/
+06_benchmark/private/
+08_results/*
+!08_results/.gitkeep
+03_environment/live.json
+~$*
