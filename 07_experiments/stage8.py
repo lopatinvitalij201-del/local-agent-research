@@ -48,7 +48,7 @@ def execute(t,db,generate):
         return rag7.execute(db,t["scope"],t["prompt"],"A5",generate)
     return adaptive.execute({k:t[k] for k in ("prompt","files","slots")},"A4",generate)
 
-def run(db,rep,policy,out,*,requests=None):
+def run(db,rep,policy,out,*,requests=None,planner=None):
     tasks=list(queue(rep) if requests is None else requests)
     i=0
     resident=None
@@ -58,6 +58,15 @@ def run(db,rep,policy,out,*,requests=None):
     decision=None
     seed=20261227+rep
     start=now()
+    plan=None
+    planning_s=0.
+    if planner is not None:
+        public=[{k:t[k] for k in ("scope","interface","files","slots","prompt")} for t in tasks]
+        schedule,plan=planner(public,db)
+        if sorted(index for index,d in schedule)!=list(range(len(tasks))):
+            raise ValueError("Invalid schedule")
+        tasks=[tasks[index] for index,d in schedule]
+        planning_s=now()-start
     def consume(base=None,path=None,samples=None,elapsed=None):
         nonlocal i,resident,last,decision,item,archive,route_s,switch
         if base:
@@ -70,8 +79,9 @@ def run(db,rep,policy,out,*,requests=None):
             if decision is None:
                 item=now()
                 archive=db.archive(t["scope"]) if t["interface"]=="archive" else {}
-                decision=router8.select(t["prompt"],t["interface"],t["files"],t["slots"],archive,
+                decision=schedule[i][1] if plan is not None else router8.select(t["prompt"],t["interface"],t["files"],t["slots"],archive,
                                         db.encoder.tokenizer,resident,180,policy)
+                if decision.resident!=resident:raise RuntimeError("Unexpected resident")
                 route_s=now()-item
                 switch=decision.target not in ("L0",resident)
             if decision.target not in ("L0",resident):
@@ -94,6 +104,8 @@ def run(db,rep,policy,out,*,requests=None):
             row.update(task=t["id"],group=t["group"],policy=policy,rep=rep,seed=seed,position=i,
                        decision=asdict(decision),start=item-start,end=end-start,route_s=route_s,
                        switch=switch,infer_s=end-infer,wall=end-item,server=path.name if path else None)
+            if plan is not None:
+                row["arrival_index"]=schedule[i][0]
             rows.append(row)
             i+=1
             decision=None
@@ -108,6 +120,7 @@ def run(db,rep,policy,out,*,requests=None):
         servers[-1]["released"]=now()-start
     duration=now()-start
     record=dict(rep=rep,policy=policy,duration=duration,servers=servers,rows=rows)
+    if plan is not None:record.update(plan=plan,planning_s=planning_s)
     file=out/f"{rep}_{policy}.json"
     file.write_text(json.dumps(record,ensure_ascii=False),"utf8")
     print("DONE",rep,policy,round(duration,2),len(rows),flush=True)

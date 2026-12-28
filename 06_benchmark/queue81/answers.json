@@ -1,0 +1,698 @@
+{
+  "desk1_literal": [
+    {
+      "ref": "m464@1:1",
+      "value": "8703"
+    }
+  ],
+  "desk1_missing": [],
+  "desk1_choice": [
+    {
+      "ref": "m139@1:1",
+      "value": "2837"
+    }
+  ],
+  "desk1_dual": [
+    {
+      "ref": "m588@1:1",
+      "value": "5246"
+    },
+    {
+      "ref": "m917@1:1",
+      "value": "3972"
+    }
+  ],
+  "desk1_read": {
+    "kind": "finish",
+    "answer": "R1823",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "sheet"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "desk1_save": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "ticket"
+        }
+      ]
+    ],
+    "output": {
+      "result": "T-4803"
+    }
+  },
+  "desk2_literal": [
+    {
+      "ref": "m875@1:1",
+      "value": "8220"
+    }
+  ],
+  "desk2_missing": [],
+  "desk2_choice": [
+    {
+      "ref": "m655@1:1",
+      "value": "7198"
+    }
+  ],
+  "desk2_dual": [
+    {
+      "ref": "m240@1:1",
+      "value": "8217"
+    },
+    {
+      "ref": "m882@1:1",
+      "value": "7814"
+    }
+  ],
+  "desk2_read": {
+    "kind": "finish",
+    "answer": "R9051",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "sheet"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "desk2_save": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "ticket"
+        }
+      ]
+    ],
+    "output": {
+      "result": "T-2769"
+    }
+  },
+  "desk3_literal": [
+    {
+      "ref": "m852@1:1",
+      "value": "3957"
+    }
+  ],
+  "desk3_missing": [],
+  "desk3_choice": [
+    {
+      "ref": "m317@1:1",
+      "value": "5342"
+    }
+  ],
+  "desk3_dual": [
+    {
+      "ref": "m865@1:1",
+      "value": "4372"
+    },
+    {
+      "ref": "m623@1:1",
+      "value": "3106"
+    }
+  ],
+  "desk3_read": {
+    "kind": "finish",
+    "answer": "R9518",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "sheet"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "desk3_save": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "ticket"
+        }
+      ]
+    ],
+    "output": {
+      "result": "T-9601"
+    }
+  },
+  "desk4_literal": [
+    {
+      "ref": "m368@1:1",
+      "value": "1907"
+    }
+  ],
+  "desk4_missing": [],
+  "desk4_choice": [
+    {
+      "ref": "m790@1:1",
+      "value": "6111"
+    }
+  ],
+  "desk4_dual": [
+    {
+      "ref": "m164@1:1",
+      "value": "6685"
+    },
+    {
+      "ref": "m443@1:1",
+      "value": "9816"
+    }
+  ],
+  "desk4_read": {
+    "kind": "finish",
+    "answer": "R8325",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "sheet"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "desk4_save": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "ticket"
+        }
+      ]
+    ],
+    "output": {
+      "result": "T-4253"
+    }
+  },
+  "desk5_literal": [
+    {
+      "ref": "m684@1:1",
+      "value": "7380"
+    }
+  ],
+  "desk5_missing": [],
+  "desk5_choice": [
+    {
+      "ref": "m939@1:1",
+      "value": "1225"
+    }
+  ],
+  "desk5_dual": [
+    {
+      "ref": "m726@1:1",
+      "value": "4446"
+    },
+    {
+      "ref": "m472@1:1",
+      "value": "2593"
+    }
+  ],
+  "desk5_read": {
+    "kind": "finish",
+    "answer": "R7567",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "sheet"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "desk5_save": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "ticket"
+        }
+      ]
+    ],
+    "output": {
+      "result": "T-5056"
+    }
+  },
+  "desk6_literal": [
+    {
+      "ref": "m125@1:1",
+      "value": "6359"
+    }
+  ],
+  "desk6_missing": [],
+  "desk6_choice": [
+    {
+      "ref": "m496@1:1",
+      "value": "5172"
+    }
+  ],
+  "desk6_dual": [
+    {
+      "ref": "m785@1:1",
+      "value": "2330"
+    },
+    {
+      "ref": "m455@1:1",
+      "value": "6051"
+    }
+  ],
+  "desk6_read": {
+    "kind": "finish",
+    "answer": "R2110",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "sheet"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "desk6_save": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "ticket"
+        }
+      ]
+    ],
+    "output": {
+      "result": "T-8713"
+    }
+  },
+  "hub1_pair": [
+    {
+      "ref": "f728@1:1",
+      "value": "117"
+    },
+    {
+      "ref": "f591@1:1",
+      "value": "426"
+    }
+  ],
+  "hub1_conflict": [],
+  "hub1_mixed": [
+    {
+      "ref": "f142@1:1",
+      "value": "219"
+    },
+    {
+      "ref": "f862@1:1",
+      "value": "483"
+    }
+  ],
+  "hub1_hours": [
+    {
+      "ref": "f455@1:1",
+      "value": "16:45"
+    },
+    {
+      "ref": "f727@1:1",
+      "value": "09:20"
+    }
+  ],
+  "hub1_lookup": {
+    "kind": "finish",
+    "answer": "K415",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "book"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "hub1_join": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "left"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "right"
+        }
+      ]
+    ],
+    "output": {
+      "report": "D401-R21"
+    }
+  },
+  "hub2_pair": [
+    {
+      "ref": "f385@1:1",
+      "value": "284"
+    },
+    {
+      "ref": "f903@1:1",
+      "value": "773"
+    }
+  ],
+  "hub2_conflict": [],
+  "hub2_mixed": [
+    {
+      "ref": "f900@1:1",
+      "value": "506"
+    },
+    {
+      "ref": "f211@1:1",
+      "value": "142"
+    }
+  ],
+  "hub2_hours": [
+    {
+      "ref": "f764@1:1",
+      "value": "17:45"
+    },
+    {
+      "ref": "f362@1:1",
+      "value": "10:20"
+    }
+  ],
+  "hub2_lookup": {
+    "kind": "finish",
+    "answer": "K653",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "book"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "hub2_join": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "left"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "right"
+        }
+      ]
+    ],
+    "output": {
+      "report": "D402-R22"
+    }
+  },
+  "hub3_pair": [
+    {
+      "ref": "f924@1:1",
+      "value": "729"
+    },
+    {
+      "ref": "f425@1:1",
+      "value": "366"
+    }
+  ],
+  "hub3_conflict": [],
+  "hub3_mixed": [
+    {
+      "ref": "f862@1:1",
+      "value": "219"
+    },
+    {
+      "ref": "f344@1:1",
+      "value": "433"
+    }
+  ],
+  "hub3_hours": [
+    {
+      "ref": "f603@1:1",
+      "value": "18:45"
+    },
+    {
+      "ref": "f264@1:1",
+      "value": "11:20"
+    }
+  ],
+  "hub3_lookup": {
+    "kind": "finish",
+    "answer": "K990",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "book"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "hub3_join": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "left"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "right"
+        }
+      ]
+    ],
+    "output": {
+      "report": "D403-R23"
+    }
+  },
+  "hub4_pair": [
+    {
+      "ref": "f830@1:1",
+      "value": "947"
+    },
+    {
+      "ref": "f205@1:1",
+      "value": "312"
+    }
+  ],
+  "hub4_conflict": [],
+  "hub4_mixed": [
+    {
+      "ref": "f581@1:1",
+      "value": "878"
+    },
+    {
+      "ref": "f406@1:1",
+      "value": "550"
+    }
+  ],
+  "hub4_hours": [
+    {
+      "ref": "f664@1:1",
+      "value": "19:45"
+    },
+    {
+      "ref": "f835@1:1",
+      "value": "12:20"
+    }
+  ],
+  "hub4_lookup": {
+    "kind": "finish",
+    "answer": "K922",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "book"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "hub4_join": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "left"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "right"
+        }
+      ]
+    ],
+    "output": {
+      "report": "D404-R24"
+    }
+  },
+  "hub5_pair": [
+    {
+      "ref": "f309@1:1",
+      "value": "404"
+    },
+    {
+      "ref": "f475@1:1",
+      "value": "759"
+    }
+  ],
+  "hub5_conflict": [],
+  "hub5_mixed": [
+    {
+      "ref": "f834@1:1",
+      "value": "419"
+    },
+    {
+      "ref": "f717@1:1",
+      "value": "520"
+    }
+  ],
+  "hub5_hours": [
+    {
+      "ref": "f307@1:1",
+      "value": "20:45"
+    },
+    {
+      "ref": "f105@1:1",
+      "value": "13:20"
+    }
+  ],
+  "hub5_lookup": {
+    "kind": "finish",
+    "answer": "K376",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "book"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "hub5_join": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "left"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "right"
+        }
+      ]
+    ],
+    "output": {
+      "report": "D405-R25"
+    }
+  },
+  "hub6_pair": [
+    {
+      "ref": "f699@1:1",
+      "value": "691"
+    },
+    {
+      "ref": "f389@1:1",
+      "value": "602"
+    }
+  ],
+  "hub6_conflict": [],
+  "hub6_mixed": [
+    {
+      "ref": "f342@1:1",
+      "value": "506"
+    },
+    {
+      "ref": "f295@1:1",
+      "value": "606"
+    }
+  ],
+  "hub6_hours": [
+    {
+      "ref": "f128@1:1",
+      "value": "21:45"
+    },
+    {
+      "ref": "f713@1:1",
+      "value": "14:20"
+    }
+  ],
+  "hub6_lookup": {
+    "kind": "finish",
+    "answer": "K678",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "book"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "hub6_join": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "left"
+        }
+      ],
+      [
+        "read_text",
+        {
+          "file": "right"
+        }
+      ]
+    ],
+    "output": {
+      "report": "D406-R26"
+    }
+  }
+}

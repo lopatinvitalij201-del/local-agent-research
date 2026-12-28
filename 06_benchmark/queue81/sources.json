@@ -1,0 +1,1472 @@
+[
+  {
+    "scope": "desk1",
+    "doc": "m464",
+    "text": "Каскад | кабинет | 8703",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m917",
+    "text": "Каскад | пост | 3972",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m347",
+    "text": "Каскад | номер заявки | 5609",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m139",
+    "text": "Каскад | номер договора | 2837",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m197",
+    "text": "Каскад | зал | 6789",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m849",
+    "text": "Каскад | шкаф | 1638",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m256",
+    "text": "Каскад | линия | 4593",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m136",
+    "text": "Каскад | смена | 7469",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m271",
+    "text": "Каскад-К | кабинет | 6881",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m588",
+    "text": "Каскад-К | пост | 5246",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m321",
+    "text": "Каскад-К | номер заявки | 6425",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m512",
+    "text": "Каскад-К | номер договора | 2499",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m301",
+    "text": "Каскад-К | зал | 4093",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m521",
+    "text": "Каскад-К | шкаф | 1149",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m958",
+    "text": "Каскад-К | линия | 5450",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk1",
+    "doc": "m216",
+    "text": "Каскад-К | смена | 9799",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m875",
+    "text": "Сирень | кабинет | 8220",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m882",
+    "text": "Сирень | пост | 7814",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m551",
+    "text": "Сирень | номер заявки | 8740",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m655",
+    "text": "Сирень | номер договора | 7198",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m424",
+    "text": "Сирень | зал | 9244",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m951",
+    "text": "Сирень | шкаф | 8124",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m283",
+    "text": "Сирень | линия | 3320",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m597",
+    "text": "Сирень | смена | 5702",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m484",
+    "text": "Сирень-К | кабинет | 7696",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m240",
+    "text": "Сирень-К | пост | 8217",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m175",
+    "text": "Сирень-К | номер заявки | 2526",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m934",
+    "text": "Сирень-К | номер договора | 2801",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m790",
+    "text": "Сирень-К | зал | 2508",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m273",
+    "text": "Сирень-К | шкаф | 3923",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m238",
+    "text": "Сирень-К | линия | 8798",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk2",
+    "doc": "m462",
+    "text": "Сирень-К | смена | 3715",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m852",
+    "text": "Каскад 9 | кабинет | 3957",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m623",
+    "text": "Каскад 9 | пост | 3106",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m381",
+    "text": "Каскад 9 | номер заявки | 6681",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m317",
+    "text": "Каскад 9 | номер договора | 5342",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m154",
+    "text": "Каскад 9 | зал | 2061",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m805",
+    "text": "Каскад 9 | шкаф | 2732",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m248",
+    "text": "Каскад 9 | линия | 4114",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m149",
+    "text": "Каскад 9 | смена | 9462",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m421",
+    "text": "Каскад 9-К | кабинет | 7590",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m865",
+    "text": "Каскад 9-К | пост | 4372",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m432",
+    "text": "Каскад 9-К | номер заявки | 6090",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m193",
+    "text": "Каскад 9-К | номер договора | 1209",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m494",
+    "text": "Каскад 9-К | зал | 5610",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m338",
+    "text": "Каскад 9-К | шкаф | 6299",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m339",
+    "text": "Каскад 9-К | линия | 8694",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk3",
+    "doc": "m633",
+    "text": "Каскад 9-К | смена | 8026",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m368",
+    "text": "Кристалл | кабинет | 1907",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m443",
+    "text": "Кристалл | пост | 9816",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m172",
+    "text": "Кристалл | номер заявки | 5761",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m790",
+    "text": "Кристалл | номер договора | 6111",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m829",
+    "text": "Кристалл | зал | 7283",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m866",
+    "text": "Кристалл | шкаф | 6487",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m182",
+    "text": "Кристалл | линия | 9103",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m168",
+    "text": "Кристалл | смена | 1438",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m686",
+    "text": "Кристалл-К | кабинет | 7754",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m164",
+    "text": "Кристалл-К | пост | 6685",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m960",
+    "text": "Кристалл-К | номер заявки | 6495",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m387",
+    "text": "Кристалл-К | номер договора | 7249",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m800",
+    "text": "Кристалл-К | зал | 8384",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m462",
+    "text": "Кристалл-К | шкаф | 5922",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m890",
+    "text": "Кристалл-К | линия | 8756",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk4",
+    "doc": "m786",
+    "text": "Кристалл-К | смена | 5309",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m684",
+    "text": "Парус | кабинет | 7380",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m472",
+    "text": "Парус | пост | 2593",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m227",
+    "text": "Парус | номер заявки | 4997",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m939",
+    "text": "Парус | номер договора | 1225",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m258",
+    "text": "Парус | зал | 1314",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m415",
+    "text": "Парус | шкаф | 7436",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m473",
+    "text": "Парус | линия | 9313",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m777",
+    "text": "Парус | смена | 3825",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m869",
+    "text": "Парус-К | кабинет | 9015",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m726",
+    "text": "Парус-К | пост | 4446",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m800",
+    "text": "Парус-К | номер заявки | 8044",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m541",
+    "text": "Парус-К | номер договора | 7947",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m581",
+    "text": "Парус-К | зал | 2786",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m345",
+    "text": "Парус-К | шкаф | 4263",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m379",
+    "text": "Парус-К | линия | 6729",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk5",
+    "doc": "m899",
+    "text": "Парус-К | смена | 6883",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m125",
+    "text": "Зелёный бор | кабинет | 6359",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m455",
+    "text": "Зелёный бор | пост | 6051",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m880",
+    "text": "Зелёный бор | номер заявки | 5342",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m496",
+    "text": "Зелёный бор | номер договора | 5172",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m811",
+    "text": "Зелёный бор | зал | 1688",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m781",
+    "text": "Зелёный бор | шкаф | 9220",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m273",
+    "text": "Зелёный бор | линия | 6418",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m151",
+    "text": "Зелёный бор | смена | 6022",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m710",
+    "text": "Зелёный бор-К | кабинет | 5551",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m785",
+    "text": "Зелёный бор-К | пост | 2330",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m512",
+    "text": "Зелёный бор-К | номер заявки | 2010",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m500",
+    "text": "Зелёный бор-К | номер договора | 1971",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m286",
+    "text": "Зелёный бор-К | зал | 4726",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m873",
+    "text": "Зелёный бор-К | шкаф | 2603",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m898",
+    "text": "Зелёный бор-К | линия | 6152",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "desk6",
+    "doc": "m396",
+    "text": "Зелёный бор-К | смена | 7307",
+    "kind": "doc",
+    "session": "past"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f142",
+    "text": "Зенит | лифт | 219",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f195",
+    "text": "Зенит | подъезд | 213",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f591",
+    "text": "Зенит | место | 426",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f728",
+    "text": "Зенит | ряд | 117",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f969",
+    "text": "Зенит | телефон | 680",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f877",
+    "text": "Зенит | кабинет | 267",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f319",
+    "text": "Зенит | этаж | 144",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f727",
+    "text": "Зенит | начало | 09:20",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f124",
+    "text": "Зенит | конец | 15:45",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f972",
+    "text": "Зенит-Д | лифт | 595",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f862",
+    "text": "Зенит-Д | подъезд | 483",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f682",
+    "text": "Зенит-Д | место | 684",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f881",
+    "text": "Зенит-Д | ряд | 284",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f479",
+    "text": "Зенит-Д | телефон | 960",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f601",
+    "text": "Зенит-Д | кабинет | 635",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f237",
+    "text": "Зенит-Д | этаж | 548",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f735",
+    "text": "Зенит-Д | начало | 10:20",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f455",
+    "text": "Зенит-Д | конец | 16:45",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub1",
+    "doc": "f915",
+    "text": "Зенит | телефон | 1027",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f900",
+    "text": "Купол-3 | лифт | 506",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f135",
+    "text": "Купол-3 | подъезд | 237",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f903",
+    "text": "Купол-3 | место | 773",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f385",
+    "text": "Купол-3 | ряд | 284",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f777",
+    "text": "Купол-3 | телефон | 613",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f854",
+    "text": "Купол-3 | кабинет | 168",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f151",
+    "text": "Купол-3 | этаж | 839",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f362",
+    "text": "Купол-3 | начало | 10:20",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f496",
+    "text": "Купол-3 | конец | 16:45",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f295",
+    "text": "Купол-3-Д | лифт | 676",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f211",
+    "text": "Купол-3-Д | подъезд | 142",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f220",
+    "text": "Купол-3-Д | место | 402",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f121",
+    "text": "Купол-3-Д | ряд | 459",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f119",
+    "text": "Купол-3-Д | телефон | 493",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f359",
+    "text": "Купол-3-Д | кабинет | 123",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f180",
+    "text": "Купол-3-Д | этаж | 168",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f103",
+    "text": "Купол-3-Д | начало | 11:20",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f764",
+    "text": "Купол-3-Д | конец | 17:45",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub2",
+    "doc": "f852",
+    "text": "Купол-3 | телефон | 1233",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f862",
+    "text": "Северная линия | лифт | 219",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f570",
+    "text": "Северная линия | подъезд | 898",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f425",
+    "text": "Северная линия | место | 366",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f924",
+    "text": "Северная линия | ряд | 729",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f405",
+    "text": "Северная линия | телефон | 904",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f278",
+    "text": "Северная линия | кабинет | 290",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f942",
+    "text": "Северная линия | этаж | 159",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f264",
+    "text": "Северная линия | начало | 11:20",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f326",
+    "text": "Северная линия | конец | 17:45",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f973",
+    "text": "Северная линия-Д | лифт | 880",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f344",
+    "text": "Северная линия-Д | подъезд | 433",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f134",
+    "text": "Северная линия-Д | место | 739",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f447",
+    "text": "Северная линия-Д | ряд | 159",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f954",
+    "text": "Северная линия-Д | телефон | 794",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f261",
+    "text": "Северная линия-Д | кабинет | 884",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f213",
+    "text": "Северная линия-Д | этаж | 604",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f126",
+    "text": "Северная линия-Д | начало | 12:20",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f603",
+    "text": "Северная линия-Д | конец | 18:45",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub3",
+    "doc": "f105",
+    "text": "Северная линия | телефон | 1703",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f581",
+    "text": "Ландыш | лифт | 878",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f255",
+    "text": "Ландыш | подъезд | 587",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f205",
+    "text": "Ландыш | место | 312",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f830",
+    "text": "Ландыш | ряд | 947",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f465",
+    "text": "Ландыш | телефон | 922",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f980",
+    "text": "Ландыш | кабинет | 221",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f324",
+    "text": "Ландыш | этаж | 423",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f835",
+    "text": "Ландыш | начало | 12:20",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f433",
+    "text": "Ландыш | конец | 18:45",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f954",
+    "text": "Ландыш-Д | лифт | 474",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f406",
+    "text": "Ландыш-Д | подъезд | 550",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f923",
+    "text": "Ландыш-Д | место | 237",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f171",
+    "text": "Ландыш-Д | ряд | 567",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f703",
+    "text": "Ландыш-Д | телефон | 253",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f213",
+    "text": "Ландыш-Д | кабинет | 145",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f529",
+    "text": "Ландыш-Д | этаж | 477",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f916",
+    "text": "Ландыш-Д | начало | 13:20",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f664",
+    "text": "Ландыш-Д | конец | 19:45",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub4",
+    "doc": "f765",
+    "text": "Ландыш | телефон | 1906",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f834",
+    "text": "Восток 8 | лифт | 419",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f705",
+    "text": "Восток 8 | подъезд | 747",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f475",
+    "text": "Восток 8 | место | 759",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f309",
+    "text": "Восток 8 | ряд | 404",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f660",
+    "text": "Восток 8 | телефон | 582",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f127",
+    "text": "Восток 8 | кабинет | 163",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f960",
+    "text": "Восток 8 | этаж | 624",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f105",
+    "text": "Восток 8 | начало | 13:20",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f425",
+    "text": "Восток 8 | конец | 19:45",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f459",
+    "text": "Восток 8-Д | лифт | 207",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f717",
+    "text": "Восток 8-Д | подъезд | 520",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f704",
+    "text": "Восток 8-Д | место | 101",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f646",
+    "text": "Восток 8-Д | ряд | 921",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f743",
+    "text": "Восток 8-Д | телефон | 110",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f401",
+    "text": "Восток 8-Д | кабинет | 438",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f357",
+    "text": "Восток 8-Д | этаж | 880",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f691",
+    "text": "Восток 8-Д | начало | 14:20",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f307",
+    "text": "Восток 8-Д | конец | 20:45",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub5",
+    "doc": "f194",
+    "text": "Восток 8 | телефон | 1141",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f342",
+    "text": "Мост | лифт | 506",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f403",
+    "text": "Мост | подъезд | 351",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f389",
+    "text": "Мост | место | 602",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f699",
+    "text": "Мост | ряд | 691",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f843",
+    "text": "Мост | телефон | 218",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f777",
+    "text": "Мост | кабинет | 896",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f334",
+    "text": "Мост | этаж | 914",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f713",
+    "text": "Мост | начало | 14:20",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f333",
+    "text": "Мост | конец | 20:45",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f700",
+    "text": "Мост-Д | лифт | 446",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f295",
+    "text": "Мост-Д | подъезд | 606",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f229",
+    "text": "Мост-Д | место | 753",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f536",
+    "text": "Мост-Д | ряд | 478",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f157",
+    "text": "Мост-Д | телефон | 571",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f974",
+    "text": "Мост-Д | кабинет | 153",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f894",
+    "text": "Мост-Д | этаж | 139",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f377",
+    "text": "Мост-Д | начало | 15:20",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f128",
+    "text": "Мост-Д | конец | 21:45",
+    "kind": "doc",
+    "session": "v1"
+  },
+  {
+    "scope": "hub6",
+    "doc": "f449",
+    "text": "Мост | телефон | 1572",
+    "kind": "doc",
+    "session": "v1"
+  }
+]
