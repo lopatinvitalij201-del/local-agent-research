@@ -7,7 +7,7 @@ import sys
 import local
 sys.path.insert(0,str(local.ROOT/"05_agent"))
 from memory7 import Encoder,Memory,ID
-import rag7
+import rag7, evidence, citation_guard
 
 def pieces(text):
     # Reserve enough tokens even for scripts with several tokens per symbol.
@@ -33,7 +33,10 @@ def main(database=None):
     query.add_argument("text")
     ask=sub.add_parser("ask")
     ask.add_argument("text")
+    ask.add_argument("--check",action="store_true",help="Сверить объект, видимость ссылки и присутствие значения")
     ask.add_argument("--model",choices=local.MODELS,default="8B")
+    exact=sub.add_parser("lookup",help="Проверка записей вида Объект | Поле | Значение без генерации")
+    exact.add_argument("text")
     sub.add_parser("history")
     sub.add_parser("list")
     args=p.parse_args()
@@ -41,7 +44,7 @@ def main(database=None):
         p.error("Use a lower-case Latin workspace ID")
     path=database or local.ROOT/"08_results/user_memory.sqlite"
     path.parent.mkdir(exist_ok=True)
-    with Memory(path,Encoder() if args.command not in ("list","history") else None) as memory:
+    with Memory(path,Encoder() if args.command not in ("list","history","lookup") else None) as memory:
         if args.command in ("remember","import"):
             if not ID.fullmatch(args.id):
                 p.error("Use a lower-case Latin document ID")
@@ -59,6 +62,14 @@ def main(database=None):
             index=memory.archive(args.scope)
             for ref in memory.retrieve(args.scope,args.text)["hybrid"]:
                 print(f"[{ref}] {index[ref]}")
+        elif args.command=="lookup":
+            archive=memory.archive(args.scope)
+            result=evidence.verify(archive,args.text,dict(status="finish",text="",visible=[],output={}))
+            print(result["status"],result["text"])
+            if result["action"]=="conflict":
+                print("В действующих записях есть противоречие.")
+            for ref in result["evidence"]:
+                print(f"[{ref}] {archive[ref]}")
         elif args.command=="ask":
             archive=memory.archive(args.scope)
             if not archive:
@@ -71,8 +82,12 @@ def main(database=None):
                                  seed=20261228,max_tokens=limit,cache_prompt=False)
                     return local.request(base+"/v1/chat/completions",payload,timeout=timeout)
                 row=rag7.execute(memory,args.scope,args.text,"A5",generate)
+                if args.check:
+                    check=citation_guard.guard(archive,args.text,row)
+                    row.update(check)
+                    print("Проверка",check["action"])
                 print(row["status"],row["text"])
-                if not row["citation_ok"]:
+                if row["status"]=="finish" and row["text"]!=evidence.ABSENT and not row["citation_ok"]:
                     print("Нет проверяемой ссылки на видимый источник.")
                 for ref in row["cited"]:
                     if ref in row["visible"]:

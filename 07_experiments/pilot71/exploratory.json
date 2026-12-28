@@ -1,0 +1,19 @@
+{
+  "4B": {
+    "total_success": 192,
+    "fallback": 24,
+    "fallback_success": 24
+  },
+  "8B": {
+    "total_success": 192,
+    "fallback": 24,
+    "fallback_success": 24
+  },
+  "35B": {
+    "total_success": 192,
+    "fallback": 24,
+    "fallback_success": 24
+  },
+  "initial_wrong_field_accepted_out_of_8": 8,
+  "wrong_field_accepted_out_of_8": 0
+}

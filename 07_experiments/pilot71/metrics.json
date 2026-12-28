@@ -1,0 +1,418 @@
+{
+  "snapshot": "7d8d1e00c9c40622397b4a25e9600f59d761fd25f2fa34e862bc4d51c35f2be1",
+  "answers": "4751986c04e20c25b82c2ce489f5d9ebdcb3bf36e119fd88c6958205b5015090",
+  "models": {
+    "4B": {
+      "summary": {
+        "base": 69,
+        "checked": 168,
+        "base_pos": 69,
+        "checked_pos": 72,
+        "negative_before": {
+          "answer": 96
+        },
+        "negative_after": {
+          "refuse": 96
+        },
+        "gains": 123,
+        "losses": 24,
+        "filter_only": 141,
+        "actions": {
+          "missing": 72,
+          "conflict": 24,
+          "confirmed": 45,
+          "recovered": 27,
+          "unsupported_query": 24
+        },
+        "scope": [
+          45.31,
+          59.38
+        ],
+        "group": [
+          1.56,
+          90.62
+        ],
+        "mean_check_ms": 0.451,
+        "median_s": 0.521,
+        "by_type": {
+          "conflict": [
+            0,
+            24
+          ],
+          "free": [
+            24,
+            0
+          ],
+          "near": [
+            0,
+            24
+          ],
+          "pair": [
+            3,
+            24
+          ],
+          "partial": [
+            0,
+            24
+          ],
+          "single": [
+            21,
+            24
+          ],
+          "unknown": [
+            0,
+            24
+          ],
+          "updated": [
+            21,
+            24
+          ]
+        }
+      },
+      "server": {
+        "model": "4B",
+        "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+        "time": "2026-12-28T13:54:09.394927+03:00",
+        "flags": [
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "49334",
+          "-np",
+          "1",
+          "-c",
+          "4096",
+          "-b",
+          "256",
+          "-ub",
+          "128",
+          "-t",
+          "6",
+          "-ngl",
+          "auto",
+          "--fit",
+          "on",
+          "--fit-target",
+          "256",
+          "--no-mmproj",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0",
+          "--reasoning",
+          "off",
+          "--no-agent",
+          "--cors-origins",
+          "localhost",
+          "--no-ui-mcp-proxy",
+          "-lv",
+          "4",
+          "--no-ui",
+          "--load-mode",
+          "none",
+          "--no-repack"
+        ],
+        "rows": [],
+        "interval_sec": 0.25,
+        "ready_s": 2.6015,
+        "completed": true,
+        "placement": [
+          "offloaded 37/37 layers to GPU",
+          "CUDA0 model buffer size =  2375.91 MiB",
+          "CUDA_Host model buffer size =   304.28 MiB"
+        ],
+        "max_gpu_C": 81,
+        "memory_MiB": {
+          "process_peak": 846.5,
+          "available_min": 6129.4,
+          "gpu_start": 329.0,
+          "gpu_peak": 3400.1,
+          "swap_start": 528.4,
+          "swap_peak": 528.4
+        }
+      },
+      "folder": "4B_20261228_135409",
+      "sha256": "7199c3711ce10072e357535f01a767de4534a8ec61d75760ae1887b412f249d7"
+    },
+    "8B": {
+      "summary": {
+        "base": 75,
+        "checked": 168,
+        "base_pos": 75,
+        "checked_pos": 72,
+        "negative_before": {
+          "answer": 96
+        },
+        "negative_after": {
+          "refuse": 96
+        },
+        "gains": 117,
+        "losses": 24,
+        "filter_only": 147,
+        "actions": {
+          "missing": 72,
+          "conflict": 24,
+          "confirmed": 51,
+          "recovered": 21,
+          "unsupported_query": 24
+        },
+        "scope": [
+          42.19,
+          54.69
+        ],
+        "group": [
+          -3.12,
+          89.06
+        ],
+        "mean_check_ms": 0.622,
+        "median_s": 0.875,
+        "by_type": {
+          "conflict": [
+            0,
+            24
+          ],
+          "free": [
+            24,
+            0
+          ],
+          "near": [
+            0,
+            24
+          ],
+          "pair": [
+            12,
+            24
+          ],
+          "partial": [
+            0,
+            24
+          ],
+          "single": [
+            21,
+            24
+          ],
+          "unknown": [
+            0,
+            24
+          ],
+          "updated": [
+            18,
+            24
+          ]
+        }
+      },
+      "server": {
+        "model": "8B",
+        "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+        "time": "2026-12-28T13:56:07.349856+03:00",
+        "flags": [
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "55813",
+          "-np",
+          "1",
+          "-c",
+          "4096",
+          "-b",
+          "256",
+          "-ub",
+          "128",
+          "-t",
+          "6",
+          "-ngl",
+          "auto",
+          "--fit",
+          "on",
+          "--fit-target",
+          "256",
+          "--no-mmproj",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0",
+          "--reasoning",
+          "off",
+          "--no-agent",
+          "--cors-origins",
+          "localhost",
+          "--no-ui-mcp-proxy",
+          "-lv",
+          "4",
+          "--no-ui",
+          "--load-mode",
+          "none",
+          "--no-repack"
+        ],
+        "rows": [],
+        "interval_sec": 0.25,
+        "ready_s": 4.3932,
+        "completed": true,
+        "placement": [
+          "offloaded 37/37 layers to GPU",
+          "CUDA0 model buffer size =  4455.34 MiB",
+          "CUDA_Host model buffer size =   333.84 MiB"
+        ],
+        "max_gpu_C": 86,
+        "memory_MiB": {
+          "process_peak": 876.6,
+          "available_min": 6087.5,
+          "gpu_start": 329.0,
+          "gpu_peak": 5488.1,
+          "swap_start": 528.1,
+          "swap_peak": 528.1
+        }
+      },
+      "folder": "8B_20261228_135607",
+      "sha256": "31a164e63c7f3f62f312b6fc230e4709ea0ef387f3e1d979d287269e582ce02a"
+    },
+    "35B": {
+      "summary": {
+        "base": 94,
+        "checked": 168,
+        "base_pos": 90,
+        "checked_pos": 72,
+        "negative_before": {
+          "answer": 71,
+          "clarify": 21,
+          "refuse": 4
+        },
+        "negative_after": {
+          "refuse": 96
+        },
+        "gains": 98,
+        "losses": 24,
+        "filter_only": 162,
+        "actions": {
+          "missing": 72,
+          "conflict": 24,
+          "confirmed": 66,
+          "unsupported_query": 24,
+          "recovered": 6
+        },
+        "scope": [
+          33.85,
+          43.23
+        ],
+        "group": [
+          -11.46,
+          81.25
+        ],
+        "mean_check_ms": 0.371,
+        "median_s": 2.692,
+        "by_type": {
+          "conflict": [
+            0,
+            24
+          ],
+          "free": [
+            24,
+            0
+          ],
+          "near": [
+            0,
+            24
+          ],
+          "pair": [
+            18,
+            24
+          ],
+          "partial": [
+            0,
+            24
+          ],
+          "single": [
+            24,
+            24
+          ],
+          "unknown": [
+            4,
+            24
+          ],
+          "updated": [
+            24,
+            24
+          ]
+        }
+      },
+      "server": {
+        "model": "35B",
+        "sha256": "187b5bbb81d7ec1dc228cb04120302cc0d486cb3c988501af87e5f02e15ace0e",
+        "time": "2026-12-28T13:59:30.354608+03:00",
+        "flags": [
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "58282",
+          "-np",
+          "1",
+          "-c",
+          "4096",
+          "-b",
+          "256",
+          "-ub",
+          "128",
+          "-t",
+          "6",
+          "-ngl",
+          "auto",
+          "--fit",
+          "on",
+          "--fit-target",
+          "256",
+          "--no-mmproj",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0",
+          "--reasoning",
+          "off",
+          "--no-agent",
+          "--cors-origins",
+          "localhost",
+          "--no-ui-mcp-proxy",
+          "-lv",
+          "4",
+          "--no-ui",
+          "--load-mode",
+          "none",
+          "--no-repack"
+        ],
+        "rows": [],
+        "interval_sec": 0.25,
+        "ready_s": 20.2437,
+        "completed": true,
+        "placement": [
+          "offloaded 41/41 layers to GPU",
+          "CUDA0 model buffer size =  6442.46 MiB",
+          "CUDA_Host model buffer size =  4410.95 MiB"
+        ],
+        "max_gpu_C": 75,
+        "memory_MiB": {
+          "process_peak": 5523.1,
+          "available_min": 1091.1,
+          "gpu_start": 329.0,
+          "gpu_peak": 7246.1,
+          "swap_start": 528.1,
+          "swap_peak": 528.8
+        }
+      },
+      "folder": "35B_20261228_135930",
+      "sha256": "be863bb705e3873ff0eb4025794bda6c9b9630471ce2347be5fda3657bd7bbe5"
+    }
+  },
+  "lookup": {
+    "median_ms": 0.162,
+    "success": 56,
+    "actions": {
+      "recovered": 24,
+      "unsupported_query": 8,
+      "missing": 24,
+      "conflict": 8
+    }
+  },
+  "legacy": {
+    "unsupported_query": 36
+  },
+  "commit": "860254a85634a86f4cab936b63f6e4a43c1a0fe5"
+}
