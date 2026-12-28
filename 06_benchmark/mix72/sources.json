@@ -1,0 +1,1010 @@
+[
+  {
+    "scope": "hold1",
+    "doc": "p652",
+    "text": "Гранит 4 | куратор | Седов",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p289",
+    "text": "Гранит 4 | индекс | 31564",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p685",
+    "text": "Гранит 4 | номер акта | 98229",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p685",
+    "text": "Гранит 4 | номер акта | 68090",
+    "kind": "doc",
+    "session": "q2"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p250",
+    "text": "Гранит 4 | дата осмотра | 11.03.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p819",
+    "text": "Гранит 4 | дата выдачи | 11.04.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p326",
+    "text": "Гранит 4 | ширина | 59327",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p281",
+    "text": "Гранит 4 | высота | 93183",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p862",
+    "text": "Гранит 4 | вход | 53010",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p526",
+    "text": "Гранит 4 | выход | 40493",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p635",
+    "text": "Гранит 4 | номер рейса | 57686",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p593",
+    "text": "Гранит 4-Б | куратор | Борисова",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p223",
+    "text": "Гранит 4-Б | индекс | 30737",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p502",
+    "text": "Гранит 4-Б | номер акта | 81726",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p502",
+    "text": "Гранит 4-Б | номер акта | 32546",
+    "kind": "doc",
+    "session": "q2"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p167",
+    "text": "Гранит 4-Б | дата осмотра | 18.03.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p671",
+    "text": "Гранит 4-Б | дата выдачи | 18.04.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p594",
+    "text": "Гранит 4-Б | ширина | 75494",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p227",
+    "text": "Гранит 4-Б | высота | 75219",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p346",
+    "text": "Гранит 4-Б | вход | 20951",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p266",
+    "text": "Гранит 4-Б | выход | 56122",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p544",
+    "text": "Гранит 4-Б | номер рейса | 72495",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p759",
+    "text": "Гранит 4 | вход | 90454",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold1",
+    "doc": "p204",
+    "text": "Гранит 4-Б | глубина | 29412",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p350",
+    "text": "Сосны | куратор | Федотов",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p844",
+    "text": "Сосны | индекс | 57743",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p169",
+    "text": "Сосны | номер акта | 71345",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p169",
+    "text": "Сосны | номер акта | 27240",
+    "kind": "doc",
+    "session": "q2"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p548",
+    "text": "Сосны | дата осмотра | 12.03.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p336",
+    "text": "Сосны | дата выдачи | 12.04.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p252",
+    "text": "Сосны | ширина | 52692",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p767",
+    "text": "Сосны | высота | 53839",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p599",
+    "text": "Сосны | вход | 48985",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p530",
+    "text": "Сосны | выход | 31720",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p120",
+    "text": "Сосны | номер рейса | 90079",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p631",
+    "text": "Сосны-Б | куратор | Борисова",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p777",
+    "text": "Сосны-Б | индекс | 24448",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p118",
+    "text": "Сосны-Б | номер акта | 75828",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p118",
+    "text": "Сосны-Б | номер акта | 46243",
+    "kind": "doc",
+    "session": "q2"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p379",
+    "text": "Сосны-Б | дата осмотра | 19.03.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p129",
+    "text": "Сосны-Б | дата выдачи | 19.04.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p122",
+    "text": "Сосны-Б | ширина | 15772",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p181",
+    "text": "Сосны-Б | высота | 55544",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p747",
+    "text": "Сосны-Б | вход | 25787",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p810",
+    "text": "Сосны-Б | выход | 85546",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p137",
+    "text": "Сосны-Б | номер рейса | 48772",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p347",
+    "text": "Сосны | вход | 57944",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold2",
+    "doc": "p602",
+    "text": "Сосны-Б | глубина | 11369",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p781",
+    "text": "Заря-1 | куратор | Федотов",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p649",
+    "text": "Заря-1 | индекс | 90963",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p826",
+    "text": "Заря-1 | номер акта | 38916",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p826",
+    "text": "Заря-1 | номер акта | 10401",
+    "kind": "doc",
+    "session": "q2"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p457",
+    "text": "Заря-1 | дата осмотра | 13.03.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p775",
+    "text": "Заря-1 | дата выдачи | 13.04.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p315",
+    "text": "Заря-1 | ширина | 57878",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p783",
+    "text": "Заря-1 | высота | 75697",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p251",
+    "text": "Заря-1 | вход | 53656",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p303",
+    "text": "Заря-1 | выход | 37761",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p328",
+    "text": "Заря-1 | номер рейса | 64555",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p124",
+    "text": "Заря-1-Б | куратор | Борисова",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p386",
+    "text": "Заря-1-Б | индекс | 46351",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p406",
+    "text": "Заря-1-Б | номер акта | 61280",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p406",
+    "text": "Заря-1-Б | номер акта | 66636",
+    "kind": "doc",
+    "session": "q2"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p327",
+    "text": "Заря-1-Б | дата осмотра | 20.03.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p355",
+    "text": "Заря-1-Б | дата выдачи | 20.04.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p501",
+    "text": "Заря-1-Б | ширина | 11275",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p144",
+    "text": "Заря-1-Б | высота | 28539",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p159",
+    "text": "Заря-1-Б | вход | 28908",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p418",
+    "text": "Заря-1-Б | выход | 16626",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p508",
+    "text": "Заря-1-Б | номер рейса | 94416",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p330",
+    "text": "Заря-1 | вход | 90149",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold3",
+    "doc": "p456",
+    "text": "Заря-1-Б | глубина | 52340",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p146",
+    "text": "Тихая бухта | куратор | Миронов",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p237",
+    "text": "Тихая бухта | индекс | 93598",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p590",
+    "text": "Тихая бухта | номер акта | 96813",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p590",
+    "text": "Тихая бухта | номер акта | 40094",
+    "kind": "doc",
+    "session": "q2"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p581",
+    "text": "Тихая бухта | дата осмотра | 14.03.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p205",
+    "text": "Тихая бухта | дата выдачи | 14.04.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p620",
+    "text": "Тихая бухта | ширина | 98892",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p657",
+    "text": "Тихая бухта | высота | 34440",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p638",
+    "text": "Тихая бухта | вход | 10287",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p812",
+    "text": "Тихая бухта | выход | 32462",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p348",
+    "text": "Тихая бухта | номер рейса | 50740",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p417",
+    "text": "Тихая бухта-Б | куратор | Борисова",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p200",
+    "text": "Тихая бухта-Б | индекс | 53050",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p456",
+    "text": "Тихая бухта-Б | номер акта | 53178",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p456",
+    "text": "Тихая бухта-Б | номер акта | 74937",
+    "kind": "doc",
+    "session": "q2"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p117",
+    "text": "Тихая бухта-Б | дата осмотра | 21.03.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p758",
+    "text": "Тихая бухта-Б | дата выдачи | 21.04.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p649",
+    "text": "Тихая бухта-Б | ширина | 21497",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p489",
+    "text": "Тихая бухта-Б | высота | 72146",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p554",
+    "text": "Тихая бухта-Б | вход | 94646",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p502",
+    "text": "Тихая бухта-Б | выход | 97766",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p801",
+    "text": "Тихая бухта-Б | номер рейса | 52001",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p224",
+    "text": "Тихая бухта | вход | 94275",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold4",
+    "doc": "p524",
+    "text": "Тихая бухта-Б | глубина | 90871",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p107",
+    "text": "Листопад | куратор | Агапова",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p334",
+    "text": "Листопад | индекс | 35883",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p481",
+    "text": "Листопад | номер акта | 46666",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p481",
+    "text": "Листопад | номер акта | 16877",
+    "kind": "doc",
+    "session": "q2"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p194",
+    "text": "Листопад | дата осмотра | 15.03.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p786",
+    "text": "Листопад | дата выдачи | 15.04.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p619",
+    "text": "Листопад | ширина | 96595",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p342",
+    "text": "Листопад | высота | 84585",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p253",
+    "text": "Листопад | вход | 25192",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p567",
+    "text": "Листопад | выход | 73429",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p436",
+    "text": "Листопад | номер рейса | 71115",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p538",
+    "text": "Листопад-Б | куратор | Борисова",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p387",
+    "text": "Листопад-Б | индекс | 68683",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p267",
+    "text": "Листопад-Б | номер акта | 11907",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p267",
+    "text": "Листопад-Б | номер акта | 39666",
+    "kind": "doc",
+    "session": "q2"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p274",
+    "text": "Листопад-Б | дата осмотра | 22.03.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p817",
+    "text": "Листопад-Б | дата выдачи | 22.04.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p180",
+    "text": "Листопад-Б | ширина | 42260",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p768",
+    "text": "Листопад-Б | высота | 11087",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p161",
+    "text": "Листопад-Б | вход | 72324",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p518",
+    "text": "Листопад-Б | выход | 84570",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p897",
+    "text": "Листопад-Б | номер рейса | 29571",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p174",
+    "text": "Листопад | вход | 32843",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold5",
+    "doc": "p373",
+    "text": "Листопад-Б | глубина | 23171",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p260",
+    "text": "Туман | куратор | Седов",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p589",
+    "text": "Туман | индекс | 41804",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p346",
+    "text": "Туман | номер акта | 23643",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p346",
+    "text": "Туман | номер акта | 41006",
+    "kind": "doc",
+    "session": "q2"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p782",
+    "text": "Туман | дата осмотра | 16.03.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p898",
+    "text": "Туман | дата выдачи | 16.04.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p832",
+    "text": "Туман | ширина | 91432",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p285",
+    "text": "Туман | высота | 96159",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p524",
+    "text": "Туман | вход | 83078",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p403",
+    "text": "Туман | выход | 26847",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p728",
+    "text": "Туман | номер рейса | 71600",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p238",
+    "text": "Туман-Б | куратор | Борисова",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p556",
+    "text": "Туман-Б | индекс | 19286",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p483",
+    "text": "Туман-Б | номер акта | 94571",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p483",
+    "text": "Туман-Б | номер акта | 54971",
+    "kind": "doc",
+    "session": "q2"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p502",
+    "text": "Туман-Б | дата осмотра | 23.03.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p170",
+    "text": "Туман-Б | дата выдачи | 23.04.2026",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p428",
+    "text": "Туман-Б | ширина | 39855",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p167",
+    "text": "Туман-Б | высота | 84552",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p343",
+    "text": "Туман-Б | вход | 60038",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p562",
+    "text": "Туман-Б | выход | 27525",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p380",
+    "text": "Туман-Б | номер рейса | 76870",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p672",
+    "text": "Туман | вход | 82901",
+    "kind": "doc",
+    "session": "q1"
+  },
+  {
+    "scope": "hold6",
+    "doc": "p509",
+    "text": "Туман-Б | глубина | 50414",
+    "kind": "doc",
+    "session": "q1"
+  }
+]

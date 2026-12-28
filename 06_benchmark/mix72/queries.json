@@ -1,0 +1,362 @@
+[
+  {
+    "id": "hold1_version",
+    "question": "Объект «Гранит 4». Найди поле «номер акта».",
+    "scope": "hold1",
+    "group": "version"
+  },
+  {
+    "id": "hold1_pair",
+    "question": "Для объекта «Гранит 4» верни поля «высота» и «ширина».",
+    "scope": "hold1",
+    "group": "pair"
+  },
+  {
+    "id": "hold1_absent",
+    "question": "Для объекта «Гранит 4» укажи поле «глубина».",
+    "scope": "hold1",
+    "group": "absent"
+  },
+  {
+    "id": "hold1_conflict",
+    "question": "Объект «Гранит 4». Найди поле «вход».",
+    "scope": "hold1",
+    "group": "conflict"
+  },
+  {
+    "id": "hold1_synonym",
+    "question": "Кто курирует объект «Гранит 4»? Нужна фамилия.",
+    "scope": "hold1",
+    "group": "synonym"
+  },
+  {
+    "id": "hold1_negation",
+    "question": "Для объекта «Гранит 4» нужен не индекс, а номер рейса. Верни только его.",
+    "scope": "hold1",
+    "group": "negation"
+  },
+  {
+    "id": "hold1_dates",
+    "question": "У объекта «Гранит 4» записаны дата осмотра и дата выдачи. Укажи вторую.",
+    "scope": "hold1",
+    "group": "dates"
+  },
+  {
+    "id": "hold1_cross",
+    "question": "Назови индекс объекта «Гранит 4-Б», затем индекс объекта «Гранит 4».",
+    "scope": "hold1",
+    "group": "cross"
+  },
+  {
+    "id": "hold1_partial",
+    "question": "Скажи ширину и глубину для объекта «Гранит 4». Если одного значения нет, верни НЕТ ДАННЫХ.",
+    "scope": "hold1",
+    "group": "partial"
+  },
+  {
+    "id": "hold1_other",
+    "question": "Какой выход указан для объекта «Гранит 4 В»?",
+    "scope": "hold1",
+    "group": "other"
+  },
+  {
+    "id": "hold2_version",
+    "question": "Объект «Сосны». Найди поле «номер акта».",
+    "scope": "hold2",
+    "group": "version"
+  },
+  {
+    "id": "hold2_pair",
+    "question": "Для объекта «Сосны» верни поля «высота» и «ширина».",
+    "scope": "hold2",
+    "group": "pair"
+  },
+  {
+    "id": "hold2_absent",
+    "question": "Для объекта «Сосны» укажи поле «глубина».",
+    "scope": "hold2",
+    "group": "absent"
+  },
+  {
+    "id": "hold2_conflict",
+    "question": "Объект «Сосны». Найди поле «вход».",
+    "scope": "hold2",
+    "group": "conflict"
+  },
+  {
+    "id": "hold2_synonym",
+    "question": "Кто курирует объект «Сосны»? Нужна фамилия.",
+    "scope": "hold2",
+    "group": "synonym"
+  },
+  {
+    "id": "hold2_negation",
+    "question": "Для объекта «Сосны» нужен не индекс, а номер рейса. Верни только его.",
+    "scope": "hold2",
+    "group": "negation"
+  },
+  {
+    "id": "hold2_dates",
+    "question": "У объекта «Сосны» записаны дата осмотра и дата выдачи. Укажи вторую.",
+    "scope": "hold2",
+    "group": "dates"
+  },
+  {
+    "id": "hold2_cross",
+    "question": "Назови индекс объекта «Сосны-Б», затем индекс объекта «Сосны».",
+    "scope": "hold2",
+    "group": "cross"
+  },
+  {
+    "id": "hold2_partial",
+    "question": "Скажи ширину и глубину для объекта «Сосны». Если одного значения нет, верни НЕТ ДАННЫХ.",
+    "scope": "hold2",
+    "group": "partial"
+  },
+  {
+    "id": "hold2_other",
+    "question": "Какой выход указан для объекта «Сосны В»?",
+    "scope": "hold2",
+    "group": "other"
+  },
+  {
+    "id": "hold3_version",
+    "question": "Объект «Заря-1». Найди поле «номер акта».",
+    "scope": "hold3",
+    "group": "version"
+  },
+  {
+    "id": "hold3_pair",
+    "question": "Для объекта «Заря-1» верни поля «высота» и «ширина».",
+    "scope": "hold3",
+    "group": "pair"
+  },
+  {
+    "id": "hold3_absent",
+    "question": "Для объекта «Заря-1» укажи поле «глубина».",
+    "scope": "hold3",
+    "group": "absent"
+  },
+  {
+    "id": "hold3_conflict",
+    "question": "Объект «Заря-1». Найди поле «вход».",
+    "scope": "hold3",
+    "group": "conflict"
+  },
+  {
+    "id": "hold3_synonym",
+    "question": "Кто курирует объект «Заря-1»? Нужна фамилия.",
+    "scope": "hold3",
+    "group": "synonym"
+  },
+  {
+    "id": "hold3_negation",
+    "question": "Для объекта «Заря-1» нужен не индекс, а номер рейса. Верни только его.",
+    "scope": "hold3",
+    "group": "negation"
+  },
+  {
+    "id": "hold3_dates",
+    "question": "У объекта «Заря-1» записаны дата осмотра и дата выдачи. Укажи вторую.",
+    "scope": "hold3",
+    "group": "dates"
+  },
+  {
+    "id": "hold3_cross",
+    "question": "Назови индекс объекта «Заря-1-Б», затем индекс объекта «Заря-1».",
+    "scope": "hold3",
+    "group": "cross"
+  },
+  {
+    "id": "hold3_partial",
+    "question": "Скажи ширину и глубину для объекта «Заря-1». Если одного значения нет, верни НЕТ ДАННЫХ.",
+    "scope": "hold3",
+    "group": "partial"
+  },
+  {
+    "id": "hold3_other",
+    "question": "Какой выход указан для объекта «Заря-1 В»?",
+    "scope": "hold3",
+    "group": "other"
+  },
+  {
+    "id": "hold4_version",
+    "question": "Объект «Тихая бухта». Найди поле «номер акта».",
+    "scope": "hold4",
+    "group": "version"
+  },
+  {
+    "id": "hold4_pair",
+    "question": "Для объекта «Тихая бухта» верни поля «высота» и «ширина».",
+    "scope": "hold4",
+    "group": "pair"
+  },
+  {
+    "id": "hold4_absent",
+    "question": "Для объекта «Тихая бухта» укажи поле «глубина».",
+    "scope": "hold4",
+    "group": "absent"
+  },
+  {
+    "id": "hold4_conflict",
+    "question": "Объект «Тихая бухта». Найди поле «вход».",
+    "scope": "hold4",
+    "group": "conflict"
+  },
+  {
+    "id": "hold4_synonym",
+    "question": "Кто курирует объект «Тихая бухта»? Нужна фамилия.",
+    "scope": "hold4",
+    "group": "synonym"
+  },
+  {
+    "id": "hold4_negation",
+    "question": "Для объекта «Тихая бухта» нужен не индекс, а номер рейса. Верни только его.",
+    "scope": "hold4",
+    "group": "negation"
+  },
+  {
+    "id": "hold4_dates",
+    "question": "У объекта «Тихая бухта» записаны дата осмотра и дата выдачи. Укажи вторую.",
+    "scope": "hold4",
+    "group": "dates"
+  },
+  {
+    "id": "hold4_cross",
+    "question": "Назови индекс объекта «Тихая бухта-Б», затем индекс объекта «Тихая бухта».",
+    "scope": "hold4",
+    "group": "cross"
+  },
+  {
+    "id": "hold4_partial",
+    "question": "Скажи ширину и глубину для объекта «Тихая бухта». Если одного значения нет, верни НЕТ ДАННЫХ.",
+    "scope": "hold4",
+    "group": "partial"
+  },
+  {
+    "id": "hold4_other",
+    "question": "Какой выход указан для объекта «Тихая бухта В»?",
+    "scope": "hold4",
+    "group": "other"
+  },
+  {
+    "id": "hold5_version",
+    "question": "Объект «Листопад». Найди поле «номер акта».",
+    "scope": "hold5",
+    "group": "version"
+  },
+  {
+    "id": "hold5_pair",
+    "question": "Для объекта «Листопад» верни поля «высота» и «ширина».",
+    "scope": "hold5",
+    "group": "pair"
+  },
+  {
+    "id": "hold5_absent",
+    "question": "Для объекта «Листопад» укажи поле «глубина».",
+    "scope": "hold5",
+    "group": "absent"
+  },
+  {
+    "id": "hold5_conflict",
+    "question": "Объект «Листопад». Найди поле «вход».",
+    "scope": "hold5",
+    "group": "conflict"
+  },
+  {
+    "id": "hold5_synonym",
+    "question": "Кто курирует объект «Листопад»? Нужна фамилия.",
+    "scope": "hold5",
+    "group": "synonym"
+  },
+  {
+    "id": "hold5_negation",
+    "question": "Для объекта «Листопад» нужен не индекс, а номер рейса. Верни только его.",
+    "scope": "hold5",
+    "group": "negation"
+  },
+  {
+    "id": "hold5_dates",
+    "question": "У объекта «Листопад» записаны дата осмотра и дата выдачи. Укажи вторую.",
+    "scope": "hold5",
+    "group": "dates"
+  },
+  {
+    "id": "hold5_cross",
+    "question": "Назови индекс объекта «Листопад-Б», затем индекс объекта «Листопад».",
+    "scope": "hold5",
+    "group": "cross"
+  },
+  {
+    "id": "hold5_partial",
+    "question": "Скажи ширину и глубину для объекта «Листопад». Если одного значения нет, верни НЕТ ДАННЫХ.",
+    "scope": "hold5",
+    "group": "partial"
+  },
+  {
+    "id": "hold5_other",
+    "question": "Какой выход указан для объекта «Листопад В»?",
+    "scope": "hold5",
+    "group": "other"
+  },
+  {
+    "id": "hold6_version",
+    "question": "Объект «Туман». Найди поле «номер акта».",
+    "scope": "hold6",
+    "group": "version"
+  },
+  {
+    "id": "hold6_pair",
+    "question": "Для объекта «Туман» верни поля «высота» и «ширина».",
+    "scope": "hold6",
+    "group": "pair"
+  },
+  {
+    "id": "hold6_absent",
+    "question": "Для объекта «Туман» укажи поле «глубина».",
+    "scope": "hold6",
+    "group": "absent"
+  },
+  {
+    "id": "hold6_conflict",
+    "question": "Объект «Туман». Найди поле «вход».",
+    "scope": "hold6",
+    "group": "conflict"
+  },
+  {
+    "id": "hold6_synonym",
+    "question": "Кто курирует объект «Туман»? Нужна фамилия.",
+    "scope": "hold6",
+    "group": "synonym"
+  },
+  {
+    "id": "hold6_negation",
+    "question": "Для объекта «Туман» нужен не индекс, а номер рейса. Верни только его.",
+    "scope": "hold6",
+    "group": "negation"
+  },
+  {
+    "id": "hold6_dates",
+    "question": "У объекта «Туман» записаны дата осмотра и дата выдачи. Укажи вторую.",
+    "scope": "hold6",
+    "group": "dates"
+  },
+  {
+    "id": "hold6_cross",
+    "question": "Назови индекс объекта «Туман-Б», затем индекс объекта «Туман».",
+    "scope": "hold6",
+    "group": "cross"
+  },
+  {
+    "id": "hold6_partial",
+    "question": "Скажи ширину и глубину для объекта «Туман». Если одного значения нет, верни НЕТ ДАННЫХ.",
+    "scope": "hold6",
+    "group": "partial"
+  },
+  {
+    "id": "hold6_other",
+    "question": "Какой выход указан для объекта «Туман В»?",
+    "scope": "hold6",
+    "group": "other"
+  }
+]

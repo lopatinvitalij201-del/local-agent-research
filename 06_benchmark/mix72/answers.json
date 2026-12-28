@@ -1,0 +1,290 @@
+{
+  "hold1_version": [
+    {
+      "value": "68090",
+      "ref": "p685@2:1"
+    }
+  ],
+  "hold1_pair": [
+    {
+      "value": "93183",
+      "ref": "p281@1:1"
+    },
+    {
+      "value": "59327",
+      "ref": "p326@1:1"
+    }
+  ],
+  "hold1_absent": [],
+  "hold1_conflict": [],
+  "hold1_synonym": [
+    {
+      "value": "Седов",
+      "ref": "p652@1:1"
+    }
+  ],
+  "hold1_negation": [
+    {
+      "value": "57686",
+      "ref": "p635@1:1"
+    }
+  ],
+  "hold1_dates": [
+    {
+      "value": "11.04.2026",
+      "ref": "p819@1:1"
+    }
+  ],
+  "hold1_cross": [
+    {
+      "value": "30737",
+      "ref": "p223@1:1"
+    },
+    {
+      "value": "31564",
+      "ref": "p289@1:1"
+    }
+  ],
+  "hold1_partial": [],
+  "hold1_other": [],
+  "hold2_version": [
+    {
+      "value": "27240",
+      "ref": "p169@2:1"
+    }
+  ],
+  "hold2_pair": [
+    {
+      "value": "53839",
+      "ref": "p767@1:1"
+    },
+    {
+      "value": "52692",
+      "ref": "p252@1:1"
+    }
+  ],
+  "hold2_absent": [],
+  "hold2_conflict": [],
+  "hold2_synonym": [
+    {
+      "value": "Федотов",
+      "ref": "p350@1:1"
+    }
+  ],
+  "hold2_negation": [
+    {
+      "value": "90079",
+      "ref": "p120@1:1"
+    }
+  ],
+  "hold2_dates": [
+    {
+      "value": "12.04.2026",
+      "ref": "p336@1:1"
+    }
+  ],
+  "hold2_cross": [
+    {
+      "value": "24448",
+      "ref": "p777@1:1"
+    },
+    {
+      "value": "57743",
+      "ref": "p844@1:1"
+    }
+  ],
+  "hold2_partial": [],
+  "hold2_other": [],
+  "hold3_version": [
+    {
+      "value": "10401",
+      "ref": "p826@2:1"
+    }
+  ],
+  "hold3_pair": [
+    {
+      "value": "75697",
+      "ref": "p783@1:1"
+    },
+    {
+      "value": "57878",
+      "ref": "p315@1:1"
+    }
+  ],
+  "hold3_absent": [],
+  "hold3_conflict": [],
+  "hold3_synonym": [
+    {
+      "value": "Федотов",
+      "ref": "p781@1:1"
+    }
+  ],
+  "hold3_negation": [
+    {
+      "value": "64555",
+      "ref": "p328@1:1"
+    }
+  ],
+  "hold3_dates": [
+    {
+      "value": "13.04.2026",
+      "ref": "p775@1:1"
+    }
+  ],
+  "hold3_cross": [
+    {
+      "value": "46351",
+      "ref": "p386@1:1"
+    },
+    {
+      "value": "90963",
+      "ref": "p649@1:1"
+    }
+  ],
+  "hold3_partial": [],
+  "hold3_other": [],
+  "hold4_version": [
+    {
+      "value": "40094",
+      "ref": "p590@2:1"
+    }
+  ],
+  "hold4_pair": [
+    {
+      "value": "34440",
+      "ref": "p657@1:1"
+    },
+    {
+      "value": "98892",
+      "ref": "p620@1:1"
+    }
+  ],
+  "hold4_absent": [],
+  "hold4_conflict": [],
+  "hold4_synonym": [
+    {
+      "value": "Миронов",
+      "ref": "p146@1:1"
+    }
+  ],
+  "hold4_negation": [
+    {
+      "value": "50740",
+      "ref": "p348@1:1"
+    }
+  ],
+  "hold4_dates": [
+    {
+      "value": "14.04.2026",
+      "ref": "p205@1:1"
+    }
+  ],
+  "hold4_cross": [
+    {
+      "value": "53050",
+      "ref": "p200@1:1"
+    },
+    {
+      "value": "93598",
+      "ref": "p237@1:1"
+    }
+  ],
+  "hold4_partial": [],
+  "hold4_other": [],
+  "hold5_version": [
+    {
+      "value": "16877",
+      "ref": "p481@2:1"
+    }
+  ],
+  "hold5_pair": [
+    {
+      "value": "84585",
+      "ref": "p342@1:1"
+    },
+    {
+      "value": "96595",
+      "ref": "p619@1:1"
+    }
+  ],
+  "hold5_absent": [],
+  "hold5_conflict": [],
+  "hold5_synonym": [
+    {
+      "value": "Агапова",
+      "ref": "p107@1:1"
+    }
+  ],
+  "hold5_negation": [
+    {
+      "value": "71115",
+      "ref": "p436@1:1"
+    }
+  ],
+  "hold5_dates": [
+    {
+      "value": "15.04.2026",
+      "ref": "p786@1:1"
+    }
+  ],
+  "hold5_cross": [
+    {
+      "value": "68683",
+      "ref": "p387@1:1"
+    },
+    {
+      "value": "35883",
+      "ref": "p334@1:1"
+    }
+  ],
+  "hold5_partial": [],
+  "hold5_other": [],
+  "hold6_version": [
+    {
+      "value": "41006",
+      "ref": "p346@2:1"
+    }
+  ],
+  "hold6_pair": [
+    {
+      "value": "96159",
+      "ref": "p285@1:1"
+    },
+    {
+      "value": "91432",
+      "ref": "p832@1:1"
+    }
+  ],
+  "hold6_absent": [],
+  "hold6_conflict": [],
+  "hold6_synonym": [
+    {
+      "value": "Седов",
+      "ref": "p260@1:1"
+    }
+  ],
+  "hold6_negation": [
+    {
+      "value": "71600",
+      "ref": "p728@1:1"
+    }
+  ],
+  "hold6_dates": [
+    {
+      "value": "16.04.2026",
+      "ref": "p898@1:1"
+    }
+  ],
+  "hold6_cross": [
+    {
+      "value": "19286",
+      "ref": "p556@1:1"
+    },
+    {
+      "value": "41804",
+      "ref": "p589@1:1"
+    }
+  ],
+  "hold6_partial": [],
+  "hold6_other": []
+}
