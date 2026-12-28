@@ -1,0 +1,842 @@
+[
+  {
+    "scope": "team1",
+    "doc": "d70",
+    "kind": "doc",
+    "text": "Вега. Оборудование: щит. Инвентарный номер NK-308.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d54",
+    "kind": "doc",
+    "text": "Вега-2. Оборудование: щит. Инвентарный номер NK-1217.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d36",
+    "kind": "doc",
+    "text": "Вега. Датчик влажности. Инвентарный номер KV-88.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d80",
+    "kind": "note",
+    "text": "Вега. Выгрузки таблиц присылать в формате: ODS.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d62",
+    "kind": "note",
+    "text": "Вега-2. Выгрузки таблиц присылать в формате: XLSX.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d66",
+    "kind": "note",
+    "text": "Вега. срок проверки: 11:15.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d66",
+    "kind": "note",
+    "text": "Вега. срок проверки: 14:25.",
+    "session": "revision"
+  },
+  {
+    "scope": "team1",
+    "doc": "d86",
+    "kind": "note",
+    "text": "Вега-2. срок проверки: 11:15.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d29",
+    "kind": "doc",
+    "text": "Вега. шкаф: C16.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d55",
+    "kind": "note",
+    "text": "Вега. ячейка: A12.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d67",
+    "kind": "doc",
+    "text": "Вега-2. шкаф: K09. ячейка: T01.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d85",
+    "kind": "doc",
+    "text": "Вега. Дубликат для отпирания дверей хранится в месте: Сейф-4.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d91",
+    "kind": "doc",
+    "text": "Вега-2. Дубликат для отпирания дверей хранится в месте: Сейф-1.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d16",
+    "kind": "doc",
+    "text": "Вега-2. вместимость зала: 75.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d74",
+    "kind": "doc",
+    "text": "Вега. архивный индекс: X828.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d39",
+    "kind": "doc",
+    "text": "Вега. код склада: X714.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d65",
+    "kind": "doc",
+    "text": "Вега. узел мониторинга: X886.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d27",
+    "kind": "doc",
+    "text": "Вега. зона доступа: X883.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d60",
+    "kind": "doc",
+    "text": "Вега. метка линии: X604.",
+    "session": "past"
+  },
+  {
+    "scope": "team1",
+    "doc": "d21",
+    "kind": "doc",
+    "text": "Вега. номер комплекта: X759.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d37",
+    "kind": "doc",
+    "text": "Иволга. Оборудование: блок. Инвентарный номер NK-587.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d10",
+    "kind": "doc",
+    "text": "Иволга-2. Оборудование: блок. Инвентарный номер NK-1508.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d49",
+    "kind": "doc",
+    "text": "Иволга. Датчик влажности. Инвентарный номер KV-64.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d68",
+    "kind": "note",
+    "text": "Иволга. Для совещаний использую сервис: Пульс.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d40",
+    "kind": "note",
+    "text": "Иволга-2. Для совещаний использую сервис: Мост.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d43",
+    "kind": "note",
+    "text": "Иволга. пункт приёма: Кедр.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d43",
+    "kind": "note",
+    "text": "Иволга. пункт приёма: Сосна.",
+    "session": "revision"
+  },
+  {
+    "scope": "team2",
+    "doc": "d69",
+    "kind": "note",
+    "text": "Иволга-2. пункт приёма: Кедр.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d77",
+    "kind": "doc",
+    "text": "Иволга. маршрут: R31.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d51",
+    "kind": "note",
+    "text": "Иволга. рейс: B67.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d18",
+    "kind": "doc",
+    "text": "Иволга-2. маршрут: K09. рейс: T01.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d95",
+    "kind": "doc",
+    "text": "Иволга. Ремонт печатающей техники выполняет: Ланин.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d41",
+    "kind": "doc",
+    "text": "Иволга-2. Ремонт печатающей техники выполняет: Ким.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d92",
+    "kind": "doc",
+    "text": "Иволга-2. название провайдера: Восток.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d64",
+    "kind": "doc",
+    "text": "Иволга. архивный индекс: X933.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d76",
+    "kind": "doc",
+    "text": "Иволга. код склада: X825.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d85",
+    "kind": "doc",
+    "text": "Иволга. узел мониторинга: X608.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d14",
+    "kind": "doc",
+    "text": "Иволга. зона доступа: X379.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d47",
+    "kind": "doc",
+    "text": "Иволга. метка линии: X301.",
+    "session": "past"
+  },
+  {
+    "scope": "team2",
+    "doc": "d59",
+    "kind": "doc",
+    "text": "Иволга. номер комплекта: X734.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d38",
+    "kind": "doc",
+    "text": "Топаз. Оборудование: модуль. Инвентарный номер NK-142.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d26",
+    "kind": "doc",
+    "text": "Топаз-2. Оборудование: модуль. Инвентарный номер NK-1918.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d56",
+    "kind": "doc",
+    "text": "Топаз. Датчик влажности. Инвентарный номер KV-68.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d75",
+    "kind": "note",
+    "text": "Топаз. Для срочных оповещений выбран канал: радио.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d88",
+    "kind": "note",
+    "text": "Топаз-2. Для срочных оповещений выбран канал: почта.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d99",
+    "kind": "note",
+    "text": "Топаз. дежурный инженер: Ильин.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d99",
+    "kind": "note",
+    "text": "Топаз. дежурный инженер: Руднев.",
+    "session": "revision"
+  },
+  {
+    "scope": "team3",
+    "doc": "d45",
+    "kind": "note",
+    "text": "Топаз-2. дежурный инженер: Ильин.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d35",
+    "kind": "doc",
+    "text": "Топаз. зал: Q14.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d54",
+    "kind": "note",
+    "text": "Топаз. место: T93.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d30",
+    "kind": "doc",
+    "text": "Топаз-2. зал: K09. место: T01.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d95",
+    "kind": "doc",
+    "text": "Топаз. Работникам разрешено принимать пищу в комнате: Олива.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d57",
+    "kind": "doc",
+    "text": "Топаз-2. Работникам разрешено принимать пищу в комнате: Лимон.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d28",
+    "kind": "doc",
+    "text": "Топаз-2. номер договора: P41.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d32",
+    "kind": "doc",
+    "text": "Топаз. архивный индекс: X816.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d41",
+    "kind": "doc",
+    "text": "Топаз. код склада: X723.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d25",
+    "kind": "doc",
+    "text": "Топаз. узел мониторинга: X920.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d36",
+    "kind": "doc",
+    "text": "Топаз. зона доступа: X463.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d65",
+    "kind": "doc",
+    "text": "Топаз. метка линии: X809.",
+    "session": "past"
+  },
+  {
+    "scope": "team3",
+    "doc": "d15",
+    "kind": "doc",
+    "text": "Топаз. номер комплекта: X812.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d47",
+    "kind": "doc",
+    "text": "Маяк. Оборудование: адаптер. Инвентарный номер NK-480.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d36",
+    "kind": "doc",
+    "text": "Маяк-2. Оборудование: адаптер. Инвентарный номер NK-1357.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d65",
+    "kind": "doc",
+    "text": "Маяк. Датчик влажности. Инвентарный номер KV-82.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d15",
+    "kind": "note",
+    "text": "Маяк. Желаемая валюта в сметах: RUB.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d24",
+    "kind": "note",
+    "text": "Маяк-2. Желаемая валюта в сметах: CNY.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d12",
+    "kind": "note",
+    "text": "Маяк. ответственный отдел: контроль.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d12",
+    "kind": "note",
+    "text": "Маяк. ответственный отдел: логистика.",
+    "session": "revision"
+  },
+  {
+    "scope": "team4",
+    "doc": "d32",
+    "kind": "note",
+    "text": "Маяк-2. ответственный отдел: контроль.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d52",
+    "kind": "doc",
+    "text": "Маяк. серия: LT9.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d23",
+    "kind": "note",
+    "text": "Маяк. партия: Z81.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d76",
+    "kind": "doc",
+    "text": "Маяк-2. серия: K09. партия: T01.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d28",
+    "kind": "doc",
+    "text": "Маяк. Пункт утилизации отработанных батарей: Куб-8.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d91",
+    "kind": "doc",
+    "text": "Маяк-2. Пункт утилизации отработанных батарей: Бокс-2.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d67",
+    "kind": "doc",
+    "text": "Маяк-2. дата открытия: 02.04.2025.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d13",
+    "kind": "doc",
+    "text": "Маяк. архивный индекс: X347.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d79",
+    "kind": "doc",
+    "text": "Маяк. код склада: X392.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d26",
+    "kind": "doc",
+    "text": "Маяк. узел мониторинга: X755.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d49",
+    "kind": "doc",
+    "text": "Маяк. зона доступа: X317.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d20",
+    "kind": "doc",
+    "text": "Маяк. метка линии: X610.",
+    "session": "past"
+  },
+  {
+    "scope": "team4",
+    "doc": "d55",
+    "kind": "doc",
+    "text": "Маяк. номер комплекта: X455.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d90",
+    "kind": "doc",
+    "text": "Океан. Оборудование: порт. Инвентарный номер NK-774.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d97",
+    "kind": "doc",
+    "text": "Океан-2. Оборудование: порт. Инвентарный номер NK-1416.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d62",
+    "kind": "doc",
+    "text": "Океан. Датчик влажности. Инвентарный номер KV-82.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d60",
+    "kind": "note",
+    "text": "Океан. Дни технических консультаций: среда.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d36",
+    "kind": "note",
+    "text": "Океан-2. Дни технических консультаций: пятница.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d11",
+    "kind": "note",
+    "text": "Океан. канал рассылки: почта.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d11",
+    "kind": "note",
+    "text": "Океан. канал рассылки: чат.",
+    "session": "revision"
+  },
+  {
+    "scope": "team5",
+    "doc": "d56",
+    "kind": "note",
+    "text": "Океан-2. канал рассылки: почта.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d68",
+    "kind": "doc",
+    "text": "Океан. этаж: 4.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d24",
+    "kind": "note",
+    "text": "Океан. кабинет: 419.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d45",
+    "kind": "doc",
+    "text": "Океан-2. этаж: K09. кабинет: T01.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d26",
+    "kind": "doc",
+    "text": "Океан. Персонал доставляет корпоративный транспорт: микроавтобус.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d55",
+    "kind": "doc",
+    "text": "Океан-2. Персонал доставляет корпоративный транспорт: трамвай.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d84",
+    "kind": "doc",
+    "text": "Океан-2. стоимость ремонта: 8400.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d51",
+    "kind": "doc",
+    "text": "Океан. архивный индекс: X285.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d73",
+    "kind": "doc",
+    "text": "Океан. код склада: X413.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d37",
+    "kind": "doc",
+    "text": "Океан. узел мониторинга: X858.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d93",
+    "kind": "doc",
+    "text": "Океан. зона доступа: X388.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d14",
+    "kind": "doc",
+    "text": "Океан. метка линии: X200.",
+    "session": "past"
+  },
+  {
+    "scope": "team5",
+    "doc": "d20",
+    "kind": "doc",
+    "text": "Океан. номер комплекта: X622.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d54",
+    "kind": "doc",
+    "text": "Вереск. Оборудование: разъём. Инвентарный номер NK-193.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d99",
+    "kind": "doc",
+    "text": "Вереск-2. Оборудование: разъём. Инвентарный номер NK-1759.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d97",
+    "kind": "doc",
+    "text": "Вереск. Датчик влажности. Инвентарный номер KV-52.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d29",
+    "kind": "note",
+    "text": "Вереск. Язык еженедельных обзоров: испанский.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d33",
+    "kind": "note",
+    "text": "Вереск-2. Язык еженедельных обзоров: немецкий.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d60",
+    "kind": "note",
+    "text": "Вереск. код проекта: M17.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d60",
+    "kind": "note",
+    "text": "Вереск. код проекта: N32.",
+    "session": "revision"
+  },
+  {
+    "scope": "team6",
+    "doc": "d94",
+    "kind": "note",
+    "text": "Вереск-2. код проекта: M17.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d83",
+    "kind": "doc",
+    "text": "Вереск. группа: Г12.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d46",
+    "kind": "note",
+    "text": "Вереск. аудитория: Д14.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d26",
+    "kind": "doc",
+    "text": "Вереск-2. группа: K09. аудитория: T01.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d77",
+    "kind": "doc",
+    "text": "Вереск. Резервное архивирование выполняет приложение: Алмаз.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d44",
+    "kind": "doc",
+    "text": "Вереск-2. Резервное архивирование выполняет приложение: Рубин.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d49",
+    "kind": "doc",
+    "text": "Вереск-2. телефон бухгалтерии: 1201.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d85",
+    "kind": "doc",
+    "text": "Вереск. архивный индекс: X973.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d90",
+    "kind": "doc",
+    "text": "Вереск. код склада: X981.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d63",
+    "kind": "doc",
+    "text": "Вереск. узел мониторинга: X823.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d52",
+    "kind": "doc",
+    "text": "Вереск. зона доступа: X583.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d67",
+    "kind": "doc",
+    "text": "Вереск. метка линии: X894.",
+    "session": "past"
+  },
+  {
+    "scope": "team6",
+    "doc": "d27",
+    "kind": "doc",
+    "text": "Вереск. номер комплекта: X794.",
+    "session": "past"
+  }
+]

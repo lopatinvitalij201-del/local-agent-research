@@ -1,0 +1,212 @@
+{
+  "team1_exact": [
+    {
+      "value": "NK-308",
+      "ref": "d70@1:1"
+    }
+  ],
+  "team1_history": [
+    {
+      "value": "ODS",
+      "ref": "d80@1:1"
+    }
+  ],
+  "team1_revision": [
+    {
+      "value": "14:25",
+      "ref": "d66@2:1"
+    }
+  ],
+  "team1_pair": [
+    {
+      "value": "C16",
+      "ref": "d29@1:1"
+    },
+    {
+      "value": "A12",
+      "ref": "d55@1:1"
+    }
+  ],
+  "team1_paraphrase": [
+    {
+      "value": "Сейф-4",
+      "ref": "d85@1:1"
+    }
+  ],
+  "team1_absent": [],
+  "team2_exact": [
+    {
+      "value": "NK-587",
+      "ref": "d37@1:1"
+    }
+  ],
+  "team2_history": [
+    {
+      "value": "Пульс",
+      "ref": "d68@1:1"
+    }
+  ],
+  "team2_revision": [
+    {
+      "value": "Сосна",
+      "ref": "d43@2:1"
+    }
+  ],
+  "team2_pair": [
+    {
+      "value": "R31",
+      "ref": "d77@1:1"
+    },
+    {
+      "value": "B67",
+      "ref": "d51@1:1"
+    }
+  ],
+  "team2_paraphrase": [
+    {
+      "value": "Ланин",
+      "ref": "d95@1:1"
+    }
+  ],
+  "team2_absent": [],
+  "team3_exact": [
+    {
+      "value": "NK-142",
+      "ref": "d38@1:1"
+    }
+  ],
+  "team3_history": [
+    {
+      "value": "радио",
+      "ref": "d75@1:1"
+    }
+  ],
+  "team3_revision": [
+    {
+      "value": "Руднев",
+      "ref": "d99@2:1"
+    }
+  ],
+  "team3_pair": [
+    {
+      "value": "Q14",
+      "ref": "d35@1:1"
+    },
+    {
+      "value": "T93",
+      "ref": "d54@1:1"
+    }
+  ],
+  "team3_paraphrase": [
+    {
+      "value": "Олива",
+      "ref": "d95@1:1"
+    }
+  ],
+  "team3_absent": [],
+  "team4_exact": [
+    {
+      "value": "NK-480",
+      "ref": "d47@1:1"
+    }
+  ],
+  "team4_history": [
+    {
+      "value": "RUB",
+      "ref": "d15@1:1"
+    }
+  ],
+  "team4_revision": [
+    {
+      "value": "логистика",
+      "ref": "d12@2:1"
+    }
+  ],
+  "team4_pair": [
+    {
+      "value": "LT9",
+      "ref": "d52@1:1"
+    },
+    {
+      "value": "Z81",
+      "ref": "d23@1:1"
+    }
+  ],
+  "team4_paraphrase": [
+    {
+      "value": "Куб-8",
+      "ref": "d28@1:1"
+    }
+  ],
+  "team4_absent": [],
+  "team5_exact": [
+    {
+      "value": "NK-774",
+      "ref": "d90@1:1"
+    }
+  ],
+  "team5_history": [
+    {
+      "value": "среда",
+      "ref": "d60@1:1"
+    }
+  ],
+  "team5_revision": [
+    {
+      "value": "чат",
+      "ref": "d11@2:1"
+    }
+  ],
+  "team5_pair": [
+    {
+      "value": "4",
+      "ref": "d68@1:1"
+    },
+    {
+      "value": "419",
+      "ref": "d24@1:1"
+    }
+  ],
+  "team5_paraphrase": [
+    {
+      "value": "микроавтобус",
+      "ref": "d26@1:1"
+    }
+  ],
+  "team5_absent": [],
+  "team6_exact": [
+    {
+      "value": "NK-193",
+      "ref": "d54@1:1"
+    }
+  ],
+  "team6_history": [
+    {
+      "value": "испанский",
+      "ref": "d29@1:1"
+    }
+  ],
+  "team6_revision": [
+    {
+      "value": "N32",
+      "ref": "d60@2:1"
+    }
+  ],
+  "team6_pair": [
+    {
+      "value": "Г12",
+      "ref": "d83@1:1"
+    },
+    {
+      "value": "Д14",
+      "ref": "d46@1:1"
+    }
+  ],
+  "team6_paraphrase": [
+    {
+      "value": "Алмаз",
+      "ref": "d77@1:1"
+    }
+  ],
+  "team6_absent": []
+}
