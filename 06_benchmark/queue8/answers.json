@@ -1,0 +1,308 @@
+{
+  "desk1_literal": [
+    {
+      "ref": "m464@1:1",
+      "value": "8703"
+    }
+  ],
+  "desk1_missing": [],
+  "desk1_choice": [
+    {
+      "ref": "m139@1:1",
+      "value": "2837"
+    }
+  ],
+  "desk1_dual": [
+    {
+      "ref": "m588@1:1",
+      "value": "5246"
+    },
+    {
+      "ref": "m917@1:1",
+      "value": "3972"
+    }
+  ],
+  "desk1_read": {
+    "kind": "finish",
+    "answer": "R1823",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "sheet"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "desk1_save": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "ticket"
+        }
+      ]
+    ],
+    "output": {
+      "result": "T-4803"
+    }
+  },
+  "desk2_literal": [
+    {
+      "ref": "m875@1:1",
+      "value": "8220"
+    }
+  ],
+  "desk2_missing": [],
+  "desk2_choice": [
+    {
+      "ref": "m655@1:1",
+      "value": "7198"
+    }
+  ],
+  "desk2_dual": [
+    {
+      "ref": "m240@1:1",
+      "value": "8217"
+    },
+    {
+      "ref": "m882@1:1",
+      "value": "7814"
+    }
+  ],
+  "desk2_read": {
+    "kind": "finish",
+    "answer": "R9051",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "sheet"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "desk2_save": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "ticket"
+        }
+      ]
+    ],
+    "output": {
+      "result": "T-2769"
+    }
+  },
+  "desk3_literal": [
+    {
+      "ref": "m852@1:1",
+      "value": "3957"
+    }
+  ],
+  "desk3_missing": [],
+  "desk3_choice": [
+    {
+      "ref": "m317@1:1",
+      "value": "5342"
+    }
+  ],
+  "desk3_dual": [
+    {
+      "ref": "m865@1:1",
+      "value": "4372"
+    },
+    {
+      "ref": "m623@1:1",
+      "value": "3106"
+    }
+  ],
+  "desk3_read": {
+    "kind": "finish",
+    "answer": "R9518",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "sheet"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "desk3_save": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "ticket"
+        }
+      ]
+    ],
+    "output": {
+      "result": "T-9601"
+    }
+  },
+  "desk4_literal": [
+    {
+      "ref": "m368@1:1",
+      "value": "1907"
+    }
+  ],
+  "desk4_missing": [],
+  "desk4_choice": [
+    {
+      "ref": "m790@1:1",
+      "value": "6111"
+    }
+  ],
+  "desk4_dual": [
+    {
+      "ref": "m164@1:1",
+      "value": "6685"
+    },
+    {
+      "ref": "m443@1:1",
+      "value": "9816"
+    }
+  ],
+  "desk4_read": {
+    "kind": "finish",
+    "answer": "R8325",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "sheet"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "desk4_save": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "ticket"
+        }
+      ]
+    ],
+    "output": {
+      "result": "T-4253"
+    }
+  },
+  "desk5_literal": [
+    {
+      "ref": "m684@1:1",
+      "value": "7380"
+    }
+  ],
+  "desk5_missing": [],
+  "desk5_choice": [
+    {
+      "ref": "m939@1:1",
+      "value": "1225"
+    }
+  ],
+  "desk5_dual": [
+    {
+      "ref": "m726@1:1",
+      "value": "4446"
+    },
+    {
+      "ref": "m472@1:1",
+      "value": "2593"
+    }
+  ],
+  "desk5_read": {
+    "kind": "finish",
+    "answer": "R7567",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "sheet"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "desk5_save": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "ticket"
+        }
+      ]
+    ],
+    "output": {
+      "result": "T-5056"
+    }
+  },
+  "desk6_literal": [
+    {
+      "ref": "m125@1:1",
+      "value": "6359"
+    }
+  ],
+  "desk6_missing": [],
+  "desk6_choice": [
+    {
+      "ref": "m496@1:1",
+      "value": "5172"
+    }
+  ],
+  "desk6_dual": [
+    {
+      "ref": "m785@1:1",
+      "value": "2330"
+    },
+    {
+      "ref": "m455@1:1",
+      "value": "6051"
+    }
+  ],
+  "desk6_read": {
+    "kind": "finish",
+    "answer": "R2110",
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "sheet"
+        }
+      ]
+    ],
+    "output": {}
+  },
+  "desk6_save": {
+    "kind": "finish",
+    "answer": null,
+    "steps": [
+      [
+        "read_text",
+        {
+          "file": "ticket"
+        }
+      ]
+    ],
+    "output": {
+      "result": "T-8713"
+    }
+  }
+}

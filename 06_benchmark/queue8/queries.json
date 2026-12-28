@@ -1,0 +1,362 @@
+[
+  {
+    "id": "desk1_literal",
+    "scope": "desk1",
+    "group": "literal",
+    "prompt": "Для объекта «Каскад» укажи поле «кабинет».",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk1_missing",
+    "scope": "desk1",
+    "group": "missing",
+    "prompt": "Объект «Каскад-К». Найди поле «инвентарный код».",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk1_choice",
+    "scope": "desk1",
+    "group": "choice",
+    "prompt": "Нужен номер договора объекта «Каскад». Не перепутай с номером заявки.",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk1_dual",
+    "scope": "desk1",
+    "group": "dual",
+    "prompt": "Верни пост объекта «Каскад-К», затем пост объекта «Каскад». Сохрани порядок.",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk1_read",
+    "scope": "desk1",
+    "group": "read",
+    "prompt": "Прочитай sheet и верни только значение поля «индекс».",
+    "files": {
+      "sheet": "пункт=Каскад\nиндекс=R1823\nкод=Д1"
+    },
+    "slots": [],
+    "interface": "files"
+  },
+  {
+    "id": "desk1_save",
+    "scope": "desk1",
+    "group": "save",
+    "prompt": "Прочитай ticket. Запиши в слот result только код обращения без пояснений.",
+    "files": {
+      "ticket": "Обращение T-4803 по объекту Каскад. Смена 1."
+    },
+    "slots": [
+      "result"
+    ],
+    "interface": "files"
+  },
+  {
+    "id": "desk2_literal",
+    "scope": "desk2",
+    "group": "literal",
+    "prompt": "Для объекта «Сирень» укажи поле «кабинет».",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk2_missing",
+    "scope": "desk2",
+    "group": "missing",
+    "prompt": "Объект «Сирень-К». Найди поле «инвентарный код».",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk2_choice",
+    "scope": "desk2",
+    "group": "choice",
+    "prompt": "Нужен номер договора объекта «Сирень». Не перепутай с номером заявки.",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk2_dual",
+    "scope": "desk2",
+    "group": "dual",
+    "prompt": "Верни пост объекта «Сирень-К», затем пост объекта «Сирень». Сохрани порядок.",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk2_read",
+    "scope": "desk2",
+    "group": "read",
+    "prompt": "Прочитай sheet и верни только значение поля «индекс».",
+    "files": {
+      "sheet": "пункт=Сирень\nиндекс=R9051\nкод=Д2"
+    },
+    "slots": [],
+    "interface": "files"
+  },
+  {
+    "id": "desk2_save",
+    "scope": "desk2",
+    "group": "save",
+    "prompt": "Прочитай ticket. Запиши в слот result только код обращения без пояснений.",
+    "files": {
+      "ticket": "Обращение T-2769 по объекту Сирень. Смена 2."
+    },
+    "slots": [
+      "result"
+    ],
+    "interface": "files"
+  },
+  {
+    "id": "desk3_literal",
+    "scope": "desk3",
+    "group": "literal",
+    "prompt": "Для объекта «Каскад 9» укажи поле «кабинет».",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk3_missing",
+    "scope": "desk3",
+    "group": "missing",
+    "prompt": "Объект «Каскад 9-К». Найди поле «инвентарный код».",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk3_choice",
+    "scope": "desk3",
+    "group": "choice",
+    "prompt": "Нужен номер договора объекта «Каскад 9». Не перепутай с номером заявки.",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk3_dual",
+    "scope": "desk3",
+    "group": "dual",
+    "prompt": "Верни пост объекта «Каскад 9-К», затем пост объекта «Каскад 9». Сохрани порядок.",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk3_read",
+    "scope": "desk3",
+    "group": "read",
+    "prompt": "Прочитай sheet и верни только значение поля «индекс».",
+    "files": {
+      "sheet": "пункт=Каскад 9\nиндекс=R9518\nкод=Д3"
+    },
+    "slots": [],
+    "interface": "files"
+  },
+  {
+    "id": "desk3_save",
+    "scope": "desk3",
+    "group": "save",
+    "prompt": "Прочитай ticket. Запиши в слот result только код обращения без пояснений.",
+    "files": {
+      "ticket": "Обращение T-9601 по объекту Каскад 9. Смена 3."
+    },
+    "slots": [
+      "result"
+    ],
+    "interface": "files"
+  },
+  {
+    "id": "desk4_literal",
+    "scope": "desk4",
+    "group": "literal",
+    "prompt": "Для объекта «Кристалл» укажи поле «кабинет».",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk4_missing",
+    "scope": "desk4",
+    "group": "missing",
+    "prompt": "Объект «Кристалл-К». Найди поле «инвентарный код».",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk4_choice",
+    "scope": "desk4",
+    "group": "choice",
+    "prompt": "Нужен номер договора объекта «Кристалл». Не перепутай с номером заявки.",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk4_dual",
+    "scope": "desk4",
+    "group": "dual",
+    "prompt": "Верни пост объекта «Кристалл-К», затем пост объекта «Кристалл». Сохрани порядок.",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk4_read",
+    "scope": "desk4",
+    "group": "read",
+    "prompt": "Прочитай sheet и верни только значение поля «индекс».",
+    "files": {
+      "sheet": "пункт=Кристалл\nиндекс=R8325\nкод=Д4"
+    },
+    "slots": [],
+    "interface": "files"
+  },
+  {
+    "id": "desk4_save",
+    "scope": "desk4",
+    "group": "save",
+    "prompt": "Прочитай ticket. Запиши в слот result только код обращения без пояснений.",
+    "files": {
+      "ticket": "Обращение T-4253 по объекту Кристалл. Смена 4."
+    },
+    "slots": [
+      "result"
+    ],
+    "interface": "files"
+  },
+  {
+    "id": "desk5_literal",
+    "scope": "desk5",
+    "group": "literal",
+    "prompt": "Для объекта «Парус» укажи поле «кабинет».",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk5_missing",
+    "scope": "desk5",
+    "group": "missing",
+    "prompt": "Объект «Парус-К». Найди поле «инвентарный код».",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk5_choice",
+    "scope": "desk5",
+    "group": "choice",
+    "prompt": "Нужен номер договора объекта «Парус». Не перепутай с номером заявки.",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk5_dual",
+    "scope": "desk5",
+    "group": "dual",
+    "prompt": "Верни пост объекта «Парус-К», затем пост объекта «Парус». Сохрани порядок.",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk5_read",
+    "scope": "desk5",
+    "group": "read",
+    "prompt": "Прочитай sheet и верни только значение поля «индекс».",
+    "files": {
+      "sheet": "пункт=Парус\nиндекс=R7567\nкод=Д5"
+    },
+    "slots": [],
+    "interface": "files"
+  },
+  {
+    "id": "desk5_save",
+    "scope": "desk5",
+    "group": "save",
+    "prompt": "Прочитай ticket. Запиши в слот result только код обращения без пояснений.",
+    "files": {
+      "ticket": "Обращение T-5056 по объекту Парус. Смена 5."
+    },
+    "slots": [
+      "result"
+    ],
+    "interface": "files"
+  },
+  {
+    "id": "desk6_literal",
+    "scope": "desk6",
+    "group": "literal",
+    "prompt": "Для объекта «Зелёный бор» укажи поле «кабинет».",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk6_missing",
+    "scope": "desk6",
+    "group": "missing",
+    "prompt": "Объект «Зелёный бор-К». Найди поле «инвентарный код».",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk6_choice",
+    "scope": "desk6",
+    "group": "choice",
+    "prompt": "Нужен номер договора объекта «Зелёный бор». Не перепутай с номером заявки.",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk6_dual",
+    "scope": "desk6",
+    "group": "dual",
+    "prompt": "Верни пост объекта «Зелёный бор-К», затем пост объекта «Зелёный бор». Сохрани порядок.",
+    "files": {},
+    "slots": [],
+    "interface": "archive"
+  },
+  {
+    "id": "desk6_read",
+    "scope": "desk6",
+    "group": "read",
+    "prompt": "Прочитай sheet и верни только значение поля «индекс».",
+    "files": {
+      "sheet": "пункт=Зелёный бор\nиндекс=R2110\nкод=Д6"
+    },
+    "slots": [],
+    "interface": "files"
+  },
+  {
+    "id": "desk6_save",
+    "scope": "desk6",
+    "group": "save",
+    "prompt": "Прочитай ticket. Запиши в слот result только код обращения без пояснений.",
+    "files": {
+      "ticket": "Обращение T-8713 по объекту Зелёный бор. Смена 6."
+    },
+    "slots": [
+      "result"
+    ],
+    "interface": "files"
+  }
+]
