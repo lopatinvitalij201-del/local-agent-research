@@ -1,0 +1,396 @@
+{
+  "4B": {
+    "folder": "4B_20261228_141852",
+    "server": {
+      "model": "4B",
+      "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+      "time": "2026-12-28T14:18:52.331437+03:00",
+      "flags": [
+        "--offline",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "64796",
+        "-np",
+        "1",
+        "-c",
+        "4096",
+        "-b",
+        "256",
+        "-ub",
+        "128",
+        "-t",
+        "6",
+        "-ngl",
+        "auto",
+        "--fit",
+        "on",
+        "--fit-target",
+        "256",
+        "--no-mmproj",
+        "--no-cache-prompt",
+        "--cache-ram",
+        "0",
+        "--reasoning",
+        "off",
+        "--no-agent",
+        "--cors-origins",
+        "localhost",
+        "--no-ui-mcp-proxy",
+        "-lv",
+        "4",
+        "--no-ui",
+        "--load-mode",
+        "none",
+        "--no-repack"
+      ],
+      "rows": [],
+      "interval_sec": 0.25,
+      "ready_s": 3.6524,
+      "completed": true,
+      "placement": [
+        "offloaded 37/37 layers to GPU",
+        "CUDA0 model buffer size =  2375.91 MiB",
+        "CUDA_Host model buffer size =   304.28 MiB"
+      ],
+      "max_gpu_C": 80,
+      "memory_MiB": {
+        "process_peak": 847.6,
+        "available_min": 6085.7,
+        "gpu_start": 329.0,
+        "gpu_peak": 3400.1,
+        "swap_start": 490.9,
+        "swap_peak": 521.8
+      }
+    },
+    "commit": "d79530d0bd34f538d7fdaedf48265e6cd9519dc1",
+    "sha": "fd3fa0fa1ee39df22411785234470d73c6e7cd0de4c51289752b40fb27daad7f",
+    "snapshot": "f0ff2dc782be83a19ffbbe493a3fe5e519db692081c4042194620a5943261666",
+    "base": {
+      "wins": 81,
+      "outcomes": {
+        "pass": 81,
+        "wrong": 99
+      },
+      "positive": 81,
+      "negative": 0,
+      "groups": {
+        "absent": 0,
+        "conflict": 0,
+        "cross": 0,
+        "dates": 15,
+        "negation": 18,
+        "other": 0,
+        "pair": 12,
+        "partial": 0,
+        "synonym": 18,
+        "version": 18
+      }
+    },
+    "strict": {
+      "wins": 72,
+      "outcomes": {
+        "clarify": 108,
+        "pass": 72
+      },
+      "positive": 36,
+      "negative": 36,
+      "groups": {
+        "absent": 18,
+        "conflict": 18,
+        "cross": 0,
+        "dates": 0,
+        "negation": 0,
+        "other": 0,
+        "pair": 18,
+        "partial": 0,
+        "synonym": 0,
+        "version": 18
+      }
+    },
+    "flex": {
+      "wins": 105,
+      "outcomes": {
+        "pass": 105,
+        "clarify": 75
+      },
+      "positive": 69,
+      "negative": 36,
+      "groups": {
+        "absent": 18,
+        "conflict": 18,
+        "cross": 0,
+        "dates": 15,
+        "negation": 18,
+        "other": 0,
+        "pair": 18,
+        "partial": 0,
+        "synonym": 0,
+        "version": 18
+      }
+    }
+  },
+  "8B": {
+    "folder": "8B_20261228_142052",
+    "server": {
+      "model": "8B",
+      "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+      "time": "2026-12-28T14:20:52.623386+03:00",
+      "flags": [
+        "--offline",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "49248",
+        "-np",
+        "1",
+        "-c",
+        "4096",
+        "-b",
+        "256",
+        "-ub",
+        "128",
+        "-t",
+        "6",
+        "-ngl",
+        "auto",
+        "--fit",
+        "on",
+        "--fit-target",
+        "256",
+        "--no-mmproj",
+        "--no-cache-prompt",
+        "--cache-ram",
+        "0",
+        "--reasoning",
+        "off",
+        "--no-agent",
+        "--cors-origins",
+        "localhost",
+        "--no-ui-mcp-proxy",
+        "-lv",
+        "4",
+        "--no-ui",
+        "--load-mode",
+        "none",
+        "--no-repack"
+      ],
+      "rows": [],
+      "interval_sec": 0.25,
+      "ready_s": 3.7388,
+      "completed": true,
+      "placement": [
+        "offloaded 37/37 layers to GPU",
+        "CUDA0 model buffer size =  4455.34 MiB",
+        "CUDA_Host model buffer size =   333.84 MiB"
+      ],
+      "max_gpu_C": 86,
+      "memory_MiB": {
+        "process_peak": 877.8,
+        "available_min": 6126.0,
+        "gpu_start": 329.0,
+        "gpu_peak": 5488.1,
+        "swap_start": 521.8,
+        "swap_peak": 521.8
+      }
+    },
+    "commit": "d79530d0bd34f538d7fdaedf48265e6cd9519dc1",
+    "sha": "e05bd1c83e53bdc9405878225bccbe886b74af53c5c27a3c6484f697c839b62a",
+    "snapshot": "f0ff2dc782be83a19ffbbe493a3fe5e519db692081c4042194620a5943261666",
+    "base": {
+      "wins": 93,
+      "outcomes": {
+        "pass": 93,
+        "wrong": 87
+      },
+      "positive": 93,
+      "negative": 0,
+      "groups": {
+        "absent": 0,
+        "conflict": 0,
+        "cross": 18,
+        "dates": 15,
+        "negation": 18,
+        "other": 0,
+        "pair": 9,
+        "partial": 0,
+        "synonym": 18,
+        "version": 15
+      }
+    },
+    "strict": {
+      "wins": 72,
+      "outcomes": {
+        "clarify": 108,
+        "pass": 72
+      },
+      "positive": 36,
+      "negative": 36,
+      "groups": {
+        "absent": 18,
+        "conflict": 18,
+        "cross": 0,
+        "dates": 0,
+        "negation": 0,
+        "other": 0,
+        "pair": 18,
+        "partial": 0,
+        "synonym": 0,
+        "version": 18
+      }
+    },
+    "flex": {
+      "wins": 105,
+      "outcomes": {
+        "pass": 105,
+        "clarify": 75
+      },
+      "positive": 69,
+      "negative": 36,
+      "groups": {
+        "absent": 18,
+        "conflict": 18,
+        "cross": 0,
+        "dates": 15,
+        "negation": 18,
+        "other": 0,
+        "pair": 18,
+        "partial": 0,
+        "synonym": 0,
+        "version": 18
+      }
+    }
+  },
+  "35B": {
+    "folder": "35B_20261228_142414",
+    "server": {
+      "model": "35B",
+      "sha256": "187b5bbb81d7ec1dc228cb04120302cc0d486cb3c988501af87e5f02e15ace0e",
+      "time": "2026-12-28T14:24:14.132629+03:00",
+      "flags": [
+        "--offline",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "52620",
+        "-np",
+        "1",
+        "-c",
+        "4096",
+        "-b",
+        "256",
+        "-ub",
+        "128",
+        "-t",
+        "6",
+        "-ngl",
+        "auto",
+        "--fit",
+        "on",
+        "--fit-target",
+        "256",
+        "--no-mmproj",
+        "--no-cache-prompt",
+        "--cache-ram",
+        "0",
+        "--reasoning",
+        "off",
+        "--no-agent",
+        "--cors-origins",
+        "localhost",
+        "--no-ui-mcp-proxy",
+        "-lv",
+        "4",
+        "--no-ui",
+        "--load-mode",
+        "none",
+        "--no-repack"
+      ],
+      "rows": [],
+      "interval_sec": 0.25,
+      "ready_s": 20.2403,
+      "completed": true,
+      "placement": [
+        "offloaded 41/41 layers to GPU",
+        "CUDA0 model buffer size =  6442.46 MiB",
+        "CUDA_Host model buffer size =  4410.95 MiB"
+      ],
+      "max_gpu_C": 75,
+      "memory_MiB": {
+        "process_peak": 5519.3,
+        "available_min": 1668.5,
+        "gpu_start": 329.0,
+        "gpu_peak": 7248.1,
+        "swap_start": 521.8,
+        "swap_peak": 522.3
+      }
+    },
+    "commit": "d79530d0bd34f538d7fdaedf48265e6cd9519dc1",
+    "sha": "78670ed118611bf46ac1998e7aac6b9e6a5a98e265f5f45e044006dd9eaf23ee",
+    "snapshot": "f0ff2dc782be83a19ffbbe493a3fe5e519db692081c4042194620a5943261666",
+    "base": {
+      "wins": 109,
+      "outcomes": {
+        "pass": 109,
+        "wrong": 60,
+        "clarify": 11
+      },
+      "positive": 104,
+      "negative": 5,
+      "groups": {
+        "absent": 5,
+        "conflict": 0,
+        "cross": 18,
+        "dates": 15,
+        "negation": 18,
+        "other": 0,
+        "pair": 17,
+        "partial": 0,
+        "synonym": 18,
+        "version": 18
+      }
+    },
+    "strict": {
+      "wins": 72,
+      "outcomes": {
+        "clarify": 108,
+        "pass": 72
+      },
+      "positive": 36,
+      "negative": 36,
+      "groups": {
+        "absent": 18,
+        "conflict": 18,
+        "cross": 0,
+        "dates": 0,
+        "negation": 0,
+        "other": 0,
+        "pair": 18,
+        "partial": 0,
+        "synonym": 0,
+        "version": 18
+      }
+    },
+    "flex": {
+      "wins": 105,
+      "outcomes": {
+        "pass": 105,
+        "clarify": 75
+      },
+      "positive": 69,
+      "negative": 36,
+      "groups": {
+        "absent": 18,
+        "conflict": 18,
+        "cross": 0,
+        "dates": 15,
+        "negation": 18,
+        "other": 0,
+        "pair": 18,
+        "partial": 0,
+        "synonym": 0,
+        "version": 18
+      }
+    }
+  }
+}
