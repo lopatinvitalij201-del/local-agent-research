@@ -48,8 +48,8 @@ def execute(t,db,generate):
         return rag7.execute(db,t["scope"],t["prompt"],"A5",generate)
     return adaptive.execute({k:t[k] for k in ("prompt","files","slots")},"A4",generate)
 
-def run(db,rep,policy,out):
-    tasks=list(queue(rep))
+def run(db,rep,policy,out,*,requests=None):
+    tasks=list(queue(rep) if requests is None else requests)
     i=0
     resident=None
     last=None

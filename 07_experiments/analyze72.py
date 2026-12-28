@@ -29,7 +29,7 @@ def main(paths):
             for (i,t,v),r in zip(exp.schedule(),data,strict=True):
                 k=t["id"]
                 assert r["id"]==f"{m}_{k}_A5_{i}" and r["snapshot"]==exp.SNAP and r["task"]==k
-                assert r["commit"].startswith("d79530d") or r["commit"]==data[0]["commit"]
+                assert r["commit"]==data[0]["commit"]
                 assert r["seed"]==20261227+i and r["group"]==t["group"] and r["scope"]==t["scope"]
                 replay(db,t,v,r)
                 archive=db.archive(t["scope"])
