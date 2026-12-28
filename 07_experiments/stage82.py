@@ -43,8 +43,8 @@ def route(db,t):
 def job(s,preferred):
     return router82.Job(s["seq"],s["arrival"],s["urgent"],s["max_wait"],preferred)
 
-def live(db,specs,policy,seed,task_map=TASK):
-    picker=router82.Dispatcher(policy)
+def live(db,specs,policy,seed,task_map=TASK,*,picker_factory=router82.Dispatcher,emit=None):
+    picker=picker_factory(policy)
     rows=[]
     servers=[]
     pending=[]
@@ -100,6 +100,7 @@ def live(db,specs,policy,seed,task_map=TASK):
                 r.update(execute(t,db,generate))
             r.update(end=elapsed(),group=t["group"])
             rows.append(r)
+            if emit is not None:emit(r)
             current=None
     consume()
     while len(rows)<len(specs):
@@ -115,7 +116,7 @@ def cases():
         for p in POLICIES[i%3:]+POLICIES[:i%3]:
             yield n,p,2.,.2,82000+n,False
 
-def series(folder,cases_fn=cases):
+def series(folder,cases_fn=cases,*,regen=stream,picker_factory=router82.Dispatcher):
     folder.mkdir(exist_ok=True)
     print(folder,flush=True)
     version=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()
@@ -128,8 +129,8 @@ def series(folder,cases_fn=cases):
         for n,p,rate,share,seed,burst in cases_fn():
             f=folder/f"{seed}_{p}.json"
             if f.exists():continue
-            specs=stream(n,rate,share,seed,burst)
-            rec=live(db,specs,p,20261228+seed%3)
+            specs=regen(n,rate,share,seed,burst)
+            rec=live(db,specs,p,20261228+seed%3,picker_factory=picker_factory)
             rec.update(rate=rate,share=share,burst=burst,stream_seed=seed)
             tmp=f.with_suffix(".tmp")
             tmp.write_text(json.dumps(rec,ensure_ascii=False),"utf8")
