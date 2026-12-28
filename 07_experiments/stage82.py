@@ -43,7 +43,7 @@ def route(db,t):
 def job(s,preferred):
     return router82.Job(s["seq"],s["arrival"],s["urgent"],s["max_wait"],preferred)
 
-def live(db,specs,policy,seed,task_map=TASK,*,picker_factory=router82.Dispatcher,emit=None):
+def live(db,specs,policy,seed,task_map=TASK,*,picker_factory=router82.Dispatcher,emit=None,receive=None):
     picker=picker_factory(policy)
     rows=[]
     servers=[]
@@ -52,16 +52,23 @@ def live(db,specs,policy,seed,task_map=TASK,*,picker_factory=router82.Dispatcher
     cursor=0
     current=None
     origin=time.monotonic()
+    closed=receive is None
+    if not closed and (specs or task_map is TASK):
+        raise ValueError("Live input requires a fresh buffer and private task map")
     def elapsed():return time.monotonic()-origin
     def consume(base=None,path=None,samples=None,server_clock=None):
-        nonlocal active,cursor,current
+        nonlocal active,cursor,current,closed
         if base:
             active=current["target"]
             servers.append(dict(model=active,folder=path.name,ready=elapsed(),load=server_clock(),
                                 seq=current["seq"],before=current["resident"]))
             print("ready",active,current["seq"],round(elapsed(),2),flush=True)
-        while len(rows)<len(specs):
+        while not closed or len(rows)<len(specs):
             if current is None:
+                if not closed:
+                    closed=receive(origin,specs,task_map,not pending and cursor==len(specs))
+                    if closed and cursor==len(specs) and not pending:
+                        return
                 if not pending and cursor<len(specs):
                     delay=specs[cursor]["arrival"]-elapsed()
                     if delay>0:time.sleep(delay)
@@ -103,7 +110,7 @@ def live(db,specs,policy,seed,task_map=TASK,*,picker_factory=router82.Dispatcher
             if emit is not None:emit(r)
             current=None
     consume()
-    while len(rows)<len(specs):
+    while not closed or len(rows)<len(specs):
         args=SimpleNamespace(model=current["target"],serve=False,context=4096,reserve=256,
                              auto_load=False,cpu_moe=0,track_clocks=True)
         local.run(args,consume)
