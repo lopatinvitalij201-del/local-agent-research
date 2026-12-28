@@ -1,0 +1,386 @@
+[
+  {
+    "id": "unit1_single",
+    "scope": "unit1",
+    "group": "single",
+    "question": "Для объекта «Ладога» укажи значение поля «маршрут»."
+  },
+  {
+    "id": "unit1_updated",
+    "scope": "unit1",
+    "group": "updated",
+    "question": "Объект «Ладога». Верни поле «смена»."
+  },
+  {
+    "id": "unit1_pair",
+    "scope": "unit1",
+    "group": "pair",
+    "question": "Для объекта «Ладога» найди поля «канал», затем «секция»."
+  },
+  {
+    "id": "unit1_free",
+    "scope": "unit1",
+    "group": "free",
+    "question": "Какой позывной у объекта «Ладога»?"
+  },
+  {
+    "id": "unit1_near",
+    "scope": "unit1",
+    "group": "near",
+    "question": "Для объекта «Ладога» укажи поле «вместимость»."
+  },
+  {
+    "id": "unit1_partial",
+    "scope": "unit1",
+    "group": "partial",
+    "question": "Для объекта «Ладога» найди поля «линия» и «резерв»."
+  },
+  {
+    "id": "unit1_conflict",
+    "scope": "unit1",
+    "group": "conflict",
+    "question": "Для объекта «Ладога» верни значение поля «тариф»."
+  },
+  {
+    "id": "unit1_unknown",
+    "scope": "unit1",
+    "group": "unknown",
+    "question": "Объект «Ладога-7». Укажи поле «телефон»."
+  },
+  {
+    "id": "unit2_single",
+    "scope": "unit2",
+    "group": "single",
+    "question": "Для объекта «Ладога-2» укажи значение поля «маршрут»."
+  },
+  {
+    "id": "unit2_updated",
+    "scope": "unit2",
+    "group": "updated",
+    "question": "Объект «Ладога-2». Верни поле «смена»."
+  },
+  {
+    "id": "unit2_pair",
+    "scope": "unit2",
+    "group": "pair",
+    "question": "Для объекта «Ладога-2» найди поля «канал», затем «секция»."
+  },
+  {
+    "id": "unit2_free",
+    "scope": "unit2",
+    "group": "free",
+    "question": "Какой позывной у объекта «Ладога-2»?"
+  },
+  {
+    "id": "unit2_near",
+    "scope": "unit2",
+    "group": "near",
+    "question": "Для объекта «Ладога-2» укажи поле «вместимость»."
+  },
+  {
+    "id": "unit2_partial",
+    "scope": "unit2",
+    "group": "partial",
+    "question": "Для объекта «Ладога-2» найди поля «линия» и «резерв»."
+  },
+  {
+    "id": "unit2_conflict",
+    "scope": "unit2",
+    "group": "conflict",
+    "question": "Для объекта «Ладога-2» верни значение поля «тариф»."
+  },
+  {
+    "id": "unit2_unknown",
+    "scope": "unit2",
+    "group": "unknown",
+    "question": "Объект «Ладога-2-7». Укажи поле «телефон»."
+  },
+  {
+    "id": "unit3_single",
+    "scope": "unit3",
+    "group": "single",
+    "question": "Для объекта «Полюс» укажи значение поля «маршрут»."
+  },
+  {
+    "id": "unit3_updated",
+    "scope": "unit3",
+    "group": "updated",
+    "question": "Объект «Полюс». Верни поле «смена»."
+  },
+  {
+    "id": "unit3_pair",
+    "scope": "unit3",
+    "group": "pair",
+    "question": "Для объекта «Полюс» найди поля «канал», затем «секция»."
+  },
+  {
+    "id": "unit3_free",
+    "scope": "unit3",
+    "group": "free",
+    "question": "Какой позывной у объекта «Полюс»?"
+  },
+  {
+    "id": "unit3_near",
+    "scope": "unit3",
+    "group": "near",
+    "question": "Для объекта «Полюс» укажи поле «вместимость»."
+  },
+  {
+    "id": "unit3_partial",
+    "scope": "unit3",
+    "group": "partial",
+    "question": "Для объекта «Полюс» найди поля «линия» и «резерв»."
+  },
+  {
+    "id": "unit3_conflict",
+    "scope": "unit3",
+    "group": "conflict",
+    "question": "Для объекта «Полюс» верни значение поля «тариф»."
+  },
+  {
+    "id": "unit3_unknown",
+    "scope": "unit3",
+    "group": "unknown",
+    "question": "Объект «Полюс-7». Укажи поле «телефон»."
+  },
+  {
+    "id": "unit4_single",
+    "scope": "unit4",
+    "group": "single",
+    "question": "Для объекта «Маяк 3» укажи значение поля «маршрут»."
+  },
+  {
+    "id": "unit4_updated",
+    "scope": "unit4",
+    "group": "updated",
+    "question": "Объект «Маяк 3». Верни поле «смена»."
+  },
+  {
+    "id": "unit4_pair",
+    "scope": "unit4",
+    "group": "pair",
+    "question": "Для объекта «Маяк 3» найди поля «канал», затем «секция»."
+  },
+  {
+    "id": "unit4_free",
+    "scope": "unit4",
+    "group": "free",
+    "question": "Какой позывной у объекта «Маяк 3»?"
+  },
+  {
+    "id": "unit4_near",
+    "scope": "unit4",
+    "group": "near",
+    "question": "Для объекта «Маяк 3» укажи поле «вместимость»."
+  },
+  {
+    "id": "unit4_partial",
+    "scope": "unit4",
+    "group": "partial",
+    "question": "Для объекта «Маяк 3» найди поля «линия» и «резерв»."
+  },
+  {
+    "id": "unit4_conflict",
+    "scope": "unit4",
+    "group": "conflict",
+    "question": "Для объекта «Маяк 3» верни значение поля «тариф»."
+  },
+  {
+    "id": "unit4_unknown",
+    "scope": "unit4",
+    "group": "unknown",
+    "question": "Объект «Маяк 3-7». Укажи поле «телефон»."
+  },
+  {
+    "id": "unit5_single",
+    "scope": "unit5",
+    "group": "single",
+    "question": "Для объекта «Речной порт» укажи значение поля «маршрут»."
+  },
+  {
+    "id": "unit5_updated",
+    "scope": "unit5",
+    "group": "updated",
+    "question": "Объект «Речной порт». Верни поле «смена»."
+  },
+  {
+    "id": "unit5_pair",
+    "scope": "unit5",
+    "group": "pair",
+    "question": "Для объекта «Речной порт» найди поля «канал», затем «секция»."
+  },
+  {
+    "id": "unit5_free",
+    "scope": "unit5",
+    "group": "free",
+    "question": "Какой позывной у объекта «Речной порт»?"
+  },
+  {
+    "id": "unit5_near",
+    "scope": "unit5",
+    "group": "near",
+    "question": "Для объекта «Речной порт» укажи поле «вместимость»."
+  },
+  {
+    "id": "unit5_partial",
+    "scope": "unit5",
+    "group": "partial",
+    "question": "Для объекта «Речной порт» найди поля «линия» и «резерв»."
+  },
+  {
+    "id": "unit5_conflict",
+    "scope": "unit5",
+    "group": "conflict",
+    "question": "Для объекта «Речной порт» верни значение поля «тариф»."
+  },
+  {
+    "id": "unit5_unknown",
+    "scope": "unit5",
+    "group": "unknown",
+    "question": "Объект «Речной порт-7». Укажи поле «телефон»."
+  },
+  {
+    "id": "unit6_single",
+    "scope": "unit6",
+    "group": "single",
+    "question": "Для объекта «Маяк» укажи значение поля «маршрут»."
+  },
+  {
+    "id": "unit6_updated",
+    "scope": "unit6",
+    "group": "updated",
+    "question": "Объект «Маяк». Верни поле «смена»."
+  },
+  {
+    "id": "unit6_pair",
+    "scope": "unit6",
+    "group": "pair",
+    "question": "Для объекта «Маяк» найди поля «канал», затем «секция»."
+  },
+  {
+    "id": "unit6_free",
+    "scope": "unit6",
+    "group": "free",
+    "question": "Какой позывной у объекта «Маяк»?"
+  },
+  {
+    "id": "unit6_near",
+    "scope": "unit6",
+    "group": "near",
+    "question": "Для объекта «Маяк» укажи поле «вместимость»."
+  },
+  {
+    "id": "unit6_partial",
+    "scope": "unit6",
+    "group": "partial",
+    "question": "Для объекта «Маяк» найди поля «линия» и «резерв»."
+  },
+  {
+    "id": "unit6_conflict",
+    "scope": "unit6",
+    "group": "conflict",
+    "question": "Для объекта «Маяк» верни значение поля «тариф»."
+  },
+  {
+    "id": "unit6_unknown",
+    "scope": "unit6",
+    "group": "unknown",
+    "question": "Объект «Маяк-7». Укажи поле «телефон»."
+  },
+  {
+    "id": "unit7_single",
+    "scope": "unit7",
+    "group": "single",
+    "question": "Для объекта «Янтарь» укажи значение поля «маршрут»."
+  },
+  {
+    "id": "unit7_updated",
+    "scope": "unit7",
+    "group": "updated",
+    "question": "Объект «Янтарь». Верни поле «смена»."
+  },
+  {
+    "id": "unit7_pair",
+    "scope": "unit7",
+    "group": "pair",
+    "question": "Для объекта «Янтарь» найди поля «канал», затем «секция»."
+  },
+  {
+    "id": "unit7_free",
+    "scope": "unit7",
+    "group": "free",
+    "question": "Какой позывной у объекта «Янтарь»?"
+  },
+  {
+    "id": "unit7_near",
+    "scope": "unit7",
+    "group": "near",
+    "question": "Для объекта «Янтарь» укажи поле «вместимость»."
+  },
+  {
+    "id": "unit7_partial",
+    "scope": "unit7",
+    "group": "partial",
+    "question": "Для объекта «Янтарь» найди поля «линия» и «резерв»."
+  },
+  {
+    "id": "unit7_conflict",
+    "scope": "unit7",
+    "group": "conflict",
+    "question": "Для объекта «Янтарь» верни значение поля «тариф»."
+  },
+  {
+    "id": "unit7_unknown",
+    "scope": "unit7",
+    "group": "unknown",
+    "question": "Объект «Янтарь-7». Укажи поле «телефон»."
+  },
+  {
+    "id": "unit8_single",
+    "scope": "unit8",
+    "group": "single",
+    "question": "Для объекта «Полюс Восток» укажи значение поля «маршрут»."
+  },
+  {
+    "id": "unit8_updated",
+    "scope": "unit8",
+    "group": "updated",
+    "question": "Объект «Полюс Восток». Верни поле «смена»."
+  },
+  {
+    "id": "unit8_pair",
+    "scope": "unit8",
+    "group": "pair",
+    "question": "Для объекта «Полюс Восток» найди поля «канал», затем «секция»."
+  },
+  {
+    "id": "unit8_free",
+    "scope": "unit8",
+    "group": "free",
+    "question": "Какой позывной у объекта «Полюс Восток»?"
+  },
+  {
+    "id": "unit8_near",
+    "scope": "unit8",
+    "group": "near",
+    "question": "Для объекта «Полюс Восток» укажи поле «вместимость»."
+  },
+  {
+    "id": "unit8_partial",
+    "scope": "unit8",
+    "group": "partial",
+    "question": "Для объекта «Полюс Восток» найди поля «линия» и «резерв»."
+  },
+  {
+    "id": "unit8_conflict",
+    "scope": "unit8",
+    "group": "conflict",
+    "question": "Для объекта «Полюс Восток» верни значение поля «тариф»."
+  },
+  {
+    "id": "unit8_unknown",
+    "scope": "unit8",
+    "group": "unknown",
+    "question": "Объект «Полюс Восток-7». Укажи поле «телефон»."
+  }
+]

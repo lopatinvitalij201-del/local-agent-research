@@ -1,0 +1,1122 @@
+[
+  {
+    "scope": "unit1",
+    "doc": "r14",
+    "text": "Ладога-2 | смена | 3316",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r49",
+    "text": "Ладога-2 | маршрут | 6492",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r75",
+    "text": "Ладога-2 | канал | 7882",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r59",
+    "text": "Ладога-2 | секция | 7020",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r58",
+    "text": "Ладога-2 | тариф | 5200",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r39",
+    "text": "Ладога-2 | резерв | 5573",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r81",
+    "text": "Ладога-2 | вместимость | 7627",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r17",
+    "text": "Ладога-2 | телефон | 2717",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r77",
+    "text": "Ладога-2 | линия | 5918",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r95",
+    "text": "Ладога | маршрут | 4404",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r31",
+    "text": "Ладога | канал | 8140",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r61",
+    "text": "Ладога | секция | 2623",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r42",
+    "text": "Ладога | линия | 1641",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r69",
+    "text": "Ладога | вместимость склада | 5249",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r48",
+    "text": "Ладога | телефон диспетчера | 2842",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r87",
+    "text": "Ладога | тариф | 5088",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r62",
+    "text": "Ладога | тариф | 1692",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r67",
+    "text": "Ладога | смена | 6455",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r67",
+    "text": "Ладога | смена | 8556",
+    "kind": "note",
+    "session": "s2"
+  },
+  {
+    "scope": "unit1",
+    "doc": "r43",
+    "text": "Ладога | позывной | Филин",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r56",
+    "text": "Ладога | смена | 6646",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r68",
+    "text": "Ладога | маршрут | 1798",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r25",
+    "text": "Ладога | канал | 2496",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r35",
+    "text": "Ладога | секция | 5070",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r18",
+    "text": "Ладога | тариф | 7362",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r67",
+    "text": "Ладога | резерв | 8627",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r21",
+    "text": "Ладога | вместимость | 4942",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r89",
+    "text": "Ладога | телефон | 2796",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r73",
+    "text": "Ладога | линия | 7027",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r51",
+    "text": "Ладога-2 | маршрут | 3316",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r27",
+    "text": "Ладога-2 | канал | 4525",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r59",
+    "text": "Ладога-2 | секция | 5723",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r15",
+    "text": "Ладога-2 | линия | 7797",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r14",
+    "text": "Ладога-2 | вместимость склада | 7096",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r91",
+    "text": "Ладога-2 | телефон диспетчера | 1472",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r40",
+    "text": "Ладога-2 | тариф | 5264",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r74",
+    "text": "Ладога-2 | тариф | 7927",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r62",
+    "text": "Ладога-2 | смена | 6408",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r62",
+    "text": "Ладога-2 | смена | 1709",
+    "kind": "note",
+    "session": "s2"
+  },
+  {
+    "scope": "unit2",
+    "doc": "r10",
+    "text": "Ладога-2 | позывной | Тигр",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r94",
+    "text": "Полюс-2 | смена | 7960",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r35",
+    "text": "Полюс-2 | маршрут | 7845",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r19",
+    "text": "Полюс-2 | канал | 8402",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r12",
+    "text": "Полюс-2 | секция | 3853",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r58",
+    "text": "Полюс-2 | тариф | 1502",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r81",
+    "text": "Полюс-2 | резерв | 5884",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r93",
+    "text": "Полюс-2 | вместимость | 7343",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r40",
+    "text": "Полюс-2 | телефон | 8245",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r80",
+    "text": "Полюс-2 | линия | 7916",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r51",
+    "text": "Полюс | маршрут | 8492",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r41",
+    "text": "Полюс | канал | 6694",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r68",
+    "text": "Полюс | секция | 7823",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r20",
+    "text": "Полюс | линия | 3167",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r97",
+    "text": "Полюс | вместимость склада | 7503",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r48",
+    "text": "Полюс | телефон диспетчера | 6753",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r85",
+    "text": "Полюс | тариф | 1277",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r87",
+    "text": "Полюс | тариф | 1926",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r59",
+    "text": "Полюс | смена | 2177",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r59",
+    "text": "Полюс | смена | 2045",
+    "kind": "note",
+    "session": "s2"
+  },
+  {
+    "scope": "unit3",
+    "doc": "r50",
+    "text": "Полюс | позывной | Кедр",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r84",
+    "text": "Маяк | смена | 2602",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r62",
+    "text": "Маяк | маршрут | 6201",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r15",
+    "text": "Маяк | канал | 7911",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r61",
+    "text": "Маяк | секция | 5050",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r68",
+    "text": "Маяк | тариф | 8405",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r36",
+    "text": "Маяк | резерв | 5721",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r28",
+    "text": "Маяк | вместимость | 7458",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r22",
+    "text": "Маяк | телефон | 1750",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r67",
+    "text": "Маяк | линия | 8564",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r34",
+    "text": "Маяк 3 | маршрут | 8586",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r77",
+    "text": "Маяк 3 | канал | 9196",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r51",
+    "text": "Маяк 3 | секция | 2913",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r80",
+    "text": "Маяк 3 | линия | 7946",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r26",
+    "text": "Маяк 3 | вместимость склада | 4996",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r13",
+    "text": "Маяк 3 | телефон диспетчера | 3363",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r50",
+    "text": "Маяк 3 | тариф | 1927",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r55",
+    "text": "Маяк 3 | тариф | 2839",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r17",
+    "text": "Маяк 3 | смена | 4060",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r17",
+    "text": "Маяк 3 | смена | 6830",
+    "kind": "note",
+    "session": "s2"
+  },
+  {
+    "scope": "unit4",
+    "doc": "r89",
+    "text": "Маяк 3 | позывной | Филин",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r10",
+    "text": "Речной порт-2 | смена | 7345",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r46",
+    "text": "Речной порт-2 | маршрут | 6269",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r39",
+    "text": "Речной порт-2 | канал | 2989",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r15",
+    "text": "Речной порт-2 | секция | 5004",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r37",
+    "text": "Речной порт-2 | тариф | 4754",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r26",
+    "text": "Речной порт-2 | резерв | 3165",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r97",
+    "text": "Речной порт-2 | вместимость | 4577",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r98",
+    "text": "Речной порт-2 | телефон | 5957",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r96",
+    "text": "Речной порт-2 | линия | 5885",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r54",
+    "text": "Речной порт | маршрут | 2775",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r88",
+    "text": "Речной порт | канал | 3094",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r25",
+    "text": "Речной порт | секция | 4728",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r63",
+    "text": "Речной порт | линия | 2221",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r78",
+    "text": "Речной порт | вместимость склада | 4448",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r19",
+    "text": "Речной порт | телефон диспетчера | 4670",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r57",
+    "text": "Речной порт | тариф | 1714",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r65",
+    "text": "Речной порт | тариф | 3550",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r49",
+    "text": "Речной порт | смена | 2369",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r49",
+    "text": "Речной порт | смена | 4354",
+    "kind": "note",
+    "session": "s2"
+  },
+  {
+    "scope": "unit5",
+    "doc": "r11",
+    "text": "Речной порт | позывной | Филин",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r31",
+    "text": "Маяк-2 | смена | 4448",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r90",
+    "text": "Маяк-2 | маршрут | 4330",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r29",
+    "text": "Маяк-2 | канал | 7774",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r41",
+    "text": "Маяк-2 | секция | 3857",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r66",
+    "text": "Маяк-2 | тариф | 4545",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r75",
+    "text": "Маяк-2 | резерв | 7934",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r94",
+    "text": "Маяк-2 | вместимость | 9651",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r12",
+    "text": "Маяк-2 | телефон | 3777",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r10",
+    "text": "Маяк-2 | линия | 2111",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r80",
+    "text": "Маяк | маршрут | 1874",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r24",
+    "text": "Маяк | канал | 9477",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r85",
+    "text": "Маяк | секция | 4154",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r97",
+    "text": "Маяк | линия | 6844",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r93",
+    "text": "Маяк | вместимость склада | 9923",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r19",
+    "text": "Маяк | телефон диспетчера | 2386",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r74",
+    "text": "Маяк | тариф | 4977",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r34",
+    "text": "Маяк | тариф | 1429",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r46",
+    "text": "Маяк | смена | 4139",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r46",
+    "text": "Маяк | смена | 4437",
+    "kind": "note",
+    "session": "s2"
+  },
+  {
+    "scope": "unit6",
+    "doc": "r79",
+    "text": "Маяк | позывной | Тигр",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r84",
+    "text": "Янтарь-2 | смена | 9333",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r48",
+    "text": "Янтарь-2 | маршрут | 3212",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r21",
+    "text": "Янтарь-2 | канал | 9076",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r25",
+    "text": "Янтарь-2 | секция | 4605",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r54",
+    "text": "Янтарь-2 | тариф | 3942",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r65",
+    "text": "Янтарь-2 | резерв | 7161",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r55",
+    "text": "Янтарь-2 | вместимость | 1865",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r46",
+    "text": "Янтарь-2 | телефон | 4509",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r70",
+    "text": "Янтарь-2 | линия | 1272",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r19",
+    "text": "Янтарь | маршрут | 7415",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r30",
+    "text": "Янтарь | канал | 6877",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r36",
+    "text": "Янтарь | секция | 5002",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r71",
+    "text": "Янтарь | линия | 6275",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r14",
+    "text": "Янтарь | вместимость склада | 3102",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r40",
+    "text": "Янтарь | телефон диспетчера | 8690",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r26",
+    "text": "Янтарь | тариф | 2739",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r12",
+    "text": "Янтарь | тариф | 5621",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r60",
+    "text": "Янтарь | смена | 5547",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r60",
+    "text": "Янтарь | смена | 7683",
+    "kind": "note",
+    "session": "s2"
+  },
+  {
+    "scope": "unit7",
+    "doc": "r61",
+    "text": "Янтарь | позывной | Клён",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r24",
+    "text": "Полюс | смена | 4086",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r66",
+    "text": "Полюс | маршрут | 5306",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r98",
+    "text": "Полюс | канал | 4218",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r28",
+    "text": "Полюс | секция | 1577",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r22",
+    "text": "Полюс | тариф | 6027",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r34",
+    "text": "Полюс | резерв | 7726",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r31",
+    "text": "Полюс | вместимость | 9812",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r26",
+    "text": "Полюс | телефон | 1186",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r27",
+    "text": "Полюс | линия | 3316",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r77",
+    "text": "Полюс Восток | маршрут | 6457",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r71",
+    "text": "Полюс Восток | канал | 8511",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r89",
+    "text": "Полюс Восток | секция | 8145",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r11",
+    "text": "Полюс Восток | линия | 7698",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r79",
+    "text": "Полюс Восток | вместимость склада | 1364",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r90",
+    "text": "Полюс Восток | телефон диспетчера | 3426",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r58",
+    "text": "Полюс Восток | тариф | 9837",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r75",
+    "text": "Полюс Восток | тариф | 3733",
+    "kind": "doc",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r62",
+    "text": "Полюс Восток | смена | 4674",
+    "kind": "note",
+    "session": "s1"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r62",
+    "text": "Полюс Восток | смена | 1042",
+    "kind": "note",
+    "session": "s2"
+  },
+  {
+    "scope": "unit8",
+    "doc": "r97",
+    "text": "Полюс Восток | позывной | Кедр",
+    "kind": "doc",
+    "session": "s1"
+  }
+]

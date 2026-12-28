@@ -1,0 +1,258 @@
+{
+  "unit1_single": [
+    {
+      "value": "4404",
+      "ref": "r95@1:1"
+    }
+  ],
+  "unit1_updated": [
+    {
+      "value": "8556",
+      "ref": "r67@2:1"
+    }
+  ],
+  "unit1_pair": [
+    {
+      "value": "8140",
+      "ref": "r31@1:1"
+    },
+    {
+      "value": "2623",
+      "ref": "r61@1:1"
+    }
+  ],
+  "unit1_free": [
+    {
+      "value": "Филин",
+      "ref": "r43@1:1"
+    }
+  ],
+  "unit1_near": [],
+  "unit1_partial": [],
+  "unit1_conflict": [],
+  "unit1_unknown": [],
+  "unit2_single": [
+    {
+      "value": "3316",
+      "ref": "r51@1:1"
+    }
+  ],
+  "unit2_updated": [
+    {
+      "value": "1709",
+      "ref": "r62@2:1"
+    }
+  ],
+  "unit2_pair": [
+    {
+      "value": "4525",
+      "ref": "r27@1:1"
+    },
+    {
+      "value": "5723",
+      "ref": "r59@1:1"
+    }
+  ],
+  "unit2_free": [
+    {
+      "value": "Тигр",
+      "ref": "r10@1:1"
+    }
+  ],
+  "unit2_near": [],
+  "unit2_partial": [],
+  "unit2_conflict": [],
+  "unit2_unknown": [],
+  "unit3_single": [
+    {
+      "value": "8492",
+      "ref": "r51@1:1"
+    }
+  ],
+  "unit3_updated": [
+    {
+      "value": "2045",
+      "ref": "r59@2:1"
+    }
+  ],
+  "unit3_pair": [
+    {
+      "value": "6694",
+      "ref": "r41@1:1"
+    },
+    {
+      "value": "7823",
+      "ref": "r68@1:1"
+    }
+  ],
+  "unit3_free": [
+    {
+      "value": "Кедр",
+      "ref": "r50@1:1"
+    }
+  ],
+  "unit3_near": [],
+  "unit3_partial": [],
+  "unit3_conflict": [],
+  "unit3_unknown": [],
+  "unit4_single": [
+    {
+      "value": "8586",
+      "ref": "r34@1:1"
+    }
+  ],
+  "unit4_updated": [
+    {
+      "value": "6830",
+      "ref": "r17@2:1"
+    }
+  ],
+  "unit4_pair": [
+    {
+      "value": "9196",
+      "ref": "r77@1:1"
+    },
+    {
+      "value": "2913",
+      "ref": "r51@1:1"
+    }
+  ],
+  "unit4_free": [
+    {
+      "value": "Филин",
+      "ref": "r89@1:1"
+    }
+  ],
+  "unit4_near": [],
+  "unit4_partial": [],
+  "unit4_conflict": [],
+  "unit4_unknown": [],
+  "unit5_single": [
+    {
+      "value": "2775",
+      "ref": "r54@1:1"
+    }
+  ],
+  "unit5_updated": [
+    {
+      "value": "4354",
+      "ref": "r49@2:1"
+    }
+  ],
+  "unit5_pair": [
+    {
+      "value": "3094",
+      "ref": "r88@1:1"
+    },
+    {
+      "value": "4728",
+      "ref": "r25@1:1"
+    }
+  ],
+  "unit5_free": [
+    {
+      "value": "Филин",
+      "ref": "r11@1:1"
+    }
+  ],
+  "unit5_near": [],
+  "unit5_partial": [],
+  "unit5_conflict": [],
+  "unit5_unknown": [],
+  "unit6_single": [
+    {
+      "value": "1874",
+      "ref": "r80@1:1"
+    }
+  ],
+  "unit6_updated": [
+    {
+      "value": "4437",
+      "ref": "r46@2:1"
+    }
+  ],
+  "unit6_pair": [
+    {
+      "value": "9477",
+      "ref": "r24@1:1"
+    },
+    {
+      "value": "4154",
+      "ref": "r85@1:1"
+    }
+  ],
+  "unit6_free": [
+    {
+      "value": "Тигр",
+      "ref": "r79@1:1"
+    }
+  ],
+  "unit6_near": [],
+  "unit6_partial": [],
+  "unit6_conflict": [],
+  "unit6_unknown": [],
+  "unit7_single": [
+    {
+      "value": "7415",
+      "ref": "r19@1:1"
+    }
+  ],
+  "unit7_updated": [
+    {
+      "value": "7683",
+      "ref": "r60@2:1"
+    }
+  ],
+  "unit7_pair": [
+    {
+      "value": "6877",
+      "ref": "r30@1:1"
+    },
+    {
+      "value": "5002",
+      "ref": "r36@1:1"
+    }
+  ],
+  "unit7_free": [
+    {
+      "value": "Клён",
+      "ref": "r61@1:1"
+    }
+  ],
+  "unit7_near": [],
+  "unit7_partial": [],
+  "unit7_conflict": [],
+  "unit7_unknown": [],
+  "unit8_single": [
+    {
+      "value": "6457",
+      "ref": "r77@1:1"
+    }
+  ],
+  "unit8_updated": [
+    {
+      "value": "1042",
+      "ref": "r62@2:1"
+    }
+  ],
+  "unit8_pair": [
+    {
+      "value": "8511",
+      "ref": "r71@1:1"
+    },
+    {
+      "value": "8145",
+      "ref": "r89@1:1"
+    }
+  ],
+  "unit8_free": [
+    {
+      "value": "Кедр",
+      "ref": "r97@1:1"
+    }
+  ],
+  "unit8_near": [],
+  "unit8_partial": [],
+  "unit8_conflict": [],
+  "unit8_unknown": []
+}
