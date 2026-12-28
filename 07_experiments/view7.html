@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Этап 7 · Архив и поиск</title>
+<style>
+body{font:16px/1.5 system-ui;background:#f4f5f0;color:#162d36;max-width:1080px;margin:4vh auto;padding:0 4%}
+header,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between}h1{font-size:clamp(24px,4vw,40px);letter-spacing:-.04em}h2{font-size:1.14em}
+article,details{background:white;padding:16px 20px;border-radius:12px;margin:10px 0}
+section{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+select,button{padding:9px;background:white;color:inherit;border:1px solid #adc1bc;border-radius:8px;font:inherit}
+button,summary{cursor:pointer}strong{color:#006853}.bad{color:#a33317}
+pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}
+small{font-weight:600;color:#54636b}#q{font-weight:600;font-size:1.18em;margin-top:24px}
+@media(max-width:640px){section{display:block}}
+</style>
+<header><h1>Память и поиск</h1><small>ЭТАП 07　 /　 324 ПАРЫ</small></header>
+<nav><label>Модель <select id="model"></select></label><label>Задание <select id="task"></select></label>
+<label>Повтор <select id="rep"></select></label><button id="prev" aria-label="Предыдущая пара">←</button><button id="next" aria-label="Следующая пара">→</button></nav>
+<p id="q"></p><div id="gold"></div>
+<section><article><h2>A4 · Поиск по запросу агента</h2><strong id="sa"></strong><pre id="a"></pre><small id="ta"></small></article>
+<article><h2>A5 · Автоматическая подборка</h2><strong id="sb"></strong><pre id="b"></pre><small id="tb"></small></article></section>
+<article><h2>Первые пять фрагментов A5</h2><pre id="hits"></pre></article>
+<details><summary>Весь доступный архив</summary><pre id="archive"></pre></details>
+<details><summary>Вызовы инструментов и видимые метки</summary><pre id="tools"></pre></details>
+<p>Зачёт требует правильных значений и ссылок. При отсутствии сведений нужен ответ «НЕТ ДАННЫХ». Сходное имя объекта может привести к ошибке.</p>
+<script>
+const data=/*PAYLOAD*/;
+const el=id=>document.getElementById(id);
+function fill(id,items){
+ for(const v of items)el(id).add(new Option(v,v));
+ el(id).onchange=render;
+}
+fill('model',['4B','8B','35B']);
+fill('task',data.questions.map(t=>t.id));
+fill('rep',[1,2,3]);
+let pos=0;
+function render(){
+ pos=data.pairs.findIndex(p=>p.model===el('model').value&&p.id===el('task').value&&p.rep===Number(el('rep').value));
+ const p=data.pairs[pos],t=data.questions.find(x=>x.id===p.id),archive=data.archives[t.scope];
+ const lines=refs=>refs.map(r=>'['+r+'] '+archive[r]).join('\n');
+ el('q').textContent=t.question;
+ el('gold').textContent='Эталон — '+(data.keys[p.id].map(r=>r.value+' ['+r.ref+']').join(' / ')||'НЕТ ДАННЫХ');
+ for(const key of ['a','b']){
+  const r=p[key],s=el('s'+key);
+  s.textContent=({PASS:'Зачёт',ABSENCE:'Нет верного ответа об отсутствии данных',VALUE:'Ошибка значения или формата',REFERENCE:'Ошибка ссылки',clarify:'Запрос уточнения'})[r.reason]||r.reason;
+  s.className=r.reason==='PASS'?'':'bad';
+  el(key).textContent=r.answer||'—';
+  el('t'+key).textContent=r.status+' · '+r.seconds+' с · вызовов инструментов '+r.tools.length;
+ }
+ el('hits').textContent=lines(p.hits);
+ el('archive').textContent=lines(Object.keys(archive));
+ el('tools').textContent=[p.a,p.b].map((r,i)=>'A'+(4+i)+'\n'+JSON.stringify(r.tools,null,2)+'\n'+r.visible.join(', ')).join('\n\n');
+}
+function move(n){
+ const p=data.pairs[(pos+n+data.pairs.length)%data.pairs.length];
+ el('model').value=p.model;el('task').value=p.id;el('rep').value=p.rep;render();
+}
+el('next').onclick=()=>move(1);
+el('prev').onclick=()=>move(-1);
+render();
+</script></html>

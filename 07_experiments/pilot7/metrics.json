@@ -1,0 +1,478 @@
+{
+  "commit": "8643ca70d6c9006376b3177ff5447ec668ef83e0",
+  "snapshot": "c902ae2f05fb8757302eca768512d4800f2f31f42f0ad0047595dfcd59bdb171",
+  "answers": "f3df82466da626dd141db83415eaf847b79cf846697a9a521aacde0ba0c42fad",
+  "servers": {
+    "4B": {
+      "model": "4B",
+      "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+      "time": "2026-12-28T13:20:01.171209+03:00",
+      "flags": [
+        "--offline",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "63977",
+        "-np",
+        "1",
+        "-c",
+        "4096",
+        "-b",
+        "256",
+        "-ub",
+        "128",
+        "-t",
+        "6",
+        "-ngl",
+        "auto",
+        "--fit",
+        "on",
+        "--fit-target",
+        "256",
+        "--no-mmproj",
+        "--no-cache-prompt",
+        "--cache-ram",
+        "0",
+        "--reasoning",
+        "off",
+        "--no-agent",
+        "--cors-origins",
+        "localhost",
+        "--no-ui-mcp-proxy",
+        "-lv",
+        "4",
+        "--no-ui",
+        "--load-mode",
+        "none",
+        "--no-repack"
+      ],
+      "rows": [],
+      "interval_sec": 0.25,
+      "ready_s": 2.6418,
+      "completed": true,
+      "placement": [
+        "offloaded 37/37 layers to GPU",
+        "CUDA0 model buffer size =  2375.91 MiB",
+        "CUDA_Host model buffer size =   304.28 MiB"
+      ],
+      "max_gpu_C": 81,
+      "memory_MiB": {
+        "process_peak": 875.7,
+        "available_min": 5212.2,
+        "gpu_start": 329.0,
+        "gpu_peak": 3402.1,
+        "swap_start": 464.0,
+        "swap_peak": 464.0
+      },
+      "folder": "4B_20261228_132001",
+      "runs_sha256": "2899ec4208d43bc9df34f83be6a71031393c36b0912560ccc5e509906ea9c5a5",
+      "samples_sha256": "7c92f46ce62549d160689472e907f64ac7ddd5a5834c0b845ca0701b9790d4b2",
+      "thermal": 0,
+      "measured": 691,
+      "elapsed": 175.9392
+    },
+    "8B": {
+      "model": "8B",
+      "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+      "time": "2026-12-28T13:23:05.588955+03:00",
+      "flags": [
+        "--offline",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "55491",
+        "-np",
+        "1",
+        "-c",
+        "4096",
+        "-b",
+        "256",
+        "-ub",
+        "128",
+        "-t",
+        "6",
+        "-ngl",
+        "auto",
+        "--fit",
+        "on",
+        "--fit-target",
+        "256",
+        "--no-mmproj",
+        "--no-cache-prompt",
+        "--cache-ram",
+        "0",
+        "--reasoning",
+        "off",
+        "--no-agent",
+        "--cors-origins",
+        "localhost",
+        "--no-ui-mcp-proxy",
+        "-lv",
+        "4",
+        "--no-ui",
+        "--load-mode",
+        "none",
+        "--no-repack"
+      ],
+      "rows": [],
+      "interval_sec": 0.25,
+      "ready_s": 3.5544,
+      "completed": true,
+      "placement": [
+        "offloaded 37/37 layers to GPU",
+        "CUDA0 model buffer size =  4455.34 MiB",
+        "CUDA_Host model buffer size =   333.84 MiB"
+      ],
+      "max_gpu_C": 85,
+      "memory_MiB": {
+        "process_peak": 889.2,
+        "available_min": 5231.9,
+        "gpu_start": 329.0,
+        "gpu_peak": 5490.1,
+        "swap_start": 464.0,
+        "swap_peak": 537.6
+      },
+      "folder": "8B_20261228_132305",
+      "runs_sha256": "5d578d0a1b07083702659484080af22731b33fb76df84dbc743eca33e03b3568",
+      "samples_sha256": "2ecce949dbfd1c5c668f2e59deb83af42970f268eb9d7d69a3cfd5b66582e2e8",
+      "thermal": 0,
+      "measured": 1096,
+      "elapsed": 278.9108
+    },
+    "35B": {
+      "model": "35B",
+      "sha256": "187b5bbb81d7ec1dc228cb04120302cc0d486cb3c988501af87e5f02e15ace0e",
+      "time": "2026-12-28T13:32:44.538142+03:00",
+      "flags": [
+        "--offline",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "56719",
+        "-np",
+        "1",
+        "-c",
+        "4096",
+        "-b",
+        "256",
+        "-ub",
+        "128",
+        "-t",
+        "6",
+        "-ngl",
+        "auto",
+        "--fit",
+        "on",
+        "--fit-target",
+        "256",
+        "--no-mmproj",
+        "--no-cache-prompt",
+        "--cache-ram",
+        "0",
+        "--reasoning",
+        "off",
+        "--no-agent",
+        "--cors-origins",
+        "localhost",
+        "--no-ui-mcp-proxy",
+        "-lv",
+        "4",
+        "--no-ui",
+        "--load-mode",
+        "none",
+        "--no-repack"
+      ],
+      "rows": [],
+      "interval_sec": 0.25,
+      "ready_s": 20.1759,
+      "completed": true,
+      "placement": [
+        "offloaded 41/41 layers to GPU",
+        "CUDA0 model buffer size =  6442.46 MiB",
+        "CUDA_Host model buffer size =  4410.95 MiB"
+      ],
+      "max_gpu_C": 74,
+      "memory_MiB": {
+        "process_peak": 5567.9,
+        "available_min": 1111.5,
+        "gpu_start": 329.0,
+        "gpu_peak": 7248.1,
+        "swap_start": 540.0,
+        "swap_peak": 540.0
+      },
+      "folder": "35B_20261228_133244",
+      "runs_sha256": "0ba565ecba7e5c95f6ef5939f9847a31a9e1e4bb4ac9751a0969f4c3ebdce9ac",
+      "samples_sha256": "d79fa4cb75935835b2ac9bc1869600cdc25f9487c3e225b0c97d3c8441177170",
+      "thermal": 0,
+      "measured": 2875,
+      "elapsed": 731.7233
+    }
+  },
+  "metrics": {
+    "4BA4": {
+      "wins": 24,
+      "values": 24,
+      "refs": 30,
+      "median": 1.131,
+      "p95": 1.544,
+      "total": 115.35,
+      "cost": 4.81,
+      "tokens": 1708.8,
+      "calls": 102,
+      "no_tools": 18,
+      "context_ms": 0.42,
+      "groups": {
+        "exact": 0,
+        "history": 0,
+        "revision": 18,
+        "pair": 0,
+        "paraphrase": 6,
+        "absent": 0
+      },
+      "absent_status": {
+        "finish": 18
+      },
+      "errors": {
+        "VALUE": 36,
+        "PASS": 24,
+        "ABSENCE": 18,
+        "clarify": 30
+      }
+    },
+    "4BA5": {
+      "wins": 57,
+      "values": 57,
+      "refs": 57,
+      "median": 0.515,
+      "p95": 0.664,
+      "total": 57.8,
+      "cost": 1.01,
+      "tokens": 787.3,
+      "calls": 0,
+      "no_tools": 108,
+      "context_ms": 15.67,
+      "groups": {
+        "exact": 15,
+        "history": 15,
+        "revision": 9,
+        "pair": 0,
+        "paraphrase": 18,
+        "absent": 0
+      },
+      "absent_status": {
+        "finish": 18
+      },
+      "errors": {
+        "PASS": 57,
+        "VALUE": 33,
+        "ABSENCE": 18
+      }
+    },
+    "8BA4": {
+      "wins": 15,
+      "values": 15,
+      "refs": 16,
+      "median": 1.78,
+      "p95": 2.135,
+      "total": 179.47,
+      "cost": 11.96,
+      "tokens": 1571.2,
+      "calls": 89,
+      "no_tools": 24,
+      "context_ms": 0.51,
+      "groups": {
+        "exact": 0,
+        "history": 0,
+        "revision": 12,
+        "pair": 0,
+        "paraphrase": 3,
+        "absent": 0
+      },
+      "absent_status": {
+        "finish": 18
+      },
+      "errors": {
+        "PASS": 15,
+        "clarify": 33,
+        "ABSENCE": 18,
+        "VALUE": 42
+      }
+    },
+    "8BA5": {
+      "wins": 63,
+      "values": 63,
+      "refs": 64,
+      "median": 0.838,
+      "p95": 1.111,
+      "total": 95.74,
+      "cost": 1.52,
+      "tokens": 789.0,
+      "calls": 0,
+      "no_tools": 108,
+      "context_ms": 19.73,
+      "groups": {
+        "exact": 15,
+        "history": 15,
+        "revision": 15,
+        "pair": 3,
+        "paraphrase": 15,
+        "absent": 0
+      },
+      "absent_status": {
+        "finish": 18
+      },
+      "errors": {
+        "VALUE": 24,
+        "PASS": 63,
+        "ABSENCE": 18,
+        "clarify": 3
+      }
+    },
+    "35BA4": {
+      "wins": 45,
+      "values": 45,
+      "refs": 44,
+      "median": 5.001,
+      "p95": 5.595,
+      "total": 464.4,
+      "cost": 10.32,
+      "tokens": 1285.7,
+      "calls": 71,
+      "no_tools": 38,
+      "context_ms": 0.36,
+      "groups": {
+        "exact": 7,
+        "history": 9,
+        "revision": 7,
+        "pair": 15,
+        "paraphrase": 6,
+        "absent": 1
+      },
+      "absent_status": {
+        "finish": 13,
+        "clarify": 5
+      },
+      "errors": {
+        "VALUE": 10,
+        "clarify": 36,
+        "PASS": 45,
+        "ABSENCE": 17
+      }
+    },
+    "35BA5": {
+      "wins": 78,
+      "values": 78,
+      "refs": 78,
+      "median": 2.187,
+      "p95": 2.8,
+      "total": 247.02,
+      "cost": 3.17,
+      "tokens": 697.3,
+      "calls": 0,
+      "no_tools": 108,
+      "context_ms": 13.0,
+      "groups": {
+        "exact": 18,
+        "history": 15,
+        "revision": 18,
+        "pair": 9,
+        "paraphrase": 18,
+        "absent": 0
+      },
+      "absent_status": {
+        "finish": 15,
+        "clarify": 3
+      },
+      "errors": {
+        "PASS": 78,
+        "ABSENCE": 18,
+        "VALUE": 9,
+        "clarify": 3
+      }
+    }
+  },
+  "paired": {
+    "4B": {
+      "gains": 42,
+      "losses": 9,
+      "scope": [
+        22.22,
+        38.89
+      ],
+      "group": [
+        -11.11,
+        66.67
+      ]
+    },
+    "8B": {
+      "gains": 51,
+      "losses": 3,
+      "scope": [
+        30.56,
+        61.11
+      ],
+      "group": [
+        19.44,
+        69.44
+      ]
+    },
+    "35B": {
+      "gains": 43,
+      "losses": 10,
+      "scope": [
+        8.33,
+        55.56
+      ],
+      "group": [
+        -1.85,
+        58.33
+      ]
+    }
+  },
+  "search": {
+    "lexical": {
+      "full": 21,
+      "hits": 27,
+      "groups": {
+        "exact": 6,
+        "history": 3,
+        "revision": 6,
+        "pair": 6,
+        "paraphrase": 0
+      }
+    },
+    "dense": {
+      "full": 24,
+      "hits": 28,
+      "groups": {
+        "exact": 6,
+        "history": 6,
+        "revision": 5,
+        "pair": 1,
+        "paraphrase": 6
+      }
+    },
+    "hybrid": {
+      "full": 27,
+      "hits": 32,
+      "groups": {
+        "exact": 6,
+        "history": 5,
+        "revision": 6,
+        "pair": 4,
+        "paraphrase": 6
+      }
+    },
+    "docs_only": {
+      "full": 12,
+      "hits": 18,
+      "groups": {
+        "exact": 6,
+        "history": 0,
+        "revision": 0,
+        "pair": 0,
+        "paraphrase": 6
+      }
+    }
+  }
+}
