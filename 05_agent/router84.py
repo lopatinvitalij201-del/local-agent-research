@@ -48,6 +48,11 @@ class Reserved(Adaptive):
             self.ordinary=.7*self.ordinary+.3*delay
         self.fresh=False
 
+    def pressure(self,pending,now,pred,cold):
+        n=len(pending)
+        if n>=18 or (n>=10 and pred*self.ordinary>cold):self.busy=True
+        elif n<=7:self.busy=False
+
     def choose(self,pending,now,resident,history,temp,free):
         first=min(pending,key=priority)
         hard=sorted((j for j in pending if j.preferred=="35B"),key=lambda j:(j.arrival,j.seq))
@@ -55,9 +60,7 @@ class Reserved(Adaptive):
         cold=self.load["35B"]
         per=max(.3,self.service["35B"])
         pred,rush=self.predict(history,now,cold)
-        n=len(pending)
-        if n>=18 or (n>=10 and pred*self.ordinary>cold):self.busy=True
-        elif n<=7:self.busy=False
+        self.pressure(pending,now,pred,cold)
         age=now-hard[0].arrival if hard else 0.
         cost=0 if resident=="35B" else cold
         safe=0

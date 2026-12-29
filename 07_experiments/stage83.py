@@ -34,7 +34,7 @@ def expired():
 
 def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router83.Adaptive):
     """source(now,halt) yields (spec, public task) only when the request arrives."""
-    if mode not in ("CPU","A6.3","A6.4"):raise ValueError(mode)
+    if mode not in ("CPU","A6.3","A6.4","A6.5"):raise ValueError(mode)
     inbox=queue.Queue()
     halt=threading.Event()
     events=[]
@@ -52,13 +52,18 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
     if mode=="A6.4" and adaptive_factory is router83.Adaptive:
         from router84 import Reserved
         adaptive_factory=Reserved
+    predictive=mode=="A6.5"
+    if predictive:
+        from router85 import Predictive,kind
+        if adaptive_factory is router83.Adaptive:adaptive_factory=Predictive
     policy=adaptive_factory()
     control=router82.Dispatcher("A6.2")
     lock=threading.Lock()
     def now():return time.monotonic()-origin
-    gate=policy.gate_factory(now) if mode=="A6.4" else None
+    gate=policy.gate_factory(now) if mode=="A6.4" or predictive else None
     def finish(s,t,j,m,rule,stamp,start,result):
         row=dict(**asdict(j),task=s["task"],group=t["group"],target=m,rule=rule,dispatch=stamp,start=start,end=now(),**result)
+        if predictive and j.seq in gate.forecasts:row["forecast"]=gate.forecasts[j.seq]
         with lock:
             events.append(row)
             if emit is not None:emit(row)
@@ -85,11 +90,11 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
                         if reply is not None:
                             finish(s,t,j,"field","cpu-read",stamp,start,reply)
                             continue
-                    if gate and not gate.admit(j):
+                    if gate and not (gate.admit(j,kind(j,t)) if predictive else gate.admit(j)):
                         start=now()
                         result=expired()
                         if start<j.deadline:result["status"]="overload"
-                        finish(s,t,j,"reject","capacity",stamp,start,result)
+                        finish(s,t,j,"reject",gate.forecasts[j.seq]["action"] if predictive else "capacity",stamp,start,result)
                         continue
                     inbox.put((s,t,j))
         except BaseException as e:
@@ -120,6 +125,7 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
             rec=servers[-1]
             rec.update(ready=now(),folder=folder.name,load=elapsed())
             policy.observe_load(active,rec["ready"]-rec["begin"])
+            if predictive:gate.update("ready",rec["seq"],active)
             just_loaded=True
             print("ready",active,round(rec["ready"],2),flush=True)
         while True:
@@ -152,6 +158,7 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
                                   estimates=policy.stats.copy() if mode!="CPU" else {}))
             if m not in (active,"expire"):
                 target=m
+                if predictive:gate.update("switch",j.seq,m)
                 servers.append(dict(model=m,begin=stamp,seq=j.seq))
                 return
             s,t,j=pending.pop(j.seq)
@@ -160,6 +167,7 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
                 result=expired()
             else:
                 just_loaded=False
+                if predictive:gate.update("start",j.seq,m)
                 requests=[]
                 gen=generate_fn(base,t,seed)
                 def timed(*args):
@@ -170,7 +178,8 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
                 result=execute(t,db,timed)
                 result.update(http=requests,service=now()-start)
                 policy.observe_service(m,result["service"],j.preferred=="35B")
-            if gate:gate.release(j)
+            if predictive:gate.update("release",j.seq,result.get("service"))
+            elif gate:gate.release(j)
             finish(s,t,j,m,rule,stamp,start,result)
 
     with Memory(path,encoder,True) as db:
