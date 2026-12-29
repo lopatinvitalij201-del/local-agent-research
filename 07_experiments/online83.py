@@ -4,7 +4,7 @@ from contextlib import redirect_stdout
 from stage83 import ROOT,Memory,Encoder,concurrent,router83
 from memory7 import ID
 
-def session(path,scope,source,sink,*,forecast=True):
+def session(path,scope,source,sink,*,forecast=True,reserved=False):
     with Memory(path,None,True) as db:
         if not ID.fullmatch(scope) or not db.archive(scope):
             raise ValueError("Unknown or empty scope")
@@ -36,15 +36,20 @@ def session(path,scope,source,sink,*,forecast=True):
     def emit(r):
         send(line=r["task"],status=r["status"],route=r["target"],answer=r["text"],
              wait=round(r["start"]-r["arrival"],5),latency=round(r["end"]-r["arrival"],5),
-             within_time=r["status"]!="expired" and r["end"]<=r["arrival"]+r["max_wait"])
+             within_time=r["status"] not in ("expired","overload") and r["end"]<=r["arrival"]+r["max_wait"])
     with redirect_stdout(sys.stderr):
         cls=router83.Adaptive if forecast else router83.Reactive
-        concurrent(path,Encoder(),inputs,"A6.3",20261228,emit,adaptive_factory=cls)
+        if reserved:
+            from router84 import Reserved
+            cls=Reserved
+        concurrent(path,Encoder(),inputs,"A6.4" if reserved else "A6.3",20261228,emit,adaptive_factory=cls)
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--scope",required=True)
-    p.add_argument("--no-forecast",action="store_true")
+    group=p.add_mutually_exclusive_group()
+    group.add_argument("--no-forecast",action="store_true")
+    group.add_argument("--a64",action="store_true")
     args=p.parse_args()
     sys.stdin.reconfigure(encoding="utf-8-sig")
-    session(ROOT/"08_results/user_memory.sqlite",args.scope,sys.stdin,sys.stdout,forecast=not args.no_forecast)
+    session(ROOT/"08_results/user_memory.sqlite",args.scope,sys.stdin,sys.stdout,forecast=not args.no_forecast,reserved=args.a64)

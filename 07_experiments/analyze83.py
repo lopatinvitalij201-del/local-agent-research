@@ -31,12 +31,12 @@ def replay(doc,adaptive_factory):
             prev=r["end"]
         assert not pending and cursor==len(rows)
         return []
-    order=[i for i in sorted(rows) if rows[i]["target"] not in ("field","L0")]
+    order=[i for i in sorted(rows) if rows[i]["target"] not in ("field","L0","reject")]
     pending={}
     hist=[]
     controller=adaptive_factory()
     base=exp.router82.Dispatcher("A6.2")
-    adaptive=doc["policy"]=="A6.3"
+    adaptive=doc["policy"] in ("A6.3","A6.4")
     resident=None
     servers=iter(doc["servers"])
     fresh=False
@@ -62,7 +62,7 @@ def replay(doc,adaptive_factory):
                     urgent=est["urgent_forecast"],actual_urgent=sum(x.urgent for x in future)))
         else:
             j,m,rule=base.pick(items,now,resident)
-        if fresh and m!="expire":
+        if fresh and m!="expire" and doc["policy"]!="A6.4":
             if not adaptive and server["seq"] in pending:
                 j,m,rule=pending[server["seq"]],resident,"reserved"
             if adaptive and any(q.urgent for q in items):
@@ -91,7 +91,7 @@ def replay(doc,adaptive_factory):
     assert next(servers,None) is None and not pending and len(hist)==len(order)
     return forecasts
 
-def main(folder,cases=exp.cases,schedule=exp.schedule,out=OUT,make_policy=lambda profile:exp.router83.Adaptive):
+def main(folder,cases=exp.cases,schedule=exp.schedule,out=OUT,make_policy=lambda profile:exp.router83.Adaptive,*,paired=False):
     if not __debug__:raise RuntimeError("Assertions required")
     meta=json.loads((folder/"meta.json").read_text("utf8"))
     assert meta["snapshot"]==exp.old.SNAP
@@ -108,7 +108,12 @@ def main(folder,cases=exp.cases,schedule=exp.schedule,out=OUT,make_policy=lambda
             assert doc["specs"]==specs and doc["policy"]==m and doc["seed"]==seed
             rows=doc["rows"]
             assert sorted(r["seq"] for r in rows)==list(range(len(specs)))
-            forecasts.extend(dict(profile=p,**x) for x in replay(doc,make_policy(p)))
+            factory=make_policy(p)
+            if m=="A6.4":
+                from router84 import Reserved
+                factory=Reserved
+            labels=dict(profile=p,mode=m) if paired else dict(profile=p)
+            forecasts.extend(dict(**labels,**x) for x in replay(doc,factory))
             loads=[]
             released=0
             for s in doc["servers"]:
@@ -130,8 +135,10 @@ def main(folder,cases=exp.cases,schedule=exp.schedule,out=OUT,make_policy=lambda
             http=[interval for x in rows for interval in x.get("http",[])]
             for d in doc.get("decisions",[]):
                 if d["estimates"]:
-                    plans.append(dict(profile=p,at=d["at"],depth=len(d["pending"]),resident=d["resident"],
-                        chosen=d["chosen"],model=d["target"],rule=d["rule"],**d["estimates"]))
+                    estimates=d["estimates"]
+                    if paired:estimates=dict(skips=None,age=None,busy=None) | estimates
+                    plans.append(dict(**labels,at=d["at"],depth=len(d["pending"]),resident=d["resident"],
+                        chosen=d["chosen"],model=d["target"],rule=d["rule"],**estimates))
             subset=[]
             for r in rows:
                 s=specs[r["seq"]]
@@ -141,10 +148,13 @@ def main(folder,cases=exp.cases,schedule=exp.schedule,out=OUT,make_policy=lambda
                 assert r["arrival"]<=r["dispatch"]<=r["start"]<=r["end"]<=doc["duration"]
                 assert (r["status"]=="expired")==(r["start"]>=r["arrival"]+r["max_wait"])
                 if r["target"]=="field" and r["status"]!="expired":
-                    assert m=="A6.3" and s["urgent"]
+                    assert m in ("A6.3","A6.4") and s["urgent"]
                     check=exp.router83.field_read(t)
                     assert all(r[k]==v for k,v in check.items())
                     reason=score(t,r)
+                elif r["status"]=="overload":
+                    assert m=="A6.4" and r["target"]=="reject" and not r["trace"] and not r["calls"]
+                    reason="OVERLOAD"
                 else:reason=validate_reply(r,t,db)
                 latency=r["end"]-s["arrival"]
                 cpu=m!="A6.2" and r["target"] in ("L0","field") and reason!="EXPIRED"

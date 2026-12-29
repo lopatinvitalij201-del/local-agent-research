@@ -34,7 +34,7 @@ def expired():
 
 def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router83.Adaptive):
     """source(now,halt) yields (spec, public task) only when the request arrives."""
-    if mode not in ("CPU","A6.3"):raise ValueError(mode)
+    if mode not in ("CPU","A6.3","A6.4"):raise ValueError(mode)
     inbox=queue.Queue()
     halt=threading.Event()
     events=[]
@@ -49,10 +49,14 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
     active=None
     closed=False
     target=None
+    if mode=="A6.4" and adaptive_factory is router83.Adaptive:
+        from router84 import Reserved
+        adaptive_factory=Reserved
     policy=adaptive_factory()
     control=router82.Dispatcher("A6.2")
     lock=threading.Lock()
     def now():return time.monotonic()-origin
+    gate=policy.gate_factory(now) if mode=="A6.4" else None
     def finish(s,t,j,m,rule,stamp,start,result):
         row=dict(**asdict(j),task=s["task"],group=t["group"],target=m,rule=rule,dispatch=stamp,start=start,end=now(),**result)
         with lock:
@@ -75,12 +79,18 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
                         reply=expired() if start>=j.deadline else direct(mem.archive(t["scope"]),t["prompt"])
                         finish(s,t,j,"L0","cpu-direct",stamp,start,reply)
                         continue
-                    if mode=="A6.3" and j.urgent and j.preferred=="4B":
+                    if mode!="CPU" and j.urgent and j.preferred=="4B":
                         start=now()
                         reply=expired() if start>=j.deadline else router83.field_read(t)
                         if reply is not None:
                             finish(s,t,j,"field","cpu-read",stamp,start,reply)
                             continue
+                    if gate and not gate.admit(j):
+                        start=now()
+                        result=expired()
+                        if start<j.deadline:result["status"]="overload"
+                        finish(s,t,j,"reject","capacity",stamp,start,result)
+                        continue
                     inbox.put((s,t,j))
         except BaseException as e:
             errors.append(e)
@@ -139,7 +149,7 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
                 if matches:j,m,rule=min(matches,key=router82.priority),active,"first-ready"
             decisions.append(dict(at=stamp,seen=len(history),pending=list(pending),chosen=j.seq,
                                   target=m,resident=active,rule=rule,temp=temp,ram=free,
-                                  estimates=policy.stats.copy() if mode=="A6.3" else {}))
+                                  estimates=policy.stats.copy() if mode!="CPU" else {}))
             if m not in (active,"expire"):
                 target=m
                 servers.append(dict(model=m,begin=stamp,seq=j.seq))
@@ -160,6 +170,7 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
                 result=execute(t,db,timed)
                 result.update(http=requests,service=now()-start)
                 policy.observe_service(m,result["service"],j.preferred=="35B")
+            if gate:gate.release(j)
             finish(s,t,j,m,rule,stamp,start,result)
 
     with Memory(path,encoder,True) as db:
@@ -183,7 +194,8 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
             thread.join(2)
     if errors:raise errors[0]
     assert len(events)==len(specs)
-    return dict(duration=now(),servers=servers,rows=events,specs=specs,policy=mode,seed=seed,decisions=decisions)
+    if gate:assert not gate.live
+    return dict(admissions=gate.log if gate else [],duration=now(),servers=servers,rows=events,specs=specs,policy=mode,seed=seed,decisions=decisions)
 
 def schedule(profile):
     if profile=="probe":
