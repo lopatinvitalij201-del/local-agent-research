@@ -82,6 +82,9 @@ class ForecastGate:
             self.log.append((now,j.seq,action,category))
             return action=="accept"
 
+    def completed(self,i,now):
+        pass
+
     def update(self,event,i,value):
         with self.lock:
             now=self.clock()
@@ -102,6 +105,7 @@ class ForecastGate:
                 key=self.classes.pop(i)
                 if value is not None:
                     assert self.running[0]==i
+                    self.completed(i,now)
                     costs=self.cost[self.model]
                     costs[key]=.75*costs[key]+.25*max(.05,value)
                     self.skips=0 if job.preferred=="35B" else min(2,self.skips+1)

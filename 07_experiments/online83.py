@@ -4,7 +4,7 @@ from contextlib import redirect_stdout
 from stage83 import ROOT,Memory,Encoder,concurrent,router83
 from memory7 import ID
 
-def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=False):
+def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=False,calibrated=False):
     with Memory(path,None,True) as db:
         if not ID.fullmatch(scope) or not db.archive(scope):
             raise ValueError("Unknown or empty scope")
@@ -38,6 +38,9 @@ def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=Fal
         if "forecast" in r:
             f=r["forecast"]
             extra=dict(predicted_latency=round(f["eta"]-r["arrival"],5),admission=f["action"])
+            if "low" in f:
+                extra.update(interval80=[round(f[k]-r["arrival"],5) for k in ("low","high")],
+                             urgent_probability_10s=round(f["p10"],4))
         send(**extra,line=r["task"],status=r["status"],route=r["target"],answer=r["text"],
              wait=round(r["start"]-r["arrival"],5),latency=round(r["end"]-r["arrival"],5),
              within_time=r["status"] not in ("expired","overload") and r["end"]<=r["arrival"]+r["max_wait"])
@@ -49,7 +52,10 @@ def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=Fal
         if predictive:
             from router85 import Predictive
             cls=Predictive
-        mode="A6.5" if predictive else "A6.4" if reserved else "A6.3"
+        if calibrated:
+            from router86 import Calibrated
+            cls=Calibrated
+        mode="A6.6" if calibrated else "A6.5" if predictive else "A6.4" if reserved else "A6.3"
         concurrent(path,Encoder(),inputs,mode,20261228,emit,adaptive_factory=cls)
 
 if __name__=="__main__":
@@ -59,6 +65,7 @@ if __name__=="__main__":
     group.add_argument("--no-forecast",action="store_true")
     group.add_argument("--a64",action="store_true")
     group.add_argument("--a65",action="store_true")
+    group.add_argument("--a66",action="store_true")
     args=p.parse_args()
     sys.stdin.reconfigure(encoding="utf-8-sig")
-    session(ROOT/"08_results/user_memory.sqlite",args.scope,sys.stdin,sys.stdout,forecast=not args.no_forecast,reserved=args.a64,predictive=args.a65)
+    session(ROOT/"08_results/user_memory.sqlite",args.scope,sys.stdin,sys.stdout,forecast=not args.no_forecast,reserved=args.a64,predictive=args.a65,calibrated=args.a66)

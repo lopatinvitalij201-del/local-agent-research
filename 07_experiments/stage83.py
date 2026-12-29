@@ -34,7 +34,7 @@ def expired():
 
 def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router83.Adaptive):
     """source(now,halt) yields (spec, public task) only when the request arrives."""
-    if mode not in ("CPU","A6.3","A6.4","A6.5"):raise ValueError(mode)
+    if mode not in ("CPU","A6.3","A6.4","A6.5","A6.6"):raise ValueError(mode)
     inbox=queue.Queue()
     halt=threading.Event()
     events=[]
@@ -52,7 +52,10 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
     if mode=="A6.4" and adaptive_factory is router83.Adaptive:
         from router84 import Reserved
         adaptive_factory=Reserved
-    predictive=mode=="A6.5"
+    predictive=mode in ("A6.5","A6.6")
+    if mode=="A6.6" and adaptive_factory is router83.Adaptive:
+        from router86 import Calibrated
+        adaptive_factory=Calibrated
     if predictive:
         from router85 import Predictive,kind
         if adaptive_factory is router83.Adaptive:adaptive_factory=Predictive

@@ -48,6 +48,9 @@ class Reserved(Adaptive):
             self.ordinary=.7*self.ordinary+.3*delay
         self.fresh=False
 
+    def quota(self,per,rush):
+        return max(1,int(80/(per*(1+min(2,rush)))))
+
     def pressure(self,pending,now,pred,cold):
         n=len(pending)
         if n>=18 or (n>=10 and pred*self.ordinary>cold):self.busy=True
@@ -67,7 +70,7 @@ class Reserved(Adaptive):
         for i,h in enumerate(hard):
             if now+cost+(i+1)*per+3>h.deadline:break
             safe+=1
-        cap=max(1,int(80/(per*(1+min(2,rush)))))
+        cap=self.quota(per,rush)
         if temp is None or free is None or temp>=86 or free<5700:cap=0
         elif temp>=82 or free<6400:cap=min(cap,12)
         batch=min(safe,cap)
