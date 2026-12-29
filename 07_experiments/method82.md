@@ -35,6 +35,7 @@ $py = ".venv/Scripts/python.exe"
 if (!(Test-Path 08_results/queue81.sqlite)) { & $py 07_experiments/stage81.py index }
 & $py -u 07_experiments/stage82.py
 & $py -u 07_experiments/stress82.py run
+& $py -u 07_experiments/boundary82.py run
 ```
 
 Каталоги печатаются в первой строке каждой серии. Аудит обновляет pilot82. Для новых запусков замените имена каталогов. Команды с именами исходных журналов
@@ -42,6 +43,8 @@ if (!(Test-Path 08_results/queue81.sqlite)) { & $py 07_experiments/stage81.py in
 ```powershell
 & $py 07_experiments/analyze82.py online82_20261229_022112
 & $py 07_experiments/stress82.py audit stress82_20261229_023536
+& $py 07_experiments/boundary82.py audit boundary82_20261229_030100
+& $py 07_experiments/thermal82.py
 & $py 07_experiments/view82.py
 & $py -m unittest discover -s 07_experiments -p "test*.py"
 ```

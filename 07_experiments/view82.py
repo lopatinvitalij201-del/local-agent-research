@@ -2,7 +2,7 @@
 import json
 from sim82 import table,OUT
 data=json.dumps({k:[table(p/f"{f}.csv") for f in ("live","events")] for k,p in
-                 [("main",OUT),("stress",OUT/"stress")]},ensure_ascii=False).replace("<","\\u003c")
+                 [("main",OUT),("stress",OUT/"stress"),("boundary",OUT/"boundary")]},ensure_ascii=False).replace("<","\\u003c")
 page="""<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A6.2 · Сроки ответов</title>
 <style>
@@ -20,7 +20,7 @@ td,th{border-bottom:1px solid #dde4da;padding:9px;vertical-align:top}small{font-
 #prompt{font-size:18px;font-weight:bold}#details td:last-child{max-width:320px;overflow-wrap:anywhere}
 </style>
 <small>ЭТАП 8.2　 /　 ФИЗИЧЕСКИЕ ПРОГОНЫ</small><h1>Какие ответы успели к сроку</h1>
-<nav><select id="mode" aria-label="Серия"><option value="main">Основная серия</option><option value="stress">Отключение 35B MoE</option></select>
+<nav><select id="mode" aria-label="Серия"><option value="main">Основная серия</option><option value="stress">Отключение 35B MoE</option><option value="boundary">Проверка при 0,9 запр./с</option></select>
 <select id="flow" aria-label="Поток"></select></nav>
 <article><section><table><thead><tr><th>Режим</th><th>Верно в срок</th><th>Срочные</th><th>Истёк лимит</th><th>На 35B</th><th>Весь поток, с</th></tr></thead><tbody id="scores"></tbody></table></section>
 <h2 style="margin-top:20px">В порядке поступления</h2><div id="strips"></div>
@@ -28,7 +28,7 @@ td,th{border-bottom:1px solid #dde4da;padding:9px;vertical-align:top}small{font-
 <article><nav><label>Запрос <select id="req"></select></label><button id="prev">←</button><button id="next">→</button><button id="diff">Следующее расхождение</button></nav>
 <p id="prompt"></p><p id="desc"></p><section><table><thead><tr><th>Режим</th><th>Модель</th><th>В очереди¹</th><th>Ожидание, с</th><th>До ответа, с</th><th>Результат</th></tr></thead><tbody id="details"></tbody></table></section>
 <p id="gold"></p><small>¹ Доступно в момент выбора, включая выбранный запрос. Для истёкших запросов показано время фиксации пропуска.</small></article>
-<p>Время отсчитывается от поступления каждого запроса. Срочные получают 20 с, обычные 180 с. В режиме A6.2-8 правила приоритета те же, но 35B отключена. Усреднённые результаты симуляции не включены.</p>
+<p>Время отсчитывается от поступления каждого запроса. Срочные получают 20 с, обычные 180 с. В режиме A6.2-8 правила приоритета те же, но 35B отключена. Вариант A6.2-gap переносит загрузку 35B при новых поступлениях за последние 3 секунды. Усреднённые результаты симуляции не включены.</p>
 <script>
 const data=PAYLOAD,meta=META;
 const el=id=>document.getElementById(id),fmt=n=>(+n).toFixed(2),current=()=>data[el('mode').value];
@@ -37,7 +37,7 @@ function reset(){
  const f=el('flow');f.replaceChildren();
  for(const seed of new Set(current()[0].map(x=>x.seed))){
  const r=current()[0].find(x=>x.seed===seed);
- f.add(new Option(r.n+' запр. · '+r.rate+' в с · '+(+r.burst?'группами':'равномерно')+' · '+(+r.share*100)+'% срочных',seed));
+ f.add(new Option(r.n+' запр. · '+r.rate+' в с · '+(+r.burst?'группами':'равномерно')+' · '+(+r.share*100)+'% срочных · '+seed,seed));
  }
  f.value=f.options[el('mode').value==='main'?5:0].value;select()
 }
