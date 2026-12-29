@@ -150,8 +150,16 @@ def concurrent(path,encoder,source,mode,seed,emit=None):
                 result=expired()
             else:
                 just_loaded=False
-                result=execute(t,db,generate_fn(base,t,seed))
-                policy.observe_service(m,now()-start,j.preferred=="35B")
+                requests=[]
+                gen=generate_fn(base,t,seed)
+                def timed(*args):
+                    begin=now()
+                    reply=gen(*args)
+                    requests.append([begin,now()])
+                    return reply
+                result=execute(t,db,timed)
+                result.update(http=requests,service=now()-start)
+                policy.observe_service(m,result["service"],j.preferred=="35B")
             finish(s,t,j,m,rule,stamp,start,result)
 
     with Memory(path,encoder,True) as db:
@@ -195,7 +203,9 @@ def schedule(profile):
 def release(specs):
     def source(now,halt):
         for s in specs:
-            if halt.wait(max(0,s["arrival"]-now())):return
+            while now()<s["arrival"]:
+                if halt.wait(max(0,s["arrival"]-now())):return
+            if halt.is_set():return
             yield s,TASK[s["task"]]
     return source
 
