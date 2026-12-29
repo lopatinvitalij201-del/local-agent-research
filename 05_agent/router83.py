@@ -91,3 +91,10 @@ class Adaptive:
         if minimum is None or batch<minimum:return first,"8B","cost-or-limit"
         self.remaining=batch
         return first,"35B","adaptive-batch"
+
+
+class Reactive(Adaptive):
+    """Identical policies with the arrival estimate disabled."""
+    @staticmethod
+    def predict(history,now,horizon):
+        return 0.,0.

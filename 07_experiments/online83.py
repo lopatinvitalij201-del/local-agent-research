@@ -1,10 +1,10 @@
 """Read an independent stream of questions on stdin and emit results on completion."""
 import argparse,sys,math,json
 from contextlib import redirect_stdout
-from stage83 import ROOT,Memory,Encoder,concurrent
+from stage83 import ROOT,Memory,Encoder,concurrent,router83
 from memory7 import ID
 
-def session(path,scope,source,sink):
+def session(path,scope,source,sink,*,forecast=True):
     with Memory(path,None,True) as db:
         if not ID.fullmatch(scope) or not db.archive(scope):
             raise ValueError("Unknown or empty scope")
@@ -38,11 +38,13 @@ def session(path,scope,source,sink):
              wait=round(r["start"]-r["arrival"],5),latency=round(r["end"]-r["arrival"],5),
              within_time=r["status"]!="expired" and r["end"]<=r["arrival"]+r["max_wait"])
     with redirect_stdout(sys.stderr):
-        concurrent(path,Encoder(),inputs,"A6.3",20261228,emit)
+        cls=router83.Adaptive if forecast else router83.Reactive
+        concurrent(path,Encoder(),inputs,"A6.3",20261228,emit,adaptive_factory=cls)
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--scope",required=True)
+    p.add_argument("--no-forecast",action="store_true")
     args=p.parse_args()
     sys.stdin.reconfigure(encoding="utf-8-sig")
-    session(ROOT/"08_results/user_memory.sqlite",args.scope,sys.stdin,sys.stdout)
+    session(ROOT/"08_results/user_memory.sqlite",args.scope,sys.stdin,sys.stdout,forecast=not args.no_forecast)

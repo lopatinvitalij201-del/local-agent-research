@@ -4,7 +4,7 @@ import json,csv
 def table(p):
     with p.open(encoding="utf-8-sig") as f:return list(csv.DictReader(f))
 data={}
-for folder in [OUT,OUT/"waves"]:
+for folder in [OUT,OUT/"waves",OUT/"capacity"]:
     manifest=json.loads((folder/"manifest.json").read_text("utf8"))
     runs=table(folder/"summary.csv")
     events=table(folder/"events.csv")
@@ -18,6 +18,8 @@ for folder in [OUT,OUT/"waves"]:
         data.setdefault(p,{})[m]=dict(summary=r,events=e,servers=subset(servers),
             http=[interval for x in raw["rows"] for interval in x.get("http",[])])
 data["waves"]={"Без прогноза":data.pop("off")["A6.3"],"С прогнозом":data.pop("on")["A6.3"]}
+for rep in range(2):
+    data[f"sweep{rep}"]={f"{rate} запр./с":data.pop(f"{rep}_{rate}")["A6.3"] for rate in [.75,1.5,3.,6.]}
 page="""<!doctype html><html lang="ru"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Этап 8.3 · Параллельная работа</title>
 <style>
@@ -35,7 +37,7 @@ td,th{padding:8px 10px;border-bottom:1px solid #e4eae9}th{font-size:14px}td:last
 <small>ЭТАП 8.3　 /　 ФИЗИЧЕСКИЕ ИЗМЕРЕНИЯ</small>
 <h1>Что успевает CPU, пока занята модель</h1>
 <nav><select id="profile" aria-label="Сценарий"><option value="probe">Холодный старт · 12</option>
-<option value="uniform" selected>2 запр./с и срочные · 88</option><option value="paced">0,9 запр./с и срочные · 88</option><option value="waves">Две волны · 70</option></select>
+<option value="uniform" selected>2 запр./с и срочные · 88</option><option value="paced">0,9 запр./с и срочные · 88</option><option value="waves">Две волны · 70</option><option value="sweep0">Перегрузка · 1</option><option value="sweep1">Перегрузка · 2</option></select>
 <label>Запрос <select id="n"></select></label><button id="prev">←</button><button id="next">→</button><button id="diff">Следующее расхождение</button></nav>
 <article><section><table><thead><tr><th>Режим</th><th>Верно в срок</th><th>Срок 1 с</th><th>На CPU</th><th>Пока идёт запуск</th><th>Во время HTTP</th></tr></thead><tbody id="scores"></tbody></table></section>
 <h2>Общая шкала времени</h2><small><span style="color:#b87218">■ Подготовка сервера</span>　<span style="color:#455ea2">■ Запросы к модели</span>　<span class="ok">▮ Ответ CPU</span>　│ Поступление выбранного запроса</small>
@@ -54,7 +56,7 @@ function draw(){
  for(let id of ['scores','timeline','answers'])el(id).replaceChildren();
  for(let [m,v] of Object.entries(all)){
  const a=v.summary,r=v.events[i],tr=add(el('scores'),'tr');
- for(const z of [m,a.hit+'/'+a.n,a.short_hit+'/'+a.short,a.cpu,a.startup,m==='A6.2'?'—':a.inference])add(tr,'td',z);
+ for(const z of [m,a.hit+'/'+a.n,(+a.short?a.short_hit+'/'+a.short:'—'),a.cpu,a.startup,m==='A6.2'?'—':a.inference])add(tr,'td',z);
  const lab=add(el('timeline'),'div');lab.className='label';add(lab,'b',m);add(lab,'small',fmt(a.duration)+' с');
  const bar=add(el('timeline'),'div');bar.className='bar';
  function seg(l,h,c,txt){let x=add(bar,'i');x.style.left=(100*l/max)+'%';x.style.width=(100*(h-l)/max)+'%';x.style.background=c;x.title=txt}
@@ -65,7 +67,7 @@ function draw(){
  if(+x.cpu){let b=add(bar,'button');b.style.left=(100*x.end/max)+'%';b.title='№'+(+x.seq+1)+' · '+ms(x.latency);b.setAttribute('aria-label',b.title);b.onclick=()=>{el('n').value=+x.seq+1;draw()}}
  }
  add(bar,'span').style.left=(100*r.arrival/max)+'%';
- el('q').textContent=r.question;el('desc').textContent='Поступил через '+fmt(r.arrival)+' с · лимит '+r.ttl+' с · '+(+r.urgent?'срочный':'обычный');
+ el('q').textContent=r.question;el('desc').textContent=el('profile').value.startsWith('sweep')?'Лимит 20 с · положение метки зависит от частоты':'Поступил через '+fmt(r.arrival)+' с · лимит '+r.ttl+' с · '+(+r.urgent?'срочный':'обычный');
  const row=add(el('answers'),'tr');
  for(const z of [m,r.reason==='EXPIRED'?'—':r.target,ms(r.wait),ms(r.latency),+r.process_start?'Запуск процесса':+r.startup?'Подготовка':+r.inference?'HTTP':'—'])add(row,'td',z);
  add(row,'td',(+r.hit?'✓ ':r.reason==='EXPIRED'?'Истёк срок':+r.ok?'Опоздание · ':'Ошибка · ')+(r.output==='{}'?r.text:r.output)).className=+r.hit?'ok':'bad'

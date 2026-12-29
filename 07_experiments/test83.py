@@ -45,3 +45,18 @@ class Tests83(unittest.TestCase):
             def is_set(self):return False
         spec=dict(seq=0,arrival=1.,task="desk1_choice")
         self.assertEqual(list(x.release([spec])(lambda:next(times),Event()))[0][0],spec)
+
+    def test_reactive(self):
+        self.assertEqual(x.router83.Reactive.predict([(1.,True)],2.,30.),(0.,0.))
+
+    def test_live_input(self):
+        from online83 import session
+        import io,json
+        sink=io.StringIO()
+        request={"question":"Для объекта «Каскад» укажи поле «кабинет».","urgent":True}
+        src=io.StringIO(json.dumps(request)+"\n"+json.dumps(dict(request,max_wait=-1))+"\n")
+        session(x.DB,"desk1",src,sink,forecast=False)
+        a,b=map(json.loads,sink.getvalue().splitlines())
+        self.assertEqual(a["route"],"L0")
+        self.assertTrue(a["within_time"])
+        self.assertEqual(b["status"],"invalid")
