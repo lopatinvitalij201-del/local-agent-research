@@ -43,7 +43,7 @@ def audit(doc):
         skips=0 if hard(i) else skips+1
         streak=streak+1 if candidates and not hard(i) else 0
         peak=max(peak,streak)
-    if reserved:assert not breaches and peak<=2
+    if reserved or doc["policy"]=="A6.5":assert not breaches and peak<=2
     return dict(max_skip=peak,due=due,breaches=breaches,
                 peak=max(len(d["pending"]) for d in doc["decisions"]))
 
@@ -86,8 +86,8 @@ def paired(events):
             p95_63=round(wait(0),3) if name.endswith("_started") else None,
             p95_64=round(wait(1),3) if name.endswith("_started") else None)
 
-def main(folder,cases=exp.cases,out=OUT):
-    analyze83.main(folder,cases,exp.schedule,out,paired=True)
+def main(folder,cases=exp.cases,out=OUT,*,predictive=False):
+    analyze83.main(folder,cases,exp.schedule,out,paired=True,projected=predictive)
     events=table(out/"events.csv")
     servers=table(out/"servers.csv")
     results=[]
@@ -97,7 +97,7 @@ def main(folder,cases=exp.cases,out=OUT):
         doc=json.loads((folder/f"{p}_{m}.json").read_text("utf8"))
         subset=[x for x in events if x["profile"]==p and x["mode"]==m]
         ss=[x for x in servers if x["profile"]==p and x["mode"]==m]
-        for t,i,action,depth in doc.get("admissions",[]):
+        for t,i,action,depth in (doc.get("admissions",[]) if m=="A6.4" else []):
             admissions.append(dict(profile=p,mode=m,at=t,seq=i,action=action,depth=depth))
         results.append(dict(profile=p,mode=m,**metrics(subset),**audit(doc),switches=len(ss)-1,
             temp=max(float(x["peak"]) for x in ss),min_ram=min(float(x["min_free"]) for x in ss),
@@ -117,6 +117,6 @@ def main(folder,cases=exp.cases,out=OUT):
         totals.append(dict(mode=mode,**metrics([x for x in events if x["mode"]==mode]),
             median_recovery=round(statistics.median(x["recovery"] for x in a),3)))
     export("totals.csv",totals,out)
-    if len(results)==4:export("paired.csv",list(paired(events)),out)
+    if not predictive and len(results)==4:export("paired.csv",list(paired(events)),out)
     for row in totals:print(row)
 if __name__=="__main__":main(exp.x.ROOT/"08_results"/sys.argv[1])
