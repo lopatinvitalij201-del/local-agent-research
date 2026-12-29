@@ -1,0 +1,3 @@
+﻿mode,n,hit,hard,hard_hit,hard_started,hard_reject,hard_expired,wait95,hard_moe,moe_hit,urgent,urgent_hit,urgent_model,urgent_model_hit,cpu,cpu_hit,reject,expired,late,median_recovery
+A6.3,940,829,258,201,255,0,3,136.481,33,33,255,239,103,87,350,350,0,31,27,90.107
+A6.4,940,772,258,186,245,13,0,49.304,33,32,255,229,103,77,350,350,106,1,3,44.302
