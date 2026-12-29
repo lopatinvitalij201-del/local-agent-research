@@ -38,14 +38,14 @@ def cases():
         for mode in (("A6.3","A6.4") if p=="0" else ("A6.4","A6.3")):
             yield p,mode,20261230+int(p)
 
-def run(folder,only):
+def run(folder,only,*,series=cases):
     folder.mkdir(exist_ok=True)
     print(folder,flush=True)
     meta=folder/"meta.json"
     if not meta.exists():
         meta.write_text(json.dumps(dict(snapshot=x.old.SNAP)),"utf8")
     enc=x.Encoder()
-    for p,m,seed in cases():
+    for p,m,seed in series():
         path=folder/f"{p}_{m}.json"
         if path.exists() or only and only!=path.stem:continue
         specs=schedule(p)
@@ -60,6 +60,9 @@ def run(folder,only):
         if m=="A6.4":
             from router84 import Reserved
             factory=Reserved
+        if m=="A6.5":
+            from router85 import Predictive
+            factory=Predictive
         doc=x.concurrent(x.DB,enc,x.release(specs),m,seed,adaptive_factory=factory)
         doc.update(profile=p,start_temp=temp,free_ram=ram,commit=rev)
         tmp=path.with_suffix(".tmp")
