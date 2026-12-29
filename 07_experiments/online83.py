@@ -1,0 +1,48 @@
+"""Read an independent stream of questions on stdin and emit results on completion."""
+import argparse,sys,math,json
+from contextlib import redirect_stdout
+from stage83 import ROOT,Memory,Encoder,concurrent
+from memory7 import ID
+
+def session(path,scope,source,sink):
+    with Memory(path,None,True) as db:
+        if not ID.fullmatch(scope) or not db.archive(scope):
+            raise ValueError("Unknown or empty scope")
+        if len("\n".join(f"[{k}] {v}" for k,v in db.archive(scope).items()))>8192:
+            raise ValueError("Archive exceeds 8192 characters")
+    def send(**r):
+        sink.write(json.dumps(r,ensure_ascii=False)+"\n")
+        sink.flush()
+    def inputs(now,halt):
+        seq=0
+        for line_no,line in enumerate(source,1):
+            if halt.is_set():return
+            at=now()
+            try:
+                obj=json.loads(line)
+                if type(obj)!=dict:raise ValueError
+                text=obj.get("question")
+                urgent=obj.get("urgent",False)
+                ttl=obj.get("max_wait",20 if urgent else 180)
+                if (type(text)!=str or not text.strip() or len(text)>300 or type(urgent)!=bool or
+                    type(ttl) not in (int,float) or not 0<ttl<=86400 or not math.isfinite(ttl)):
+                    raise ValueError
+            except (TypeError,ValueError):
+                send(line=line_no,status="invalid")
+                continue
+            yield (dict(seq=seq,task=line_no,arrival=at,urgent=urgent,max_wait=ttl),
+                   dict(scope=scope,prompt=text,files={},slots=[],interface="archive",group="local"))
+            seq+=1
+    def emit(r):
+        send(line=r["task"],status=r["status"],route=r["target"],answer=r["text"],
+             wait=round(r["start"]-r["arrival"],5),latency=round(r["end"]-r["arrival"],5),
+             within_time=r["status"]!="expired" and r["end"]<=r["arrival"]+r["max_wait"])
+    with redirect_stdout(sys.stderr):
+        concurrent(path,Encoder(),inputs,"A6.3",20261228,emit)
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser()
+    p.add_argument("--scope",required=True)
+    args=p.parse_args()
+    sys.stdin.reconfigure(encoding="utf-8-sig")
+    session(ROOT/"08_results/user_memory.sqlite",args.scope,sys.stdin,sys.stdout)
