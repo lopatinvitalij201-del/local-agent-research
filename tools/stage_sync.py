@@ -21,7 +21,7 @@ SECRET = re.compile(rb"gh[pousr]_[a-zA-Z0-9]{30,}|github_pat_[\w]{30,}|sk-[\w-]{
 def git(*args, data=None):
     return subprocess.check_output(["git", *args], input=data, env=ENV)
 
-def check_private():
+def check_public():
     if git("remote", "get-url", "--push", "--all", "origin").decode().splitlines() != [URL]:
         raise RuntimeError("Unexpected destination")
     query = f"protocol=https\nhost=github.com\nusername={OWNER}\n\n".encode()
@@ -30,8 +30,8 @@ def check_private():
                                  headers={"Authorization": "Bearer " + fields["password"]})
     with urllib.request.urlopen(req, timeout=25) as response:
         meta = json.load(response)
-    if (meta["id"], meta["full_name"], meta["visibility"]) != (1518552577, REPO, "private"):
-        raise RuntimeError("Private repository identity check failed")
+    if (meta["id"], meta["full_name"], meta["visibility"]) != (1518552577, REPO, "public"):
+        raise RuntimeError("Public repository identity check failed")
 
 def scan(name, data):
     if SECRET.search(data):
@@ -100,7 +100,7 @@ def snapshot():
 def publish():
     if git("branch", "--show-current").strip() != b"main":
         raise RuntimeError("Expected main")
-    check_private()
+    check_public()
     history()
     snapshot()
     index = ARCHIVE / "index.json"
@@ -114,12 +114,12 @@ def publish():
         ENV["STAGE_SYNC_ACTIVE"] = "1"
         git("commit", "--only", "-m", "Archive verified experiment outputs for " +
             git("rev-parse", "--short", "HEAD").decode().strip(), "--", *sorted(files))
-    check_private()
+    check_public()
     head = git("rev-parse", "HEAD").strip()
     git("push", "origin", head.decode()+":refs/heads/main")
     if git("ls-remote", "origin", "refs/heads/main").split()[0] != head:
         raise RuntimeError("Remote verification failed")
-    print("Verified private GitHub main", head.decode())
+    print("Verified public GitHub main", head.decode())
 
 if __name__ == "__main__":
     if os.environ.get("STAGE_SYNC_ACTIVE") == "1":
