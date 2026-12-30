@@ -43,7 +43,7 @@ def audit(doc):
         skips=0 if hard(i) else skips+1
         streak=streak+1 if candidates and not hard(i) else 0
         peak=max(peak,streak)
-    if reserved or doc["policy"] in ("A6.5","A6.6","A6.7"):assert not breaches and peak<=2
+    if reserved or doc["policy"] in ("A6.5","A6.6","A6.7","A6.8"):assert not breaches and peak<=2
     return dict(max_skip=peak,due=due,breaches=breaches,
                 peak=max(len(d["pending"]) for d in doc["decisions"]))
 
@@ -86,13 +86,15 @@ def paired(events):
             p95_63=round(wait(0),3) if name.endswith("_started") else None,
             p95_64=round(wait(1),3) if name.endswith("_started") else None)
 
-def main(folder,cases=exp.cases,out=OUT,*,predictive=False,long_stream=False,diagnostic=False):
-    if diagnostic:
+def main(folder,cases=exp.cases,out=OUT,*,predictive=False,long_stream=False,diagnostic=False,residency=False):
+    if residency:
+        from stage88 import schedule,generate
+    elif diagnostic:
         from stage87 import schedule
     elif long_stream:
         from stage86 import schedule
     else:schedule=exp.schedule
-    analyze83.main(folder,cases,schedule,out,paired=True,projected=predictive,calibrated=long_stream,diagnostic=diagnostic)
+    analyze83.main(folder,cases,schedule,out,paired=True,projected=predictive,calibrated=long_stream,diagnostic=diagnostic,residency=residency)
     events=table(out/"events.csv")
     servers=table(out/"servers.csv")
     results=[]
@@ -107,9 +109,11 @@ def main(folder,cases=exp.cases,out=OUT,*,predictive=False,long_stream=False,dia
         results.append(dict(profile=p,mode=m,**metrics(subset),**audit(doc),switches=len(ss)-1,
             temp=max(float(x["peak"]) for x in ss),min_ram=min(float(x["min_free"]) for x in ss),
             thermal=sum(int(x["thermal"]) for x in ss),duration=round(doc["duration"],3),commit=doc["commit"]))
-        for stop in range(120,1800 if long_stream else 600,200):
+        windows=generate(p)[1] if residency else [dict(begin=t-20,end=t) for t in range(120,1800 if long_stream else 600,200)]
+        for window in windows:
+            stop=window["end"]
             pre=[x for x in subset if float(x["arrival"])<stop and x["cpu"]=="0"]
-            burst=[x for x in subset if stop-20<=float(x["arrival"])<stop]
+            burst=[x for x in subset if window["begin"]<=float(x["arrival"])<stop]
             recovery.append(dict(profile=p,mode=m,stop=stop,
                 recovery=round(max(0,max(float(x["end"]) for x in pre)-stop),3),
                 open=sum(float(x["end"])>stop for x in pre),**metrics(burst)))

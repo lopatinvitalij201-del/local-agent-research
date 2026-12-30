@@ -1,0 +1,3 @@
+﻿profile,seq,rule,hit87,hit88,latency87,latency88,reason87,reason88
+first,20,keep-small,1,1,11.33563353546301,8.31463863543572,PASS,PASS
+second,466,keep-small,1,1,2.9962996347456965,7.804709734686071,PASS,PASS

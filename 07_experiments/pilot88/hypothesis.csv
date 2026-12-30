@@ -1,0 +1,10 @@
+﻿profile,metric,a67,a68,passed
+first,switches,18.0,8.0,1
+first,setup,244.60211829957552,110.44741269992664,1
+first,hit,1144.0,1181.0,1
+second,switches,18.0,8.0,1
+second,setup,243.72831299947575,193.93129800073802,1
+second,hit,1107.0,1098.0,0
+all,switches,36.0,16.0,1
+all,setup,488.33043129905127,304.37871070066467,1
+all,hit,2251.0,2279.0,1

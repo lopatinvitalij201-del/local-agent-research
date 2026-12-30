@@ -77,7 +77,7 @@ def run(args, experiment=None):
     if not args.serve:
         flags.append("--no-ui")
     if not args.auto_load:
-        flags.extend(['--load-mode','none','--no-repack'])
+        flags.extend(['--load-mode',getattr(args,'probe_loader','none'),'--no-repack'])
     if args.cpu_moe:
         flags.extend(["--n-cpu-moe",str(args.cpu_moe)])
     out = ROOT / "08_results" / (args.model+"_"+datetime.now().strftime("%Y%m%d_%H%M%S"))
@@ -175,7 +175,9 @@ def run(args, experiment=None):
         proc.wait(timeout=15)
         mark("exited")
         thread.join(3)
-        if trace:trace.finish(out)
+        if trace:
+            trace.out=out
+            trace.finish(out)
         log.close()
         logtext = (out/"server.log").read_text("utf8",errors="replace")
         result["placement"] = [re.sub(r"^.*?load_tensors: *", "", line) for line in logtext.splitlines()
