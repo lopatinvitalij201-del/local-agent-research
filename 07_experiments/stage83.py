@@ -34,7 +34,7 @@ def expired():
 
 def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router83.Adaptive,profile_startup=False,direct35=False):
     """source(now,halt) yields (spec, public task) only when the request arrives."""
-    if mode not in ("CPU","A6.3","A6.4","A6.5","A6.6","A6.7","A6.8"):raise ValueError(mode)
+    if mode not in ("CPU","A6.3","A6.4","A6.5","A6.6","A6.7","A6.8","A6.9"):raise ValueError(mode)
     inbox=queue.Queue()
     halt=threading.Event()
     events=[]
@@ -52,7 +52,7 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
     if mode=="A6.4" and adaptive_factory is router83.Adaptive:
         from router84 import Reserved
         adaptive_factory=Reserved
-    predictive=mode in ("A6.5","A6.6","A6.7","A6.8")
+    predictive=mode in ("A6.5","A6.6","A6.7","A6.8","A6.9")
     if mode=="A6.8" and adaptive_factory is router83.Adaptive:
         from router88 import Resident
         adaptive_factory=Resident
@@ -65,7 +65,16 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
     if predictive:
         from router85 import Predictive,kind
         if adaptive_factory is router83.Adaptive:adaptive_factory=Predictive
+    verified=None
+    if mode=="A6.9":
+        from storage89 import Verified,probe
+        from router89 import StorageAware
+        verified=Verified()
+        if adaptive_factory is router83.Adaptive or adaptive_factory is Predictive:
+            adaptive_factory=StorageAware
     policy=adaptive_factory()
+    if verified:
+        policy.probe=lambda i:probe(ROOT/"04_models/cache"/local.MODELS["35B"]["file"],i)
     control=router82.Dispatcher("A6.2")
     lock=threading.Lock()
     def now():return time.monotonic()-origin
@@ -134,7 +143,7 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
             rec=servers[-1]
             rec.update(ready=now(),folder=folder.name,load=elapsed())
             policy.observe_load(active,rec["ready"]-rec["begin"])
-            if mode in ("A6.7","A6.8"):
+            if mode in ("A6.7","A6.8","A6.9"):
                 from router87 import phases
                 rec["diagnostic"]=phases(rec,servers[-2] if len(servers)>1 else None)
                 rec["alert"]=policy.flag
@@ -211,6 +220,9 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
                 rec=servers[-1]
                 args.mark=lambda name:rec.__setitem__(name,now())
                 rec["start"]=now()
+                if verified:
+                    args.verified89=verified
+                    args.record89=rec
                 if profile_startup:
                     from telemetry88 import Trace
                     args.trace88=Trace()
@@ -223,10 +235,11 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
         finally:
             halt.set()
             thread.join(2)
+            if verified:verified.close()
     if errors:raise errors[0]
     assert len(events)==len(specs)
     if gate:assert not gate.live
-    perf=dict(load=policy.load,cost=gate.cost) if mode in ("A6.7","A6.8") else None
+    perf=dict(load=policy.load,cost=gate.cost) if mode in ("A6.7","A6.8","A6.9") else None
     return dict(performance=perf,admissions=gate.log if gate else [],duration=now(),servers=servers,rows=events,specs=specs,policy=mode,seed=seed,decisions=decisions)
 
 def schedule(profile):

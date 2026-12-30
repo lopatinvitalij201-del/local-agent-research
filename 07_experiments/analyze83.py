@@ -36,7 +36,7 @@ def replay(doc,adaptive_factory):
     hist=[]
     controller=adaptive_factory()
     base=exp.router82.Dispatcher("A6.2")
-    adaptive=doc["policy"] in ("A6.3","A6.4","A6.5","A6.6","A6.7","A6.8")
+    adaptive=doc["policy"] in ("A6.3","A6.4","A6.5","A6.6","A6.7","A6.8","A6.9")
     resident=None
     servers=iter(doc["servers"])
     fresh=False
@@ -53,6 +53,7 @@ def replay(doc,adaptive_factory):
         assert list(pending)==d["pending"] and resident==d["resident"]
         items=list(pending.values())
         if adaptive:
+            if doc["policy"]=="A6.9":controller.probe=lambda i:d["estimates"].get("probe89")
             j,m,rule=controller.choose(items,now,resident,hist,d["temp"],d["ram"])
             assert controller.stats==d["estimates"]
             est=controller.stats
@@ -62,7 +63,7 @@ def replay(doc,adaptive_factory):
                     urgent=est["urgent_forecast"],actual_urgent=sum(x.urgent for x in future)))
         else:
             j,m,rule=base.pick(items,now,resident)
-        if fresh and m!="expire" and doc["policy"] not in ("A6.4","A6.5","A6.6","A6.7","A6.8"):
+        if fresh and m!="expire" and doc["policy"] not in ("A6.4","A6.5","A6.6","A6.7","A6.8","A6.9"):
             if not adaptive and server["seq"] in pending:
                 j,m,rule=pending[server["seq"]],resident,"reserved"
             if adaptive and any(q.urgent for q in items):
@@ -121,6 +122,9 @@ def main(folder,cases=exp.cases,schedule=exp.schedule,out=OUT,make_policy=lambda
             elif m=="A6.7":
                 from router87 import Diagnostic
                 factory=Diagnostic
+            elif m=="A6.9":
+                from router89 import StorageAware
+                factory=StorageAware
             elif m=="A6.8":
                 from router88 import Resident
                 factory=Resident
@@ -152,6 +156,7 @@ def main(folder,cases=exp.cases,schedule=exp.schedule,out=OUT,make_policy=lambda
                     if projected:estimates=dict(projected=None) | estimates
                     if calibrated:estimates=dict(p_urgent=None,slowdown=None,reserve_s=None) | estimates
                     if diagnostic:estimates=dict(hold_s=None) | estimates
+                    if m=="A6.9":estimates={k:v for k,v in estimates.items() if k not in ("probe89","io_hold","read_projection")}
                     if residency:estimates=dict(starts600=None,age_model=None,protect=None,break_even=None,proposal=None) | estimates
                     plans.append(dict(**labels,at=d["at"],depth=len(d["pending"]),resident=d["resident"],
                         chosen=d["chosen"],model=d["target"],rule=d["rule"],**estimates))
@@ -164,12 +169,12 @@ def main(folder,cases=exp.cases,schedule=exp.schedule,out=OUT,make_policy=lambda
                 assert r["arrival"]<=r["dispatch"]<=r["start"]<=r["end"]<=doc["duration"]
                 assert (r["status"]=="expired")==(r["start"]>=r["arrival"]+r["max_wait"])
                 if r["target"]=="field" and r["status"]!="expired":
-                    assert m in ("A6.3","A6.4","A6.5","A6.6","A6.7","A6.8") and s["urgent"]
+                    assert m in ("A6.3","A6.4","A6.5","A6.6","A6.7","A6.8","A6.9") and s["urgent"]
                     check=exp.router83.field_read(t)
                     assert all(r[k]==v for k,v in check.items())
                     reason=score(t,r)
                 elif r["status"]=="overload":
-                    assert m in ("A6.4","A6.5","A6.6","A6.7","A6.8") and r["target"]=="reject" and not r["trace"] and not r["calls"]
+                    assert m in ("A6.4","A6.5","A6.6","A6.7","A6.8","A6.9") and r["target"]=="reject" and not r["trace"] and not r["calls"]
                     reason="OVERLOAD"
                 else:reason=validate_reply(r,t,db)
                 latency=r["end"]-s["arrival"]

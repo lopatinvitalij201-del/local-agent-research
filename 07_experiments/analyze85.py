@@ -10,7 +10,7 @@ MODES=("A6.3","A6.4","A6.5")
 
 def replay(doc):
     rows={r["seq"]:r for r in doc["rows"]}
-    if doc["policy"] in ("A6.7","A6.8"):
+    if doc["policy"] in ("A6.7","A6.8","A6.9"):
         from router87 import LoadGate
         gate=LoadGate(lambda:t)
     elif doc["policy"]=="A6.6":

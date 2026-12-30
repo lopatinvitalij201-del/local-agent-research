@@ -4,7 +4,7 @@ from contextlib import redirect_stdout
 from stage83 import ROOT,Memory,Encoder,concurrent,router83
 from memory7 import ID
 
-def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=False,calibrated=False,diagnostic=False,remember=False,resident=False,direct35=False):
+def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=False,calibrated=False,diagnostic=False,remember=False,resident=False,direct35=False,storage=False):
     with Memory(path,None,True) as db:
         if not ID.fullmatch(scope) or not db.archive(scope):
             raise ValueError("Unknown or empty scope")
@@ -58,7 +58,7 @@ def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=Fal
             cls=Calibrated
         mode="A6.6" if calibrated else "A6.5" if predictive else "A6.4" if reserved else "A6.3"
         if direct35 and not resident:raise ValueError("direct35 requires A6.8")
-        if resident:diagnostic=True
+        if resident or storage:diagnostic=True
         if remember and not diagnostic:raise ValueError("remember requires A6.7")
         if diagnostic:
             from stage83 import local
@@ -69,8 +69,15 @@ def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=Fal
             if direct35:
                 perf=ROOT/"08_results/performance88_dio.json"
                 fingerprint.append("dio")
+            if storage:
+                perf=ROOT/"08_results/performance89.json"
+                fingerprint.append("storage89")
             state=load_profile(perf,fingerprint) if remember else None
-            if resident:
+            if storage:
+                from router89 import StorageAware
+                mode="A6.9"
+                cls=lambda:StorageAware(state)
+            elif resident:
                 from router88 import Resident
                 mode="A6.8"
                 cls=lambda:Resident(state)
@@ -87,11 +94,12 @@ if __name__=="__main__":
     group.add_argument("--a65",action="store_true")
     group.add_argument("--a66",action="store_true")
     group.add_argument("--a67",action="store_true")
+    group.add_argument("--a69",action="store_true")
     group.add_argument("--a68",action="store_true")
     p.add_argument("--remember",action="store_true")
     p.add_argument("--dio35",action="store_true")
     args=p.parse_args()
     if args.dio35 and not args.a68:p.error("--dio35 requires --a68")
-    if args.remember and not (args.a67 or args.a68):p.error("--remember requires --a67 or --a68")
+    if args.remember and not (args.a67 or args.a68 or args.a69):p.error("--remember requires --a67, --a68 or --a69")
     sys.stdin.reconfigure(encoding="utf-8-sig")
-    session(ROOT/"08_results/user_memory.sqlite",args.scope,sys.stdin,sys.stdout,forecast=not args.no_forecast,reserved=args.a64,predictive=args.a65,calibrated=args.a66,diagnostic=args.a67,remember=args.remember,resident=args.a68,direct35=args.dio35)
+    session(ROOT/"08_results/user_memory.sqlite",args.scope,sys.stdin,sys.stdout,forecast=not args.no_forecast,reserved=args.a64,predictive=args.a65,calibrated=args.a66,diagnostic=args.a67,remember=args.remember,resident=args.a68,direct35=args.dio35,storage=args.a69)

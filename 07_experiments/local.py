@@ -56,9 +56,12 @@ def run(args, experiment=None):
         raise RuntimeError("Missing or incomplete GGUF")
     mark=getattr(args,"mark",lambda name:None)
     mark("hash_begin")
-    with path.open("rb") as f:
-        if hashlib.file_digest(f, "sha256").hexdigest() != m["sha256"]:
-            raise RuntimeError("GGUF SHA256 mismatch")
+    if getattr(args,"verified89",None) is not None:
+        args.record89["verification"]=args.verified89.verify(path,m["sha256"])
+    else:
+        with path.open("rb") as f:
+            if hashlib.file_digest(f, "sha256").hexdigest() != m["sha256"]:
+                raise RuntimeError("GGUF SHA256 mismatch")
     mark("hash_end")
     nv.nvmlInit()
     gpu = nv.nvmlDeviceGetHandleByIndex(0)

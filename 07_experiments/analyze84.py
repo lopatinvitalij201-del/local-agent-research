@@ -43,7 +43,7 @@ def audit(doc):
         skips=0 if hard(i) else skips+1
         streak=streak+1 if candidates and not hard(i) else 0
         peak=max(peak,streak)
-    if reserved or doc["policy"] in ("A6.5","A6.6","A6.7","A6.8"):assert not breaches and peak<=2
+    if reserved or doc["policy"] in ("A6.5","A6.6","A6.7","A6.8","A6.9"):assert not breaches and peak<=2
     return dict(max_skip=peak,due=due,breaches=breaches,
                 peak=max(len(d["pending"]) for d in doc["decisions"]))
 
@@ -86,8 +86,10 @@ def paired(events):
             p95_63=round(wait(0),3) if name.endswith("_started") else None,
             p95_64=round(wait(1),3) if name.endswith("_started") else None)
 
-def main(folder,cases=exp.cases,out=OUT,*,predictive=False,long_stream=False,diagnostic=False,residency=False):
-    if residency:
+def main(folder,cases=exp.cases,out=OUT,*,predictive=False,long_stream=False,diagnostic=False,residency=False,workload=None):
+    if workload:
+        schedule,generate=workload.schedule,workload.generate
+    elif residency:
         from stage88 import schedule,generate
     elif diagnostic:
         from stage87 import schedule

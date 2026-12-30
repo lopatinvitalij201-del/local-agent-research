@@ -28,7 +28,7 @@ def timings(doc):
         d=phases(s,last)
         m=s["model"]
         flag=anomaly(prev[m],d["total"])
-        if doc["policy"] in ("A6.7","A6.8"):
+        if doc["policy"] in ("A6.7","A6.8","A6.9"):
             assert s["diagnostic"]==d and flag==s["alert"]
         yield dict(profile=doc["profile"],mode=doc["policy"],index=i,model=m,
             at=s["begin"],ready=s["ready"],flag=int(flag),**d,
