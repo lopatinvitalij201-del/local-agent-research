@@ -93,6 +93,8 @@ def run(args, experiment=None):
     proc = subprocess.Popen([str(BIN),"-m",str(path),*flags],stdout=log,stderr=log,
                             creationflags=subprocess.CREATE_NO_WINDOW)
     mark("created")
+    trace=getattr(args,"trace88",None)
+    if trace:trace.proc=psutil.Process(proc.pid)
     def monitor():
         try:
             p = psutil.Process(proc.pid)
@@ -129,6 +131,7 @@ def run(args, experiment=None):
                 pass
             time.sleep(.1)
         mark("healthy")
+        if trace:trace.done.set()
         result["ready_s"] = elapsed()
         print(out, "ready", elapsed(),flush=True)
         if experiment is not None:
@@ -172,6 +175,7 @@ def run(args, experiment=None):
         proc.wait(timeout=15)
         mark("exited")
         thread.join(3)
+        if trace:trace.finish(out)
         log.close()
         logtext = (out/"server.log").read_text("utf8",errors="replace")
         result["placement"] = [re.sub(r"^.*?load_tensors: *", "", line) for line in logtext.splitlines()

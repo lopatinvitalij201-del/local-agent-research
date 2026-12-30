@@ -32,7 +32,7 @@ def generate_fn(base,t,seed):
 def expired():
     return dict(status="expired",text="",output={},trace=[],tin=0,tout=0,calls=0)
 
-def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router83.Adaptive):
+def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router83.Adaptive,profile_startup=False):
     """source(now,halt) yields (spec, public task) only when the request arrives."""
     if mode not in ("CPU","A6.3","A6.4","A6.5","A6.6","A6.7"):raise ValueError(mode)
     inbox=queue.Queue()
@@ -207,7 +207,13 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
                 rec=servers[-1]
                 args.mark=lambda name:rec.__setitem__(name,now())
                 rec["start"]=now()
-                local.run(args,consume)
+                if profile_startup:
+                    from telemetry88 import Trace
+                    args.trace88=Trace()
+                try:
+                    local.run(args,consume)
+                finally:
+                    if profile_startup:args.trace88.done.set()
                 rec["released"]=now()
                 active=None
         finally:
