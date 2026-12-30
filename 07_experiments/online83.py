@@ -4,7 +4,7 @@ from contextlib import redirect_stdout
 from stage83 import ROOT,Memory,Encoder,concurrent,router83
 from memory7 import ID
 
-def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=False,calibrated=False,diagnostic=False,remember=False):
+def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=False,calibrated=False,diagnostic=False,remember=False,resident=False):
     with Memory(path,None,True) as db:
         if not ID.fullmatch(scope) or not db.archive(scope):
             raise ValueError("Unknown or empty scope")
@@ -57,6 +57,7 @@ def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=Fal
             from router86 import Calibrated
             cls=Calibrated
         mode="A6.6" if calibrated else "A6.5" if predictive else "A6.4" if reserved else "A6.3"
+        if resident:diagnostic=True
         if remember and not diagnostic:raise ValueError("remember requires A6.7")
         if diagnostic:
             from stage83 import local
@@ -65,7 +66,11 @@ def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=Fal
             perf=ROOT/"08_results/performance87.json"
             fingerprint=["v1",local.BIN.stat().st_mtime_ns]+[local.MODELS[m]["sha256"] for m in ("8B","35B")]
             state=load_profile(perf,fingerprint) if remember else None
-            cls=lambda:Diagnostic(state)
+            if resident:
+                from router88 import Resident
+                mode="A6.8"
+                cls=lambda:Resident(state)
+            else:cls=lambda:Diagnostic(state)
         doc=concurrent(path,Encoder(),inputs,mode,20261228,emit,adaptive_factory=cls)
         if remember and doc["servers"]:save_profile(perf,fingerprint,**doc["performance"])
 
@@ -78,8 +83,9 @@ if __name__=="__main__":
     group.add_argument("--a65",action="store_true")
     group.add_argument("--a66",action="store_true")
     group.add_argument("--a67",action="store_true")
+    group.add_argument("--a68",action="store_true")
     p.add_argument("--remember",action="store_true")
     args=p.parse_args()
-    if args.remember and not args.a67:p.error("--remember requires --a67")
+    if args.remember and not (args.a67 or args.a68):p.error("--remember requires --a67 or --a68")
     sys.stdin.reconfigure(encoding="utf-8-sig")
-    session(ROOT/"08_results/user_memory.sqlite",args.scope,sys.stdin,sys.stdout,forecast=not args.no_forecast,reserved=args.a64,predictive=args.a65,calibrated=args.a66,diagnostic=args.a67,remember=args.remember)
+    session(ROOT/"08_results/user_memory.sqlite",args.scope,sys.stdin,sys.stdout,forecast=not args.no_forecast,reserved=args.a64,predictive=args.a65,calibrated=args.a66,diagnostic=args.a67,remember=args.remember,resident=args.a68)
