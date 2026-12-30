@@ -32,8 +32,27 @@ class Counters:
     def close(self):self.p.PdhCloseQuery(self.handle)
 
 class Trace:
+    system_io=False
+
+    def background(self, pid):
+        current={}
+        read=write=missing=0
+        for proc in psutil.process_iter():
+            if proc.pid in (0,4,pid,self.owner.pid):continue
+            try:
+                io=proc.io_counters()
+                pair=io.read_bytes,io.write_bytes
+                old=self.previous.get(proc.pid,pair)
+                read+=max(0,pair[0]-old[0])
+                write+=max(0,pair[1]-old[1])
+                current[proc.pid]=pair
+            except (psutil.Error,OSError):missing+=1
+        self.previous=current
+        return dict(other_read=read,other_write=write,unavailable=missing,tracked=len(current))
+
     def __init__(self):
         self.rows=[]
+        self.previous={}
         self.owner=psutil.Process()
         self.proc=None
         self.done=threading.Event()
@@ -57,6 +76,7 @@ class Trace:
                         rss=mem.rss,available=psutil.virtual_memory().available,swap=psutil.swap_memory().used,
                         disk_read=disk.read_bytes,disk_write=disk.write_bytes,system_cpu=psutil.cpu_percent(),
                         **(perf.read() if perf else {}))
+                    if self.system_io:row.update(self.background(p.pid))
                     self.rows.append(row)
                 except (psutil.Error,OSError):pass
                 self.done.wait(.5)
