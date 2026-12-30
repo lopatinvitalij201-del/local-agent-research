@@ -54,9 +54,12 @@ def run(args, experiment=None):
     path = ROOT / "04_models/cache" / m["file"]
     if not path.exists() or path.stat().st_size != m["bytes"]:
         raise RuntimeError("Missing or incomplete GGUF")
+    mark=getattr(args,"mark",lambda name:None)
+    mark("hash_begin")
     with path.open("rb") as f:
         if hashlib.file_digest(f, "sha256").hexdigest() != m["sha256"]:
             raise RuntimeError("GGUF SHA256 mismatch")
+    mark("hash_end")
     nv.nvmlInit()
     gpu = nv.nvmlDeviceGetHandleByIndex(0)
     if args.serve and not args.check_ui:
@@ -82,12 +85,14 @@ def run(args, experiment=None):
     log = (out / "server.log").open("wb")
     result = dict(model=args.model,sha256=m["sha256"],time=datetime.now().astimezone().isoformat(),
                   flags=flags,rows=[],interval_sec=0.25)
+    mark("spawn")
     start = time.monotonic()
     elapsed = lambda: round(time.monotonic() - start, 4)
     samples = []
     stop = threading.Event()
     proc = subprocess.Popen([str(BIN),"-m",str(path),*flags],stdout=log,stderr=log,
                             creationflags=subprocess.CREATE_NO_WINDOW)
+    mark("created")
     def monitor():
         try:
             p = psutil.Process(proc.pid)
@@ -123,6 +128,7 @@ def run(args, experiment=None):
             except OSError:
                 pass
             time.sleep(.1)
+        mark("healthy")
         result["ready_s"] = elapsed()
         print(out, "ready", elapsed(),flush=True)
         if experiment is not None:
@@ -159,10 +165,12 @@ def run(args, experiment=None):
                 print(repeat,name,duration,row["match"],answer[:50],flush=True)
         result["completed"] = True
     finally:
+        mark("stop")
         stop.set()
         if proc.poll() is None:
             proc.terminate()
         proc.wait(timeout=15)
+        mark("exited")
         thread.join(3)
         log.close()
         logtext = (out/"server.log").read_text("utf8",errors="replace")

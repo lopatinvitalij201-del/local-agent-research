@@ -66,6 +66,9 @@ def run(folder,only,*,series=cases,schedule_fn=schedule):
         if m=="A6.6":
             from router86 import Calibrated
             factory=Calibrated
+        if m=="A6.7":
+            from router87 import Diagnostic
+            factory=Diagnostic
         doc=x.concurrent(x.DB,enc,x.release(specs),m,seed,adaptive_factory=factory)
         doc.update(profile=p,start_temp=temp,free_ram=ram,commit=rev)
         tmp=path.with_suffix(".tmp")

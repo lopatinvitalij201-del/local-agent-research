@@ -197,6 +197,7 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
                 args=SimpleNamespace(model=target,serve=False,context=4096,reserve=256,
                                      auto_load=False,cpu_moe=0,track_clocks=True)
                 rec=servers[-1]
+                args.mark=lambda name:rec.__setitem__(name,now())
                 rec["start"]=now()
                 local.run(args,consume)
                 rec["released"]=now()
