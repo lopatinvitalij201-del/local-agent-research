@@ -10,7 +10,10 @@ MODES=("A6.3","A6.4","A6.5")
 
 def replay(doc):
     rows={r["seq"]:r for r in doc["rows"]}
-    gate=ForecastGate(lambda:t)
+    if doc["policy"]=="A6.6":
+        from router86 import CalibratingGate
+        gate=CalibratingGate(lambda:t)
+    else:gate=ForecastGate(lambda:t)
     last=0
     starts=iter(doc["servers"])
     switched=None

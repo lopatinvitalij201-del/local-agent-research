@@ -43,7 +43,7 @@ def audit(doc):
         skips=0 if hard(i) else skips+1
         streak=streak+1 if candidates and not hard(i) else 0
         peak=max(peak,streak)
-    if reserved or doc["policy"]=="A6.5":assert not breaches and peak<=2
+    if reserved or doc["policy"] in ("A6.5","A6.6"):assert not breaches and peak<=2
     return dict(max_skip=peak,due=due,breaches=breaches,
                 peak=max(len(d["pending"]) for d in doc["decisions"]))
 
@@ -86,8 +86,11 @@ def paired(events):
             p95_63=round(wait(0),3) if name.endswith("_started") else None,
             p95_64=round(wait(1),3) if name.endswith("_started") else None)
 
-def main(folder,cases=exp.cases,out=OUT,*,predictive=False):
-    analyze83.main(folder,cases,exp.schedule,out,paired=True,projected=predictive)
+def main(folder,cases=exp.cases,out=OUT,*,predictive=False,long_stream=False):
+    if long_stream:
+        from stage86 import schedule
+    else:schedule=exp.schedule
+    analyze83.main(folder,cases,schedule,out,paired=True,projected=predictive,calibrated=long_stream)
     events=table(out/"events.csv")
     servers=table(out/"servers.csv")
     results=[]
@@ -102,7 +105,7 @@ def main(folder,cases=exp.cases,out=OUT,*,predictive=False):
         results.append(dict(profile=p,mode=m,**metrics(subset),**audit(doc),switches=len(ss)-1,
             temp=max(float(x["peak"]) for x in ss),min_ram=min(float(x["min_free"]) for x in ss),
             thermal=sum(int(x["thermal"]) for x in ss),duration=round(doc["duration"],3),commit=doc["commit"]))
-        for stop in (120,320,520):
+        for stop in range(120,1800 if long_stream else 600,200):
             pre=[x for x in subset if float(x["arrival"])<stop and x["cpu"]=="0"]
             burst=[x for x in subset if stop-20<=float(x["arrival"])<stop]
             recovery.append(dict(profile=p,mode=m,stop=stop,

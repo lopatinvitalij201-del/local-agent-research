@@ -1,0 +1,5 @@
+﻿metric,reference,benchmark,a66,condition,passed
+hits,A6.3,1225,1202,minimum,0
+recovery,A6.4,44.206,47.297,maximum,0
+common_p95,A6.4,51.574498400092125,49.62958830002697,maximum,1
+complex_on_time,A6.5,367,378,minimum,1
