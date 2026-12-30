@@ -43,7 +43,7 @@ def audit(doc):
         skips=0 if hard(i) else skips+1
         streak=streak+1 if candidates and not hard(i) else 0
         peak=max(peak,streak)
-    if reserved or doc["policy"] in ("A6.5","A6.6"):assert not breaches and peak<=2
+    if reserved or doc["policy"] in ("A6.5","A6.6","A6.7"):assert not breaches and peak<=2
     return dict(max_skip=peak,due=due,breaches=breaches,
                 peak=max(len(d["pending"]) for d in doc["decisions"]))
 
@@ -86,11 +86,13 @@ def paired(events):
             p95_63=round(wait(0),3) if name.endswith("_started") else None,
             p95_64=round(wait(1),3) if name.endswith("_started") else None)
 
-def main(folder,cases=exp.cases,out=OUT,*,predictive=False,long_stream=False):
-    if long_stream:
+def main(folder,cases=exp.cases,out=OUT,*,predictive=False,long_stream=False,diagnostic=False):
+    if diagnostic:
+        from stage87 import schedule
+    elif long_stream:
         from stage86 import schedule
     else:schedule=exp.schedule
-    analyze83.main(folder,cases,schedule,out,paired=True,projected=predictive,calibrated=long_stream)
+    analyze83.main(folder,cases,schedule,out,paired=True,projected=predictive,calibrated=long_stream,diagnostic=diagnostic)
     events=table(out/"events.csv")
     servers=table(out/"servers.csv")
     results=[]
