@@ -34,7 +34,7 @@ def expired():
 
 def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router83.Adaptive):
     """source(now,halt) yields (spec, public task) only when the request arrives."""
-    if mode not in ("CPU","A6.3","A6.4","A6.5","A6.6"):raise ValueError(mode)
+    if mode not in ("CPU","A6.3","A6.4","A6.5","A6.6","A6.7"):raise ValueError(mode)
     inbox=queue.Queue()
     halt=threading.Event()
     events=[]
@@ -52,7 +52,10 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
     if mode=="A6.4" and adaptive_factory is router83.Adaptive:
         from router84 import Reserved
         adaptive_factory=Reserved
-    predictive=mode in ("A6.5","A6.6")
+    predictive=mode in ("A6.5","A6.6","A6.7")
+    if mode=="A6.7" and adaptive_factory is router83.Adaptive:
+        from router87 import Diagnostic
+        adaptive_factory=Diagnostic
     if mode=="A6.6" and adaptive_factory is router83.Adaptive:
         from router86 import Calibrated
         adaptive_factory=Calibrated
@@ -128,6 +131,11 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
             rec=servers[-1]
             rec.update(ready=now(),folder=folder.name,load=elapsed())
             policy.observe_load(active,rec["ready"]-rec["begin"])
+            if mode=="A6.7":
+                from router87 import phases
+                rec["diagnostic"]=phases(rec,servers[-2] if len(servers)>1 else None)
+                rec["alert"]=policy.flag
+                print("transition",active,rec["diagnostic"],"alert",policy.flag,flush=True)
             if predictive:gate.update("ready",rec["seq"],active)
             just_loaded=True
             print("ready",active,round(rec["ready"],2),flush=True)
@@ -208,7 +216,8 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
     if errors:raise errors[0]
     assert len(events)==len(specs)
     if gate:assert not gate.live
-    return dict(admissions=gate.log if gate else [],duration=now(),servers=servers,rows=events,specs=specs,policy=mode,seed=seed,decisions=decisions)
+    perf=dict(load=policy.load,cost=gate.cost) if mode=="A6.7" else None
+    return dict(performance=perf,admissions=gate.log if gate else [],duration=now(),servers=servers,rows=events,specs=specs,policy=mode,seed=seed,decisions=decisions)
 
 def schedule(profile):
     if profile=="probe":

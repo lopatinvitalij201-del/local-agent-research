@@ -28,6 +28,9 @@ class CalibratingGate(ForecastGate):
         for category in (f["category"],"*"):
             self.past[f["model"],category,f["busy"]].append((residual,error))
 
+    def adjust(self,j,category,shift,reserve):
+        return shift,reserve,{}
+
     def admit(self,j,category):
         with self.lock:
             now=self.clock()
@@ -46,6 +49,7 @@ class CalibratingGate(ForecastGate):
             shift=max(-.4*(raw-now),min(shift,20.))
             # An urgent request can displace non-urgent work.
             reserve=0 if j.urgent or not busy else p*min(3.,self.cost["8B"]["merge"]/2)
+            shift,reserve,extra=self.adjust(j,category,shift,reserve)
             eta=max(now+service*.5,raw+shift+reserve)
             width=radius([e for _,e in history],max(1.,.45*(raw-now)))
             lower=max(now,eta-width)
@@ -56,7 +60,7 @@ class CalibratingGate(ForecastGate):
             action="limit" if len(self.live)>=self.limit else "reject" if eta-grace>j.deadline else "accept"
             self.forecasts[j.seq]=dict(at=now,eta=eta,model=model,service=service,depth=len(self.live),
                 category=category,action=action,base=raw,low=lower,high=upper,busy=busy,
-                count=n,local=len(local),p10=p,shift=shift,reserve=reserve,grace=grace)
+                count=n,local=len(local),p10=p,shift=shift,reserve=reserve,grace=grace,**extra)
             if action=="accept":
                 self.live[j.seq]=j
                 self.classes[j.seq]=category

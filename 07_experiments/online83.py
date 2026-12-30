@@ -4,7 +4,7 @@ from contextlib import redirect_stdout
 from stage83 import ROOT,Memory,Encoder,concurrent,router83
 from memory7 import ID
 
-def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=False,calibrated=False):
+def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=False,calibrated=False,diagnostic=False,remember=False):
     with Memory(path,None,True) as db:
         if not ID.fullmatch(scope) or not db.archive(scope):
             raise ValueError("Unknown or empty scope")
@@ -38,6 +38,7 @@ def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=Fal
         if "forecast" in r:
             f=r["forecast"]
             extra=dict(predicted_latency=round(f["eta"]-r["arrival"],5),admission=f["action"])
+            if "overload" in f:extra["overload_probability_10s"]=round(f["overload"],4)
             if "low" in f:
                 extra.update(interval80=[round(f[k]-r["arrival"],5) for k in ("low","high")],
                              urgent_probability_10s=round(f["p10"],4))
@@ -56,7 +57,17 @@ def session(path,scope,source,sink,*,forecast=True,reserved=False,predictive=Fal
             from router86 import Calibrated
             cls=Calibrated
         mode="A6.6" if calibrated else "A6.5" if predictive else "A6.4" if reserved else "A6.3"
-        concurrent(path,Encoder(),inputs,mode,20261228,emit,adaptive_factory=cls)
+        if remember and not diagnostic:raise ValueError("remember requires A6.7")
+        if diagnostic:
+            from stage83 import local
+            from router87 import Diagnostic,load_profile,save_profile
+            mode="A6.7"
+            perf=ROOT/"08_results/performance87.json"
+            fingerprint=["v1",local.BIN.stat().st_mtime_ns]+[local.MODELS[m]["sha256"] for m in ("8B","35B")]
+            state=load_profile(perf,fingerprint) if remember else None
+            cls=lambda:Diagnostic(state)
+        doc=concurrent(path,Encoder(),inputs,mode,20261228,emit,adaptive_factory=cls)
+        if remember and doc["servers"]:save_profile(perf,fingerprint,**doc["performance"])
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()
@@ -66,6 +77,9 @@ if __name__=="__main__":
     group.add_argument("--a64",action="store_true")
     group.add_argument("--a65",action="store_true")
     group.add_argument("--a66",action="store_true")
+    group.add_argument("--a67",action="store_true")
+    p.add_argument("--remember",action="store_true")
     args=p.parse_args()
+    if args.remember and not args.a67:p.error("--remember requires --a67")
     sys.stdin.reconfigure(encoding="utf-8-sig")
-    session(ROOT/"08_results/user_memory.sqlite",args.scope,sys.stdin,sys.stdout,forecast=not args.no_forecast,reserved=args.a64,predictive=args.a65,calibrated=args.a66)
+    session(ROOT/"08_results/user_memory.sqlite",args.scope,sys.stdin,sys.stdout,forecast=not args.no_forecast,reserved=args.a64,predictive=args.a65,calibrated=args.a66,diagnostic=args.a67,remember=args.remember)
