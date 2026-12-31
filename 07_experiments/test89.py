@@ -30,6 +30,19 @@ class TestStorage(unittest.TestCase):
             p.write_bytes(b"changed")
             with self.assertRaises(RuntimeError):session.verify(p,digest)
 
+    def test_probe_open_time(self):
+        from unittest.mock import patch,Mock
+        from contextlib import nullcontext
+        import storage89
+        with patch.object(storage89,"direct",return_value=nullcontext(lambda:None)), \
+             patch.object(storage89.time,"perf_counter",side_effect=[0,.3,.32,.321]*2):
+            path=Mock()
+            path.stat.return_value.st_size=32*MB
+            result=probe(path,0)
+            self.assertAlmostEqual(result["mib_s"],800)
+            self.assertAlmostEqual(result["open_s"],.3)
+            self.assertLess(probe(path,0,include_open=True)["mib_s"],60)
+
     def test_hold(self):
         rates=iter([90,1200])
         s=StorageAware(probe=lambda i:dict(seconds=.1,mib_s=next(rates)))

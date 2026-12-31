@@ -30,7 +30,7 @@ def summarize(trace,phase):
         swap_delta=xs[-1]["swap"]-xs[0]["swap"],slow_s=sum(x["dt"] for x in xs if x["read"]<200),
         cpu_system=avg("system_cpu"))
 
-def common(events,p):
+def common(events,p,exp=exp):
     rows={}
     for x in events:
         if x["profile"]==p:rows.setdefault(int(x["seq"]),{})[x["mode"]]=x
@@ -47,8 +47,8 @@ def common(events,p):
             wait95=p95([float(x["wait"]) for x in matched]),reject=len(rejects),
             other_hit=sum(any(int(x["hit"]) for x in g.values()) for g in rejects))
 
-def main(folder,cases=exp.cases,out=OUT):
-    analyze84.main(folder,cases,out,predictive=True,long_stream=True,diagnostic=True,residency=True)
+def main(folder,cases=exp.cases,out=OUT,exp=exp):
+    analyze84.main(folder,cases,out,predictive=True,long_stream=True,diagnostic=True,residency=True,workload=exp)
     events=table(out/"events.csv")
     runs=table(out/"runs.csv")
     phases=[]
@@ -98,7 +98,7 @@ def main(folder,cases=exp.cases,out=OUT):
             ("retained",paired),("windows",windows),("errors",forecasts),("prediction",preds)):
         if data:export(filename+".csv",data,out)
     if len(list(cases()))==8:
-        export("matched.csv",[r for p in ("first","second") for r in common(events,p)],out)
+        export("matched.csv",[r for p in ("first","second") for r in common(events,p,exp)],out)
         totals=[]
         for m in exp.MODES:
             rs=[r for r in runs if r["mode"]==m]
@@ -106,6 +106,7 @@ def main(folder,cases=exp.cases,out=OUT):
                 "loads35","flagged","residence35","kept","kept_hit")}
             totals.append(dict(mode=m,**agg,prep_per_job=agg["setup"]/agg["n"],switch_share=agg["switch_s"]/agg["duration"]))
         export("residency.csv",totals,out)
+        if "A6.9" in exp.MODES:return
         tests=[]
         for p in ("first","second","all"):
             group=totals if p=="all" else [r for r in runs if r["profile"]==p]

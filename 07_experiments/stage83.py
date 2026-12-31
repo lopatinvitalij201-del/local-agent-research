@@ -32,7 +32,7 @@ def generate_fn(base,t,seed):
 def expired():
     return dict(status="expired",text="",output={},trace=[],tin=0,tout=0,calls=0)
 
-def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router83.Adaptive,profile_startup=False,direct35=False):
+def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router83.Adaptive,profile_startup=False,direct35=False,probe_includes_open=False):
     """source(now,halt) yields (spec, public task) only when the request arrives."""
     if mode not in ("CPU","A6.3","A6.4","A6.5","A6.6","A6.7","A6.8","A6.9"):raise ValueError(mode)
     inbox=queue.Queue()
@@ -74,7 +74,7 @@ def concurrent(path,encoder,source,mode,seed,emit=None,*,adaptive_factory=router
             adaptive_factory=StorageAware
     policy=adaptive_factory()
     if verified:
-        policy.probe=lambda i:probe(ROOT/"04_models/cache"/local.MODELS["35B"]["file"],i)
+        policy.probe=lambda i:probe(ROOT/"04_models/cache"/local.MODELS["35B"]["file"],i,include_open=probe_includes_open)
     control=router82.Dispatcher("A6.2")
     lock=threading.Lock()
     def now():return time.monotonic()-origin

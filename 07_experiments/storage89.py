@@ -80,12 +80,16 @@ def direct(path,offset=0,chunk=4*MB):
         if buf:k.VirtualFree(buf,0,0x8000)
         k.CloseHandle(h)
 
-def probe(path,number):
+def probe(path,number,*,include_open=False):
     offset=(number*769*MB)%(path.stat().st_size//(16*MB)*16*MB)
     start=time.perf_counter()
     try:
         with direct(path,offset) as read:
+            opened=time.perf_counter()
             for _ in range(4):read()
+            finished=time.perf_counter()
     except OSError:return dict(seconds=time.perf_counter()-start,mib_s=None,offset=offset)
     elapsed=time.perf_counter()-start
-    return dict(seconds=elapsed,mib_s=16/max(.000001,elapsed),offset=offset)
+    if include_open:return dict(seconds=elapsed,mib_s=16/max(.000001,elapsed),offset=offset)
+    return dict(seconds=elapsed,mib_s=16/max(.000001,finished-opened),offset=offset,
+                open_s=opened-start,transfer_s=finished-opened)

@@ -38,7 +38,7 @@ def cases():
         for mode in (("A6.3","A6.4") if p=="0" else ("A6.4","A6.3")):
             yield p,mode,20261230+int(p)
 
-def run(folder,only,*,series=cases,schedule_fn=schedule,profile_startup=False):
+def run(folder,only,*,series=cases,schedule_fn=schedule,profile_startup=False,probe_includes_open=False):
     folder.mkdir(exist_ok=True)
     print(folder,flush=True)
     meta=folder/"meta.json"
@@ -72,7 +72,7 @@ def run(folder,only,*,series=cases,schedule_fn=schedule,profile_startup=False):
         if m=="A6.8":
             from router88 import Resident
             factory=Resident
-        doc=x.concurrent(x.DB,enc,x.release(specs),m,seed,adaptive_factory=factory,profile_startup=profile_startup)
+        doc=x.concurrent(x.DB,enc,x.release(specs),m,seed,adaptive_factory=factory,profile_startup=profile_startup,probe_includes_open=probe_includes_open)
         doc.update(profile=p,start_temp=temp,free_ram=ram,commit=rev)
         tmp=path.with_suffix(".tmp")
         tmp.write_text(json.dumps(doc,ensure_ascii=False),"utf8")
